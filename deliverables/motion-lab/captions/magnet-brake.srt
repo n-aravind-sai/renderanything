@@ -1,0 +1,54 @@
+1
+00:00:00,133 --> 00:00:00,900
+Ready?
+
+2
+00:00:00,933 --> 00:00:01,567
+[Sharp clack]
+
+3
+00:00:02,567 --> 00:00:03,167
+[Lower clunk]
+
+4
+00:00:03,267 --> 00:00:05,033
+The magnet isn't touching the copper.
+
+5
+00:00:05,167 --> 00:00:06,467
+So what's slowing it down?
+
+6
+00:00:07,167 --> 00:00:09,400
+As it falls, its changing magnetic field
+
+7
+00:00:09,400 --> 00:00:12,167
+drives loops of electric current
+in the copper.
+
+8
+00:00:12,467 --> 00:00:14,900
+Those currents create
+their own magnetic field.
+
+9
+00:00:15,133 --> 00:00:16,933
+The force pushes back against the fall.
+
+10
+00:00:17,260 --> 00:00:18,710
+One tube gets a slit.
+
+11
+00:00:18,733 --> 00:00:19,433
+[Sharp clack]
+
+12
+00:00:19,800 --> 00:00:20,400
+[Lower clunk]
+
+13
+00:00:21,633 --> 00:00:24,133
+The slit interrupts current
+and weakens the brake.

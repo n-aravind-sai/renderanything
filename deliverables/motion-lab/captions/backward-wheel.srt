@@ -1,0 +1,50 @@
+1
+00:00:00,000 --> 00:00:02,100
+Both cameras are filming the same wheel.
+
+2
+00:00:02,500 --> 00:00:03,533
+Why does one look backwards?
+
+3
+00:00:04,067 --> 00:00:05,800
+A camera sees a series of snapshots.
+
+4
+00:00:06,167 --> 00:00:07,933
+Look at what happens between two frames.
+
+5
+00:00:08,267 --> 00:00:10,133
+Each spoke moves 36 degrees clockwise.
+
+6
+00:00:10,367 --> 00:00:12,033
+It almost reaches the next spoke's old
+spot.
+
+7
+00:00:12,633 --> 00:00:15,333
+But the nearest matching spoke is 9
+degrees back.
+
+8
+00:00:15,567 --> 00:00:16,833
+That's the motion you see.
+
+9
+00:00:17,233 --> 00:00:19,433
+Raise the frame rate and you catch smaller
+steps.
+
+10
+00:00:19,667 --> 00:00:21,033
+Now both look clockwise.
+
+11
+00:00:21,300 --> 00:00:22,467
+The wheel never reversed.
+
+12
+00:00:22,667 --> 00:00:23,767
+That's temporal aliasing.

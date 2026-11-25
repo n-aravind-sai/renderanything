@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:01,400
+Two identical bottles.
+
+2
+00:00:01,633 --> 00:00:02,933
+One tiny extra hole.
+
+3
+00:00:03,033 --> 00:00:03,633
+Pick the winner.
+
+4
+00:00:04,033 --> 00:00:05,600
+The right bottle pours smoothly.
+
+5
+00:00:05,900 --> 00:00:07,667
+The left one keeps stopping to glug.
+
+6
+00:00:08,000 --> 00:00:09,633
+As water leaves the left bottle,
+
+7
+00:00:09,900 --> 00:00:12,000
+air has to squeeze back through the same
+mouth.
+
+8
+00:00:12,567 --> 00:00:14,733
+That tiny hole gives air its own way in.
+
+9
+00:00:15,067 --> 00:00:16,567
+Now the water can keep flowing.
+
+10
+00:00:17,060 --> 00:00:17,980
+Vent shut.
+
+11
+00:00:18,045 --> 00:00:20,100
+[Water glugs]
+
+12
+00:00:20,160 --> 00:00:21,800
+[Steady stream]
+
+13
+00:00:22,167 --> 00:00:24,067
+That extra way in is why it wins.

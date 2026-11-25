@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:00,833
+How do train wheels
+
+2
+00:00:00,833 --> 00:00:01,533
+take a curve?
+
+3
+00:00:02,000 --> 00:00:03,000
+Watch both wheels on
+
+4
+00:00:03,000 --> 00:00:03,633
+this one axle.
+
+5
+00:00:04,033 --> 00:00:04,900
+The outer rail is
+
+6
+00:00:04,900 --> 00:00:05,900
+longer through the bend.
+
+7
+00:00:06,567 --> 00:00:07,600
+Two flat wheels on
+
+8
+00:00:07,600 --> 00:00:08,700
+a rigid axle roll
+
+9
+00:00:08,700 --> 00:00:09,867
+the same distance per
+
+10
+00:00:09,867 --> 00:00:10,200
+turn,
+
+11
+00:00:10,467 --> 00:00:11,100
+so they scrub.
+
+12
+00:00:11,367 --> 00:00:12,067
+Look where the real
+
+13
+00:00:12,067 --> 00:00:13,167
+wheel touches the rail.
+
+14
+00:00:13,700 --> 00:00:14,533
+Its tread tapers.
+
+15
+00:00:15,233 --> 00:00:16,367
+Moving the contact point
+
+16
+00:00:16,367 --> 00:00:17,667
+changes the distance from
+
+17
+00:00:17,667 --> 00:00:18,367
+the rail to the
+
+18
+00:00:18,367 --> 00:00:18,767
+axle.
+
+19
+00:00:18,967 --> 00:00:19,867
+On a gentle curve,
+
+20
+00:00:20,133 --> 00:00:21,467
+the wheelset shifts outward.
+
+21
+00:00:22,067 --> 00:00:23,400
+The outside wheel rides
+
+22
+00:00:23,400 --> 00:00:24,500
+on a larger radius.
+
+23
+00:00:25,133 --> 00:00:26,367
+The inside wheel rides
+
+24
+00:00:26,367 --> 00:00:27,233
+on a smaller one.
+
+25
+00:00:27,400 --> 00:00:28,333
+Follow the paint marks.
+
+26
+00:00:28,733 --> 00:00:29,967
+Both wheels still turn
+
+27
+00:00:29,967 --> 00:00:30,300
+together.
+
+28
+00:00:30,800 --> 00:00:31,967
+The larger radius covers
+
+29
+00:00:31,967 --> 00:00:33,100
+more rail with each
+
+30
+00:00:33,100 --> 00:00:33,467
+turn.
+
+31
+00:00:33,700 --> 00:00:35,233
+That extra distance helps
+
+32
+00:00:35,233 --> 00:00:36,367
+the wheelset follow the
+
+33
+00:00:36,367 --> 00:00:37,467
+curve with less scrubbing.

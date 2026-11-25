@@ -1,0 +1,93 @@
+1
+00:00:00,000 --> 00:00:02,233
+This car is flying down the highway,
+
+2
+00:00:02,467 --> 00:00:03,967
+what keeps the wheels turning.
+
+3
+00:00:04,667 --> 00:00:07,567
+Under the hood, zoom into one cylinder,
+inside it.
+
+4
+00:00:07,833 --> 00:00:09,467
+A piston slides up and down.
+
+5
+00:00:10,167 --> 00:00:11,133
+First, intake.
+
+6
+00:00:11,333 --> 00:00:14,000
+The intake valve opens and the piston
+moves down,
+
+7
+00:00:14,367 --> 00:00:16,400
+drawing in a fresh mix of air and fuel.
+
+8
+00:00:19,233 --> 00:00:20,300
+Next, compression.
+
+9
+00:00:20,567 --> 00:00:23,467
+Both valves close as the piston comes back
+up, that
+
+10
+00:00:23,467 --> 00:00:26,267
+squeezes the same mixture into a much
+smaller space.
+
+11
+00:00:28,100 --> 00:00:30,333
+A spark plug fires near the top of the
+stroke.
+
+12
+00:00:30,333 --> 00:00:33,567
+Hot gases expand and drive the piston
+down, that's the
+
+13
+00:00:33,567 --> 00:00:34,467
+power stroke.
+
+14
+00:00:37,167 --> 00:00:38,100
+Finally, exhaust.
+
+15
+00:00:38,467 --> 00:00:40,000
+The exhaust valve opens.
+
+16
+00:00:40,267 --> 00:00:43,067
+The piston moves back up and pushes the
+burned gases out,
+
+17
+00:00:43,333 --> 00:00:44,567
+ready for another cycle.
+
+18
+00:00:45,100 --> 00:00:48,333
+The connecting rods turn that up and down
+motion into rotation at
+
+19
+00:00:48,333 --> 00:00:49,200
+the crankshaft.
+
+20
+00:00:49,200 --> 00:00:51,733
+The transmission sends that rotation to
+the wheels.
+
+21
+00:00:55,067 --> 00:00:58,533
+Four strokes, over and over, that's what
+keeps the car moving.

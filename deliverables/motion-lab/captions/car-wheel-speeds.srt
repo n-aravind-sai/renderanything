@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:00,767
+Why does this tire
+
+2
+00:00:00,767 --> 00:00:01,500
+slip in a turn?
+
+3
+00:00:01,933 --> 00:00:02,933
+Start by watching both
+
+4
+00:00:02,933 --> 00:00:03,367
+wheels.
+
+5
+00:00:03,700 --> 00:00:04,800
+The outside wheel has
+
+6
+00:00:04,800 --> 00:00:05,467
+farther to go.
+
+7
+00:00:06,133 --> 00:00:07,300
+This locked axle makes
+
+8
+00:00:07,300 --> 00:00:08,467
+both wheels spin at
+
+9
+00:00:08,467 --> 00:00:09,267
+the same speed,
+
+10
+00:00:09,567 --> 00:00:10,467
+so a tire has
+
+11
+00:00:10,467 --> 00:00:10,933
+to slide.
+
+12
+00:00:11,200 --> 00:00:12,267
+Now look inside an
+
+13
+00:00:12,267 --> 00:00:13,067
+open differential.
+
+14
+00:00:13,700 --> 00:00:14,933
+The drive pinion turns
+
+15
+00:00:14,933 --> 00:00:15,567
+the ring gear.
+
+16
+00:00:16,067 --> 00:00:16,933
+The ring gear moves
+
+17
+00:00:16,933 --> 00:00:18,033
+the carrier and its
+
+18
+00:00:18,033 --> 00:00:19,033
+small spider gears.
+
+19
+00:00:19,333 --> 00:00:20,167
+On a straight road,
+
+20
+00:00:20,467 --> 00:00:21,733
+both axle shafts turn
+
+21
+00:00:21,733 --> 00:00:22,100
+together.
+
+22
+00:00:22,633 --> 00:00:23,167
+In a bend,
+
+23
+00:00:23,467 --> 00:00:24,600
+the spider gears also
+
+24
+00:00:24,600 --> 00:00:25,533
+spin on their own
+
+25
+00:00:25,533 --> 00:00:25,900
+pins.
+
+26
+00:00:26,433 --> 00:00:27,500
+That lets the shafts
+
+27
+00:00:27,500 --> 00:00:28,467
+turn at different speeds.
+
+28
+00:00:28,467 --> 00:00:29,833
+Follow the painted marks
+
+29
+00:00:29,833 --> 00:00:30,833
+through the same corner.
+
+30
+00:00:31,533 --> 00:00:32,667
+The inside wheel slows
+
+31
+00:00:32,667 --> 00:00:33,900
+down while the outside
+
+32
+00:00:33,900 --> 00:00:34,800
+wheel speeds up.
+
+33
+00:00:35,067 --> 00:00:36,067
+Both tires can roll
+
+34
+00:00:36,067 --> 00:00:36,667
+through the turn.
+
+35
+00:00:37,267 --> 00:00:38,267
+Each wheel covers the
+
+36
+00:00:38,267 --> 00:00:39,467
+distance its path calls
+
+37
+00:00:39,467 --> 00:00:39,733
+for.

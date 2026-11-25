@@ -1,0 +1,43 @@
+1
+00:00:00,133 --> 00:00:01,167
+Which bridge holds?
+
+2
+00:00:04,500 --> 00:00:05,533
+The flat sheet bends.
+
+3
+00:00:05,767 --> 00:00:06,867
+The folds give this bridge
+
+4
+00:00:06,867 --> 00:00:07,433
+depth.
+
+5
+00:00:09,000 --> 00:00:10,567
+Those ridges span the gap.
+
+6
+00:00:10,633 --> 00:00:11,600
+What if we turn them?
+
+7
+00:00:13,600 --> 00:00:14,900
+Turn the same folded sheet
+
+8
+00:00:14,900 --> 00:00:15,800
+a quarter turn.
+
+9
+00:00:17,767 --> 00:00:19,233
+Same load. Same gap.
+
+10
+00:00:22,333 --> 00:00:23,767
+Turn the folds sideways and
+
+11
+00:00:23,767 --> 00:00:24,633
+it bends more.
