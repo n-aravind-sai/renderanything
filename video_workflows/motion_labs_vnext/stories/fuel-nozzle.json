@@ -1,0 +1,158 @@
+{
+  "schema_version": "3.1",
+  "id": "fuel-nozzle",
+  "channel": "@The_Motion_Labs",
+  "watermark": "THE MOTION LABS",
+  "title": "What Makes the Fuel Nozzle Click Off?",
+  "mechanism": "fuel-nozzle",
+  "music": "ratchet",
+  "story_arc": "fast_direct_cutaway",
+  "format": "short_9x16",
+  "fps": 30,
+  "ui_rules": {
+    "header_text": "THE PUMP CLICKS",
+    "header_max_sec": 3,
+    "caption_style": "1_to_2_words_bold",
+    "remove_status_pills": true,
+    "smooth_text": true
+  },
+  "audio": {
+    "voice": "am_michael:0.65,bm_daniel:0.35",
+    "speed": 1.0,
+    "trim_silence_db": -45,
+    "bgm_db": -26,
+    "vo_target_db": -4,
+    "sfx_db": -12,
+    "tail_pad_sec": 0.06,
+    "whisper_align": true,
+    "max_phrase_pause_sec": 0.4
+  },
+  "loop_check": {
+    "opening_clause": "The pump just clicked off, and the driver hasn’t let go.",
+    "final_clause": "Listen for the click."
+  },
+  "trend_bridge": {
+    "source_trend": "A November 8, 2026 Short revisited the nozzle. Steve Mould's older primary demonstration had about 15.6 million public views when checked on November 24.",
+    "bridge_mode": "DIRECT_MECHANISM",
+    "scores": [
+      2.25,
+      2.25,
+      1.75,
+      2.5
+    ],
+    "rubric_score": 8.75,
+    "evergreen_longform_bucket": "Mechanisms That Stop Themselves"
+  },
+  "sources": [
+    "https://www.youtube.com/shorts/govPoo9EBa4",
+    "https://www.youtube.com/watch?v=fT2KhJ8W-Kg",
+    "https://www.husky.com/technical-bulletins/pressure-activated-interlock-nozzles/",
+    "https://www.husky.com/wp-content/uploads/2024/03/1A-Nozzle.pdf"
+  ],
+  "beats": [
+    {
+      "id": "click",
+      "scene": "click",
+      "role": "FRAME_ONE_PARADOX",
+      "min_visual_sec": 0,
+      "narration": "The pump just clicked off, and the driver hasn’t let go.",
+      "action": "Open tight on the driver’s hand and nozzle. The lever gives a small kick and the pump counter freezes. The driver looks up, still holding the handle.",
+      "allow_pause": false,
+      "caption_accents": {
+        "clicked": "accent",
+        "driver": "motion"
+      },
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-switch-heavy.wav",
+          "progress": 0.064,
+          "gain": 0.95,
+          "pan": 0.09
+        }
+      ]
+    },
+    {
+      "id": "venturi",
+      "scene": "venturi",
+      "role": "WHY_NORMAL_TECH_BREAKS",
+      "min_visual_sec": 0,
+      "narration": "Fuel rushes through a narrow section inside the nozzle. That creates suction, which draws air in through a tiny hole near the tip.",
+      "action": "Rewind to a moment before the click. Reveal the nozzle in cutaway. Trace the fuel through the narrow section, then trace the separate air path from the tip.",
+      "allow_pause": false,
+      "caption_accents": {
+        "fuel": "accent",
+        "suction": "motion",
+        "air": "motion"
+      },
+      "transition_in": "xray_scan_06s",
+      "sfx_events": [
+        {
+          "kit": "whooshes/whoosh-fast-soft.wav",
+          "progress": 0,
+          "gain": 0.53,
+          "pan": 0
+        },
+        {
+          "kit": "mechanical/mechanical-slider-light.wav",
+          "progress": 0.57,
+          "gain": 0.33,
+          "pan": 0
+        }
+      ],
+      "transition_delay_sec": 0.65
+    },
+    {
+      "id": "diaphragm",
+      "scene": "diaphragm",
+      "role": "XRAY_FIX",
+      "min_visual_sec": 0,
+      "narration": "When rising fuel covers that hole, air stops entering. Pressure drops in a chamber inside the handle. The diaphragm moves and releases a latch.",
+      "action": "Hold on the fuel level reaching the hole. Stop the air markers, then follow the change back to the diaphragm and show the latch release.",
+      "allow_pause": false,
+      "caption_accents": {
+        "covers": "accent",
+        "pressure": "motion",
+        "latch": "accent"
+      },
+      "sfx_events": [
+        {
+          "kit": "everyday-props/props-drip.wav",
+          "progress": 0.29,
+          "gain": 0.49,
+          "pan": 0
+        },
+        {
+          "kit": "mechanical/mechanical-lock-light.wav",
+          "progress": 0.76,
+          "gain": 0.53,
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "id": "shutoff",
+      "scene": "shutoff",
+      "role": "REAL_WORLD_PAYOFF_AND_LOOP",
+      "min_visual_sec": 0,
+      "narration": "A spring snaps the fuel valve shut. The flow stops and the counter freezes. Listen for the click.",
+      "action": "Show the spring close the valve and the fuel stream stop. Pull back to the hand and counter in the opening composition. The next loop starts on the click.",
+      "allow_pause": false,
+      "caption_accents": {
+        "spring": "accent",
+        "shut": "danger",
+        "counter": "motion",
+        "click": "accent"
+      },
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.2,
+          "gain": 0.76,
+          "pan": 0
+        }
+      ]
+    }
+  ],
+  "voice_first": true,
+  "approved_shorter_cut": true
+}

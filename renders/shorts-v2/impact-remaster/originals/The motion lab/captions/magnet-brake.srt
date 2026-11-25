@@ -1,0 +1,46 @@
+1
+00:00:00,133 --> 00:00:00,967
+Same drop.
+
+2
+00:00:01,033 --> 00:00:02,000
+Which lands first?
+
+3
+00:00:03,267 --> 00:00:05,033
+The magnet isn't touching the copper.
+
+4
+00:00:05,167 --> 00:00:06,467
+So what's slowing it down?
+
+5
+00:00:07,167 --> 00:00:09,400
+As it falls, its changing magnetic field
+
+6
+00:00:09,400 --> 00:00:12,167
+drives loops of electric current
+in the copper.
+
+7
+00:00:12,467 --> 00:00:14,900
+Those currents create
+their own magnetic field.
+
+8
+00:00:15,133 --> 00:00:16,933
+The force pushes back against the fall.
+
+9
+00:00:17,433 --> 00:00:18,733
+Now give one tube a slit.
+
+10
+00:00:18,967 --> 00:00:19,667
+Watch it win.
+
+11
+00:00:21,633 --> 00:00:24,133
+The slit interrupts current
+and weakens the brake.

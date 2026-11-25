@@ -1,0 +1,22 @@
+{
+  "kind": "pixel",
+  "mechanism": "clipper",
+  "variant": "clipper",
+  "series": "AFTER HOURS ENGINEERING",
+  "edition": "03 / CUTTING",
+  "title": ["INSIDE A", "HAIR CLIPPER"],
+  "subtitle": "How a spinning motor moves a blade",
+  "footer": "SCHEMATIC / EXAMPLE SHAFT SPEED",
+  "track": ["TEETH", "DRIVE", "POWER", "SPEED"],
+  "fps": 60,
+  "max_rpm": 7200,
+  "shaft_per_turn": 1,
+  "seed": 43,
+  "beats": [
+    {"seconds": 3, "badge": "01 / THE TOOL", "heading": "A cut in every gap", "copy": "Two toothed blades work together.", "rpm": [6000, 6000], "speed": [1, 1], "view": "tool"},
+    {"seconds": 4, "badge": "02 / 256X SLOWER", "heading": "One blade slides", "copy": "The lower comb stays fixed.", "rpm": [6000, 6000], "speed": [0.00390625, 0.00390625], "view": "teeth", "highlight": 0},
+    {"seconds": 4.5, "badge": "03 / 256X SLOWER", "heading": "The pin goes around", "copy": "The yoke guides the motion sideways.", "rpm": [6000, 6000], "speed": [0.00390625, 0.00390625], "view": "cam", "highlight": 1},
+    {"seconds": 4, "badge": "04 / CUTAWAY", "heading": "Follow the power", "copy": "Battery to motor to moving blade.", "rpm": [6000, 6000], "speed": [0.00390625, 0.025], "view": "power", "highlight": 2},
+    {"seconds": 4.5, "badge": "05 / REAL SPEED", "heading": "Back to a buzz", "copy": "The small stroke repeats rapidly.", "rpm": [4200, 6600], "speed": [1, 1], "view": "tool", "highlight": 3, "accent": true, "zoom": [1, 1.09]}
+  ]
+}

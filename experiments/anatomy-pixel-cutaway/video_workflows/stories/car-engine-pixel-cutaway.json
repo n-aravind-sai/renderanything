@@ -1,0 +1,43 @@
+{
+  "title": "How Does a Car Engine Work?",
+  "workflow": "The Motion LAB · Pixel Cutaway",
+  "slug": "how-a-car-engine-works-pixel-cutaway",
+  "duration": 41,
+  "model_rpm": 1200,
+  "top_rpm": 2400,
+  "narration": [
+    {
+      "start": 0,
+      "voice": "The wheels spin. But under the hood, the pistons only move up and down."
+    },
+    {
+      "start": 4.6,
+      "voice": "If a valve stays open at ignition, hot gas can escape instead of driving the piston."
+    },
+    {
+      "start": 11,
+      "voice": "Intake. The piston drops and draws in air and fuel."
+    },
+    {
+      "start": 16,
+      "voice": "Compression. Both valves shut, and the rising piston squeezes the mixture."
+    },
+    {
+      "start": 21,
+      "voice": "A spark lights it. The expanding gas drives the piston down."
+    },
+    {
+      "start": 26,
+      "voice": "Exhaust. One valve opens, and the rising piston pushes the burned gas out."
+    },
+    {
+      "start": 31,
+      "voice_until": 35.96,
+      "voice": "The connecting rod turns the crankshaft. Gears carry that rotation to the wheels."
+    }
+  ],
+  "sources": [
+    "https://www.energy.gov/cmei/vehicles/articles/internal-combustion-engine-basics",
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/timing-system/"
+  ]
+}

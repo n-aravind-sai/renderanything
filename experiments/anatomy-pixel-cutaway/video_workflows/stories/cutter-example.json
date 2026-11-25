@@ -1,0 +1,20 @@
+{
+  "kind": "pixel",
+  "mechanism": "clipper",
+  "variant": "saw",
+  "series": "AFTER HOURS ENGINEERING",
+  "edition": "04 / MOTION",
+  "title": ["A BLADE", "THAT SHUTTLES"],
+  "subtitle": "A compact reciprocating cutter",
+  "footer": "SCHEMATIC / EXAMPLE SHAFT SPEED",
+  "track": ["TEETH", "DRIVE", "CUT"],
+  "fps": 60,
+  "max_rpm": 3600,
+  "shaft_per_turn": 1,
+  "seed": 91,
+  "beats": [
+    {"seconds": 3, "badge": "01 / CUTTER", "heading": "The cutting edge", "copy": "A row of teeth travels in a line.", "rpm": [2400, 2400], "speed": [0.025, 0.025], "view": "teeth", "highlight": 0},
+    {"seconds": 4, "badge": "02 / LINKAGE", "heading": "Watch the drive pin", "copy": "The offset pin pushes the slider.", "rpm": [2400, 2400], "speed": [0.025, 0.025], "view": "cam", "highlight": 1},
+    {"seconds": 3, "badge": "03 / TOOL", "heading": "One repeatable stroke", "copy": "The travel stays the same as it speeds up.", "rpm": [2400, 3200], "speed": [0.025, 1], "view": "tool", "highlight": 2}
+  ]
+}

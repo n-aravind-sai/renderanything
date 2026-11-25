@@ -1,0 +1,17 @@
+{
+  "id": "cone-roll",
+  "channel": "pixel",
+  "platform": "shorts",
+  "title": "How Does This Cone Roll Uphill?",
+  "duration": 25.5,
+  "reference": "https://www.physics.purdue.edu/demos/display_page.php?item=1J-24",
+  "review": [0.45, 1.3, 3.2, 5.5, 7.9, 10.2, 12.8, 14.4, 16.7, 18.2, 21.2, 24.25],
+  "beats": [
+    {"start": 0, "title": ["THIS CONE", "ROLLS UPHILL?"], "voice": "How is this cone rolling uphill?"},
+    {"start": 4.4, "title": ["WATCH", "THE AMBER DOT"], "voice": "Watch the amber dot. The center drops as the rails climb."},
+    {"start": 8.6, "title": ["WIDER RAILS.", "LOWER CENTER."], "voice": "As the rails spread, they touch nearer the tips. The cone sits lower."},
+    {"start": 13.7, "title": ["SAME SLOPE.", "PARALLEL RAILS."], "voice": "Keep the slope. Set both rails parallel."},
+    {"start": 17.7, "title": ["RELEASE IT", "AGAIN"], "voice": "Same cone. This time it rolls toward the low end."},
+    {"start": 22.35, "title": ["EITHER WAY,", "THE CENTER DROPS"], "voice": "Either way, its center drops."}
+  ]
+}

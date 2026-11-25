@@ -1,0 +1,183 @@
+{
+  "schema_version": "3.1",
+  "id": "differential-mode-a",
+  "channel": "@The_Motion_Labs",
+  "watermark": "THE MOTION LABS",
+  "title": "Why a Car Needs Two Wheel Speeds",
+  "mechanism": "differential",
+  "music": "car-wheel-speeds",
+  "story_arc": "6_beat_genius_wrapper",
+  "format": "short_9x16",
+  "fps": 30,
+  "ui_rules": {
+    "header_text": "WHY SPLIT THE AXLE?",
+    "header_max_sec": 3,
+    "caption_style": "1_to_2_words_bold",
+    "remove_status_pills": true
+  },
+  "audio": {
+    "voice": "am_michael:0.65,bm_daniel:0.35",
+    "speed": 1.12,
+    "trim_silence_db": -45,
+    "bgm_db": -26,
+    "vo_target_db": -4,
+    "sfx_db": -12,
+    "tail_pad_sec": 0.06,
+    "whisper_align": true
+  },
+  "loop_check": {
+    "opening_clause": "a mechanic trades one solid axle for two shafts and a handful of gears.",
+    "final_clause": "and that is exactly what changes when"
+  },
+  "trend_bridge": {
+    "source_trend": "Evergreen differential workshop demonstration selected from the uploaded blueprint. Current interest is unscored for this test.",
+    "bridge_mode": "DIRECT_MECHANISM",
+    "scores": [
+      2.5,
+      2.5,
+      0,
+      2.5
+    ],
+    "rubric_score": 7.5,
+    "evergreen_longform_bucket": "Hidden Mechanisms in Everyday Cars"
+  },
+  "sources": [
+    "https://www.eaton.com/br/en-us/products/differentials-traction-control/open-differential.html",
+    "https://caterpillar.scene7.com/is/content/Caterpillar/CM20150527-41706-20407",
+    "https://mechanics.ju.se/MachineElements/transmissions.html#the-differential"
+  ],
+  "beats": [
+    {
+      "id": "swap",
+      "role": "ABSURD_ACTION_HOOK",
+      "scene": "swap",
+      "narration": "a mechanic trades one solid axle for two shafts and a handful of gears.",
+      "min_visual_sec": 0,
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-latch-light.wav",
+          "progress": 0.56,
+          "gain": 0.68,
+          "pan": 0
+        }
+      ],
+      "caption_accents": {
+        "two": "motion",
+        "gears": "accent"
+      }
+    },
+    {
+      "id": "straight",
+      "role": "STAKES_SETUP",
+      "scene": "straight",
+      "narration": "A solid steel rod looks like the obvious way to drive two wheels, because on a straight road both tires turn at the same rate and the car rolls perfectly.",
+      "min_visual_sec": 0,
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.3,
+          "gain": 0.46,
+          "pan": 0
+        }
+      ],
+      "caption_accents": {
+        "solid": "accent",
+        "straight": "motion"
+      }
+    },
+    {
+      "id": "scrub",
+      "role": "NAIVE_DESIGN_FAILS",
+      "scene": "scrub",
+      "narration": "Then the car reaches a bend and the outside tire has farther to go, but the rod still forces both sides to spin together, so one tire has to scrub across the asphalt.",
+      "min_visual_sec": 0,
+      "transition_in": "impact_shake_6f",
+      "sfx_events": [
+        {
+          "kit": "foley/foley-plastic-slide.wav",
+          "progress": 0.5,
+          "gain": 0.9,
+          "pan": -0.25
+        }
+      ],
+      "caption_accents": {
+        "outside": "motion",
+        "scrub": "danger"
+      }
+    },
+    {
+      "id": "crisis",
+      "role": "ESCALATION_CRISIS",
+      "scene": "crisis",
+      "narration": "Try to force it around a tighter corner and both tires fight the pavement, winding up the driveline like a spring until a tire slips or a part gives way.",
+      "min_visual_sec": 0,
+      "punch_in": 1.13,
+      "badge": "LOAD RISING",
+      "sfx_events": [
+        {
+          "kit": "notifications/notification-alert-clear.wav",
+          "progress": 0.17,
+          "gain": 0.6,
+          "pan": 0
+        },
+        {
+          "kit": "impacts/impact-medium-hard.wav",
+          "progress": 0.72,
+          "gain": 0.72,
+          "pan": 0
+        }
+      ],
+      "caption_accents": {
+        "fight": "danger",
+        "slips": "danger"
+      }
+    },
+    {
+      "id": "reveal",
+      "role": "XRAY_REVEAL",
+      "scene": "xray",
+      "narration": "You see, the ring gear carries these little spider gears around with it, so on a straight road the spiders ride along without spinning on their pins, but once the inside wheel slows in a turn, the spiders spin on those pins too and the outside wheel speeds up by the same amount.",
+      "min_visual_sec": 0,
+      "transition_in": "xray_scan_06s",
+      "sfx_events": [
+        {
+          "kit": "whooshes/whoosh-fast-soft.wav",
+          "progress": 0,
+          "gain": 0.66,
+          "pan": 0
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.58,
+          "gain": 0.62,
+          "pan": 0
+        }
+      ],
+      "caption_accents": {
+        "spider": "accent",
+        "inside": "motion",
+        "outside": "motion"
+      }
+    },
+    {
+      "id": "payoff",
+      "role": "IRONIC_PAYOFF_AND_LOOP",
+      "scene": "payoff",
+      "narration": "Now the same car runs the same curve, with one tire rolling the short path and the other rolling the long one, and that is exactly what changes when",
+      "min_visual_sec": 0,
+      "transition_in": "split_wipe_5f",
+      "sfx_events": [
+        {
+          "kit": "notifications/notification-success-chime.wav",
+          "progress": 0.44,
+          "gain": 0.71,
+          "pan": 0
+        }
+      ],
+      "caption_accents": {
+        "short": "motion",
+        "long": "accent"
+      }
+    }
+  ]
+}

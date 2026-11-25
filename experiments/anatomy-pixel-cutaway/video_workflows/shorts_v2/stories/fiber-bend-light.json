@@ -1,0 +1,17 @@
+{
+  "id": "fiber-bend",
+  "channel": "pixel",
+  "platform": "shorts",
+  "title": "Can a Tight Bend Make Light Leak?",
+  "duration": 25.5,
+  "reference": "https://vlab.amrita.edu/index.php?brch=269&cnt=1&sim=1369&sub=59",
+  "review": [0.35, 0.86, 2.26, 3.66, 5.26, 8.8, 10.36, 12, 14.5, 16.8, 19.3, 23.7],
+  "beats": [
+    {"start": 0, "title": ["CAN A BEND", "DIM THIS LIGHT?"], "voice": "Can bending this fiber dim its light?"},
+    {"start": 4.1, "title": ["SAME SOURCE.", "TIGHTER BEND."], "voice": "The source stays on. Only the bend gets tighter."},
+    {"start": 8.0, "title": ["LIGHT LEAKS", "AT THE BEND"], "voice": "The core guides light. At a tight bend, some escapes."},
+    {"start": 13.3, "title": ["OPEN THE BEND.", "WATCH THE TIP."], "voice": "Now open up the bend. Watch the same tip."},
+    {"start": 17.4, "title": ["NOW THE TIP", "BRIGHTENS AGAIN"], "voice": "It brightens again with the source at the same power."},
+    {"start": 22.1, "title": ["TIGHTER BEND.", "MORE LIGHT LOST."], "voice": "A tighter bend can cost you light."}
+  ]
+}

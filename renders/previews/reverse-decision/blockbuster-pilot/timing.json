@@ -1,0 +1,53 @@
+{
+  "count": 1244,
+  "beats": [
+    {
+      "scene": "offer",
+      "frame": 0,
+      "count": 131,
+      "narration": "Blockbuster could've bought Netflix for fifty million dollars. It passed."
+    },
+    {
+      "scene": "pitch",
+      "frame": 131,
+      "count": 163,
+      "narration": "It was the year two thousand. Netflix offered to run Blockbuster's online rentals."
+    },
+    {
+      "scene": "mail",
+      "frame": 294,
+      "count": 171,
+      "narration": "Pick a movie online. A DVD comes in the mail. The video store becomes optional."
+    },
+    {
+      "scene": "closed",
+      "frame": 465,
+      "count": 136,
+      "narration": "Ten years later, Blockbuster filed for Chapter Eleven bankruptcy."
+    },
+    {
+      "scene": "rewind",
+      "frame": 601,
+      "count": 75,
+      "narration": ""
+    },
+    {
+      "scene": "test",
+      "frame": 676,
+      "count": 210,
+      "narration": "What if they tested it first? Start with three stores. Order online. Return the disc at the counter."
+    },
+    {
+      "scene": "real",
+      "frame": 886,
+      "count": 233,
+      "narration": "Blockbuster actually offered store returns for mail rentals in two thousand six. What could it have learned six years earlier?"
+    },
+    {
+      "scene": "question",
+      "frame": 1119,
+      "count": 125,
+      "narration": "Would you buy Netflix, or test it first?"
+    }
+  ]
+}

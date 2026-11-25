@@ -1,0 +1,53 @@
+{
+  "count": 993,
+  "beats": [
+    {
+      "scene": "offer",
+      "frame": 0,
+      "count": 136,
+      "narration": "Ronald Wayne walked away from ten percent of Apple for eight hundred dollars."
+    },
+    {
+      "scene": "context",
+      "frame": 136,
+      "count": 169,
+      "narration": "He signed the original partnership in nineteen seventy six. Eleven days later he signed his way out."
+    },
+    {
+      "scene": "detail",
+      "frame": 305,
+      "count": 120,
+      "narration": "Wayne worried that if the business couldn't pay its bills, he might have to."
+    },
+    {
+      "scene": "result",
+      "frame": 425,
+      "count": 99,
+      "narration": "Apple went on without him. His ten percent was gone."
+    },
+    {
+      "scene": "rewind",
+      "frame": 524,
+      "count": 75,
+      "narration": ""
+    },
+    {
+      "scene": "alternate",
+      "frame": 599,
+      "count": 121,
+      "narration": "What if he stayed? The share stays on the contract. So does the risk."
+    },
+    {
+      "scene": "tradeoff",
+      "frame": 720,
+      "count": 185,
+      "narration": "If a supplier went unpaid, Wayne could still face the bill. A stake in a startup came with strings attached."
+    },
+    {
+      "scene": "question",
+      "frame": 905,
+      "count": 88,
+      "narration": "Would you keep the share or take the cash?"
+    }
+  ]
+}

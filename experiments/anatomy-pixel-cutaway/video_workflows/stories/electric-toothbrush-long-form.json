@@ -1,0 +1,78 @@
+{
+  "title": "How an Electric Toothbrush Turns Spin Into a Scrub",
+  "slug": "how-an-electric-toothbrush-works-long-form",
+  "fps": 30,
+  "duration": 225,
+  "narration": [
+    {
+      "start": 0,
+      "chapter": "One spin, two directions",
+      "voice": "Watch the pink bristles. They swing left, then right, and then left again. But look inside the handle. The motor keeps turning the same way. Somewhere between the motor and those bristles, one-way spin becomes a back-and-forth scrub."
+    },
+    {
+      "start": 14,
+      "chapter": "Inside the handle",
+      "voice": "Follow the brush from the outside in. A battery supplies electrical energy. The motor turns that into rotation at its shaft. The shaft carries the spin into the neck of the brush. Follow the blue shaft upward and look for the little gear at the end."
+    },
+    {
+      "start": 31,
+      "chapter": "The motor",
+      "voice": "The middle of the motor turns. The outside stays put. Our cutaway keeps this simplified so you can follow the moving rotor. Pick the bright mark on the middle. It keeps coming around in the same direction, even when the bristles reverse."
+    },
+    {
+      "start": 48,
+      "chapter": "The gears",
+      "voice": "Now watch the two teeth that touch. The small gear drives the larger one, so the two gears turn in opposite directions. Each gear still keeps its own direction. So the gears pass the spin along, but we still have to explain why the brush rocks."
+    },
+    {
+      "start": 65,
+      "chapter": "The pin's orbit",
+      "voice": "Find the gold pin. It sits off to one side of the larger gear's center. As the gear turns, the pin travels around that center in a circle. Watch its trail as we slow it down. The key is the gap between the two dots."
+    },
+    {
+      "start": 84,
+      "chapter": "The slotted rocker",
+      "voice": "The pin rides inside a slot in the green rocker. The rocker pivots around the center of the brush head. As the pin goes around, it can slide along the slot. Sideways movement pushes the rocker, and the brush head turns with it."
+    },
+    {
+      "start": 103,
+      "chapter": "Test 1 · Center the pin",
+      "voice": "Let's move the pin to the exact center and keep the motor turning. The gear still spins, but its center stays in the same place. The pin stays there too. Watch the green rocker. With no sideways push, its angle stays flat and the bristles stop rocking."
+    },
+    {
+      "start": 125,
+      "chapter": "Test 2 · Change the offset",
+      "voice": "Now move the pin a little off center on one side, and farther out on the other. Both gears turn at the same rate. Look at the arcs beside the brush heads. The farther-out pin follows a bigger circle, so this model gives the rocker a wider swing."
+    },
+    {
+      "start": 145,
+      "chapter": "Put it together",
+      "voice": "Pull back to the whole drive. The battery feeds the motor, the shaft turns the gears, the gold pin moves in a circle, and the slot turns that motion into a swing. Follow the same pink tuft. It's attached to the head, so it changes direction with the rocker."
+    },
+    {
+      "start": 166,
+      "chapter": "Change the playback speed",
+      "voice": "Run the same model faster. The pink tuft covers the same arc each time. What changes is how quickly it makes the trip. Slow it again and check the two ends of the swing. The head reverses there, while the pin and motor keep turning."
+    },
+    {
+      "start": 185,
+      "chapter": "At the bristles",
+      "voice": "Bring the brush up to the tooth. The head may only turn through a small arc, but each pass sweeps the bristle tips across the same patch. Here you can watch the colored specks clear in an illustrated scrub. The cutaway shows where those repeated passes come from."
+    },
+    {
+      "start": 205,
+      "chapter": "The whole motion in three marks",
+      "voice": "Follow the three marks one last time. Blue goes around the shaft. Gold goes around the gear's center. Pink swings back and forth at the brush head. The off-center pin and the slotted rocker are what connect those two kinds of motion in this design."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electrically driven toothbrush, EP0094490B1",
+      "url": "https://patents.google.com/patent/EP0094490B1/en"
+    },
+    {
+      "title": "Drive unit and personal-care device, US20220265408A1",
+      "url": "https://patents.google.com/patent/US20220265408A1/en"
+    }
+  ]
+}

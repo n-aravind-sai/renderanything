@@ -1,0 +1,34 @@
+{
+  "title": "How Does an Electric Toothbrush Work?",
+  "slug": "how-an-electric-toothbrush-works-pixel-cutaway",
+  "duration": 24.27,
+  "fps": 30,
+  "voice_speed": 1.16,
+  "narration": [
+    {
+      "start": 0,
+      "voice": "The head rocks back and forth. Why does the motor only spin one way?"
+    },
+    {
+      "start": 4.05,
+      "voice": "The battery powers a motor. Watch its shaft turn."
+    },
+    {
+      "start": 8.2,
+      "voice": "The gear carries an off-center pin. It slides in a slot and rocks the lever."
+    },
+    {
+      "start": 13.12,
+      "voice": "The lever turns the bristles. Now watch the whole mechanism speed up."
+    },
+    {
+      "start": 17.55,
+      "voice_until": 20.25,
+      "voice": "One-way spin becomes a back-and-forth scrub."
+    }
+  ],
+  "sources": [
+    "https://patents.google.com/patent/EP0094490B1/en",
+    "https://patents.google.com/patent/US20220265408A1/en"
+  ]
+}

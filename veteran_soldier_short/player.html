@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Veteran Soldier · Enemy Camp Infiltration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #05080C;
+      color: #E2E8F0;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #F8FAFC;
+      letter-spacing: -0.5px;
+      text-transform: uppercase;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 12px;
+      background: rgba(70, 255, 140, 0.1);
+      border: 1px solid rgba(70, 255, 140, 0.3);
+      color: #46FF8C;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+    }
+    .main-container {
+      display: flex;
+      gap: 32px;
+      align-items: flex-start;
+      max-width: 1080px;
+      width: 100%;
+      justify-content: center;
+    }
+    .phone-stage {
+      position: relative;
+      width: 360px;
+      height: 640px;
+      background: #06090E;
+      border-radius: 36px;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.9), 0 0 0 10px #151D2A;
+      flex-shrink: 0;
+    }
+    canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+    .controls-panel {
+      flex: 1;
+      background: #0D131C;
+      border: 1px solid #1E293B;
+      border-radius: 20px;
+      padding: 24px;
+      max-width: 480px;
+    }
+    .controls-panel h2 {
+      font-size: 16px;
+      margin-bottom: 14px;
+      color: #94A3B8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .intel-card {
+      background: #131A26;
+      border: 1px solid #243044;
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      transition: all 0.2s ease;
+    }
+    .intel-card.active {
+      border-color: #46FF8C;
+      background: rgba(70, 255, 140, 0.08);
+      transform: translateX(4px);
+    }
+    .intel-title {
+      font-weight: 600;
+      font-size: 13px;
+      color: #F8FAFC;
+    }
+    .intel-desc {
+      font-size: 12px;
+      color: #94A3B8;
+      margin-top: 3px;
+      line-height: 1.4;
+    }
+    .playback-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .scrubber {
+      width: 100%;
+      cursor: pointer;
+      accent-color: #46FF8C;
+    }
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    button {
+      background: #16A34A;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #15803D;
+    }
+    .btn-secondary {
+      background: #334155;
+    }
+    .btn-secondary:hover {
+      background: #475569;
+    }
+    .time-disp {
+      font-family: monospace;
+      font-size: 14px;
+      color: #94A3B8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>The Veteran Soldier</h1>
+    <div class="badge">Tactical Infiltration · 30-Second Cinematic Masterclass</div>
+  </header>
+
+  <div class="main-container">
+    <div class="phone-stage">
+      <video id="videoEl" src="veteran_soldier_silent_hunter.mp4" playsinline></video>
+      <canvas id="animCanvas" width="540" height="960"></canvas>
+    </div>
+
+    <div class="controls-panel">
+      <h2>Tactical Infiltration Phases</h2>
+
+      <div class="intel-card" id="card-wire">
+        <div class="intel-title">1. Perimeter Concealment (00:00 - 00:07)</div>
+        <div class="intel-desc">300m behind enemy lines. Soldier motionless in mud beneath supply crates.</div>
+      </div>
+
+      <div class="intel-card" id="card-sweep">
+        <div class="intel-title">2. Searchlight Graze (00:07 - 00:14)</div>
+        <div class="intel-desc">Tower searchlight sweeps past boots every 4 min. 48 BPM steady pulse.</div>
+      </div>
+
+      <div class="intel-card" id="card-map">
+        <div class="intel-title">3. Infiltration Map & Blind Spot (00:14 - 00:21)</div>
+        <div class="intel-desc">Guard rotation analysis reveals a critical 6-second blind spot window.</div>
+      </div>
+
+      <div class="intel-card" id="card-target">
+        <div class="intel-title">4. Target Lock: Comm-Tent (00:21 - 00:27)</div>
+        <div class="intel-desc">Optical crosshairs track the officer unlocking the command radio tent.</div>
+      </div>
+
+      <div class="intel-card" id="card-strike">
+        <div class="intel-title">5. Lightning Strike (00:27 - 00:35)</div>
+        <div class="intel-desc">Blade drawn. Lightning flash. Patience is the ultimate weapon.</div>
+      </div>
+
+      <div class="playback-bar">
+        <input type="range" id="scrubber" class="scrubber" min="0" max="35" step="0.05" value="0">
+        <div class="btn-row">
+          <button id="playBtn">Play / Pause</button>
+          <button id="toggleModeBtn" class="btn-secondary">Switch to Rendered MP4</button>
+          <span class="time-disp" id="timeDisp">00:00 / 00:35</span>
+        </div>
+      </div>
+
+      <audio id="audioEl" src="audio_mix.wav" preload="auto"></audio>
+    </div>
+  </div>
+
+  <script>
+    const canvas = document.getElementById('animCanvas');
+    const ctx = canvas.getContext('2d');
+    const videoEl = document.getElementById('videoEl');
+    const audioEl = document.getElementById('audioEl');
+    const playBtn = document.getElementById('playBtn');
+    const scrubber = document.getElementById('scrubber');
+    const timeDisp = document.getElementById('timeDisp');
+    const toggleModeBtn = document.getElementById('toggleModeBtn');
+
+    let isVideoMode = false;
+    let isPlaying = false;
+    let currentTime = 0;
+    const duration = 34.97;
+
+    let wordsData = null;
+    fetch('words.json').then(r => r.json()).then(d => { wordsData = d; });
+
+    function update(dt) {
+      if (isPlaying && !isVideoMode) {
+        currentTime += dt;
+        if (currentTime >= duration) currentTime = 0;
+        audioEl.currentTime = currentTime;
+      } else if (isVideoMode) {
+        currentTime = videoEl.currentTime;
+      }
+      scrubber.value = currentTime;
+      timeDisp.textContent = `${Math.floor(currentTime).toString().padStart(2, '0')}:${Math.floor((currentTime % 1) * 100).toString().padStart(2, '0')} / 00:35`;
+
+      // Update active cards
+      document.getElementById('card-wire').classList.toggle('active', currentTime < 7.0);
+      document.getElementById('card-sweep').classList.toggle('active', currentTime >= 7.0 && currentTime < 14.0);
+      document.getElementById('card-map').classList.toggle('active', currentTime >= 14.0 && currentTime < 21.0);
+      document.getElementById('card-target').classList.toggle('active', currentTime >= 21.0 && currentTime < 27.5);
+      document.getElementById('card-strike').classList.toggle('active', currentTime >= 27.5);
+
+      if (!isVideoMode) {
+        drawFrame(currentTime);
+      }
+    }
+
+    function drawFrame(t) {
+      const w = canvas.width, h = canvas.height;
+      const s = w / 540;
+
+      // Dark rainy base
+      ctx.fillStyle = '#06090E';
+      ctx.fillRect(0, 0, w, h);
+
+      // Distant Tower
+      ctx.fillStyle = '#101724';
+      ctx.fillRect(460 * s, 80 * s, 30 * s, 180 * s);
+
+      // Searchlight beam
+      if (t >= 6.0 && t <= 14.0) {
+        const sweepP = (t - 6.0) / 8.0;
+        ctx.fillStyle = 'rgba(100, 130, 180, 0.22)';
+        ctx.beginPath();
+        ctx.moveTo(475 * s, 90 * s);
+        const targetX = 540 * s - sweepP * 500 * s;
+        ctx.lineTo(targetX - 100 * s, 600 * s);
+        ctx.lineTo(targetX + 60 * s, 600 * s);
+        ctx.fill();
+      }
+
+      // Muddy ground
+      ctx.fillStyle = '#17130F';
+      ctx.fillRect(0, 600 * s, w, 360 * s);
+
+      // Crates & Netting
+      ctx.fillStyle = '#261F17';
+      ctx.fillRect(40 * s, 540 * s, 160 * s, 140 * s);
+
+      // Soldier in Camo
+      const cx = 180 * s, cy = 600 * s;
+      const breath = Math.sin(t * 1.8) * 2 * s;
+
+      // Camo body
+      ctx.fillStyle = '#263622';
+      ctx.fillRect(cx - 50 * s, cy + 30 * s + breath, 100 * s, 90 * s);
+
+      // Head
+      ctx.fillStyle = '#9C7A62';
+      ctx.beginPath();
+      ctx.arc(cx, cy - 20 * s + breath, 34 * s, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Camo helmet
+      ctx.fillStyle = '#263622';
+      ctx.beginPath();
+      ctx.arc(cx, cy - 30 * s + breath, 38 * s, Math.PI, 0);
+      ctx.fill();
+
+      // Eyes
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(cx - 16 * s, cy - 22 * s + breath, 10 * s, 5 * s);
+      ctx.fillRect(cx + 6 * s, cy - 22 * s + breath, 10 * s, 5 * s);
+      ctx.fillStyle = '#111827';
+      ctx.fillRect(cx - 12 * s, cy - 22 * s + breath, 5 * s, 5 * s);
+      ctx.fillRect(cx + 8 * s, cy - 22 * s + breath, 5 * s, 5 * s);
+
+      // Tactical Display Card
+      ctx.fillStyle = '#080E12';
+      ctx.strokeStyle = '#22543D';
+      ctx.lineWidth = 2 * s;
+      ctx.beginPath();
+      ctx.roundRect(240 * s, 110 * s, 270 * s, 370 * s, 14 * s);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.save();
+      ctx.rect(240 * s, 110 * s, 270 * s, 370 * s);
+      ctx.clip();
+
+      if (t < 7.0) {
+        ctx.fillStyle = '#46FF8C';
+        ctx.font = `bold ${12 * s}px monospace`;
+        ctx.fillText('SECTOR 4 PERIMETER', 255 * s, 140 * s);
+        ctx.strokeStyle = '#22543D';
+        ctx.beginPath(); ctx.arc(375 * s, 280 * s, 80 * s, 0, Math.PI * 2); ctx.stroke();
+      } else if (t < 14.0) {
+        ctx.fillStyle = '#FF3B30';
+        ctx.font = `bold ${12 * s}px monospace`;
+        ctx.fillText('PATROL SWEEP INTERVAL', 255 * s, 140 * s);
+        ctx.fillStyle = '#46FF8C';
+        ctx.font = `bold ${16 * s}px monospace`;
+        ctx.fillText('PULSE: 48 BPM', 255 * s, 230 * s);
+        ctx.fillStyle = '#94A3B8';
+        ctx.font = `${11 * s}px monospace`;
+        ctx.fillText('STATUS: MOTIONLESS', 255 * s, 260 * s);
+      } else if (t < 21.0) {
+        ctx.fillStyle = '#46FF8C';
+        ctx.font = `bold ${12 * s}px monospace`;
+        ctx.fillText('6-SECOND BLIND SPOT', 255 * s, 140 * s);
+        // Base layout
+        ctx.fillStyle = '#16231E';
+        ctx.fillRect(265 * s, 170 * s, 220 * s, 160 * s);
+        // Waypoint
+        ctx.fillStyle = '#FF3B30';
+        ctx.beginPath(); ctx.arc(375 * s, 230 * s, 6 * s, 0, Math.PI * 2); ctx.fill();
+      } else if (t < 27.5) {
+        ctx.fillStyle = '#FF3B30';
+        ctx.font = `bold ${12 * s}px monospace`;
+        ctx.fillText('TARGET LOCK: COMM TENT', 255 * s, 140 * s);
+        // Crosshair
+        ctx.strokeStyle = '#FF3B30';
+        ctx.beginPath(); ctx.arc(375 * s, 280 * s, 60 * s, 0, Math.PI * 2); ctx.stroke();
+      } else {
+        ctx.fillStyle = '#46FF8C';
+        ctx.font = `bold ${13 * s}px monospace`;
+        ctx.fillText('STRIKE INITIATED', 255 * s, 140 * s);
+        ctx.fillStyle = '#F8FAFC';
+        ctx.font = `bold ${13 * s}px sans-serif`;
+        ctx.fillText('PATIENCE IS THE WEAPON', 255 * s, 240 * s);
+      }
+      ctx.restore();
+
+      // Rain
+      ctx.strokeStyle = 'rgba(150, 180, 220, 0.35)';
+      ctx.lineWidth = 1 * s;
+      for (let i = 0; i < 40; i++) {
+        const rx = (i * 27 * s + t * 90) % w;
+        const ry = (i * 49 * s + t * 700) % h;
+        ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx + 3 * s, ry + 18 * s); ctx.stroke();
+      }
+
+      // Dynamic subtitles
+      if (wordsData) {
+        const words = wordsData.words;
+        let actIdx = -1;
+        for (let i = 0; i < words.length; i++) {
+          if (words[i].start <= t && t <= words[i].end + 0.18) { actIdx = i; break; }
+        }
+        if (actIdx !== -1) {
+          const chunk = words.slice(Math.max(0, actIdx - 2), Math.min(words.length, actIdx + 2));
+          ctx.fillStyle = '#080E12';
+          ctx.beginPath();
+          ctx.roundRect(40 * s, 770 * s, 460 * s, 55 * s, 12 * s);
+          ctx.fill();
+
+          let curX = 60 * s;
+          chunk.forEach(w => {
+            const isAct = (w === words[actIdx]);
+            ctx.fillStyle = isAct ? '#FF3B30' : '#E2E8F0';
+            ctx.font = isAct ? `bold ${15 * s}px sans-serif` : `${14 * s}px sans-serif`;
+            ctx.fillText(w.word, curX, 804 * s);
+            curX += ctx.measureText(w.word + ' ').width;
+          });
+        }
+      }
+    }
+
+    let lastT = performance.now();
+    function loop(now) {
+      const dt = (now - lastT) / 1000;
+      lastT = now;
+      update(dt);
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+
+    playBtn.onclick = () => {
+      isPlaying = !isPlaying;
+      if (isVideoMode) {
+        if (isPlaying) videoEl.play(); else videoEl.pause();
+      } else {
+        if (isPlaying) audioEl.play(); else audioEl.pause();
+      }
+    };
+
+    scrubber.oninput = (e) => {
+      currentTime = parseFloat(e.target.value);
+      if (isVideoMode) videoEl.currentTime = currentTime;
+      else audioEl.currentTime = currentTime;
+    };
+
+    toggleModeBtn.onclick = () => {
+      isVideoMode = !isVideoMode;
+      if (isVideoMode) {
+        canvas.style.display = 'none';
+        videoEl.style.display = 'block';
+        videoEl.currentTime = currentTime;
+        if (isPlaying) videoEl.play();
+        toggleModeBtn.textContent = 'Switch to Interactive Engine';
+      } else {
+        videoEl.style.display = 'none';
+        canvas.style.display = 'block';
+        videoEl.pause();
+        audioEl.currentTime = currentTime;
+        if (isPlaying) audioEl.play();
+        toggleModeBtn.textContent = 'Switch to Rendered MP4';
+      }
+    };
+  </script>
+</body>
+</html>

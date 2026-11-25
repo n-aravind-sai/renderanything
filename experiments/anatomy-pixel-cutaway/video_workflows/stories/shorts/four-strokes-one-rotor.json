@@ -1,0 +1,20 @@
+{
+  "kind": "pixel",
+  "treatment": "short",
+  "mechanism": "wankel",
+  "title": ["FOUR STROKES.", "ONE ROTOR."],
+  "platform": "shorts",
+  "track": ["INTAKE", "SQUEEZE", "POWER", "EXHAUST"],
+  "fps": 30,
+  "max_rpm": 8000,
+  "shaft_per_turn": 3,
+  "seed": 74,
+  "beats": [
+    {"seconds": 1.6, "heading": "Follow the bright dot", "copy": "It marks one chamber of a Wankel engine.", "rpm": [900, 900], "speed": [0.0135416666667, 0.0135416666667], "reset_turns": 0.475, "zoom": [0.96, 1.05], "mark_chamber": true},
+    {"seconds": 2.4, "heading": "Intake", "copy": "The chamber grows and draws in mix.", "rpm": [900, 900], "speed": [0.0208333333333, 0.0208333333333], "zoom": [1.05, 1.08], "mark_chamber": true, "highlight": 0},
+    {"seconds": 2.6, "heading": "Compression", "copy": "The shrinking chamber squeezes the mix.", "rpm": [900, 900], "speed": [0.0192307692308, 0.0192307692308], "zoom": [1.08, 1.08], "mark_chamber": true, "highlight": 1},
+    {"seconds": 3.0, "heading": "A spark starts the power stroke", "copy": "Expanding gas drives the rotor.", "rpm": [900, 900], "speed": [0.0166666666667, 0.0166666666667], "zoom": [1.08, 1.08], "mark_chamber": true, "highlight": 2, "spark_after": 0.03334, "accent_at": 0.03334},
+    {"seconds": 2.4, "heading": "Exhaust", "copy": "The chamber shrinks and clears gas.", "rpm": [900, 900], "speed": [0.0208333333333, 0.0208333333333], "zoom": [1.08, 1.02], "mark_chamber": true, "highlight": 3},
+    {"seconds": 2.0, "heading": "Three chambers keep cycling", "copy": "One triangular rotor does it all.", "rpm": [900, 3300], "speed": [0.0208333333333, 0.9], "zoom": [1.02, 0.96], "accent": true}
+  ]
+}

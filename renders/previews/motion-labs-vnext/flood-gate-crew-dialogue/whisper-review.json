@@ -1,0 +1,34 @@
+[
+  {
+    "beat": "powered",
+    "expected": [
+      "Cole"
+    ],
+    "heard": [
+      "Coal"
+    ]
+  },
+  {
+    "beat": "powered",
+    "expected": [],
+    "heard": [
+      "They"
+    ]
+  },
+  {
+    "beat": "blackout",
+    "expected": [
+      "They"
+    ],
+    "heard": []
+  },
+  {
+    "beat": "blackout",
+    "expected": [
+      "Power's"
+    ],
+    "heard": [
+      "Powers"
+    ]
+  }
+]

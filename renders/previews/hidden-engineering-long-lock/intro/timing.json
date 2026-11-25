@@ -1,0 +1,29 @@
+{
+  "key": "intro",
+  "name": "Four Hidden Engineering Tricks",
+  "beats": [
+    {
+      "scene": "montage",
+      "title": "The problems hiding in plain sight",
+      "text": "A crack starts at a window corner. A tire slides sideways through a turn. A train takes a bend on two wheels that spin together. And a falling elevator finds something to grab. Four ordinary machines. Four places where the obvious design runs into a problem.",
+      "principle": "Crack \u00b7 Scrub \u00b7 Overspeed",
+      "note": "Follow the force",
+      "frame": 0,
+      "count": 474,
+      "speech_start": 15.364281014694058,
+      "speech_end": 466.4156736603553
+    },
+    {
+      "scene": "preview",
+      "title": "Watch what changes",
+      "text": "We\u2019ll run each machine with one part simplified, then open it up and run it again. Watch the point where the load, the wheel, or the brake touches something. That tiny contact tells you what the whole machine is about to do.",
+      "principle": "Failure \u2192 X-ray \u2192 Replay",
+      "note": "Four matched tests",
+      "frame": 474,
+      "count": 365,
+      "speech_start": 478.1217925286936,
+      "speech_end": 830.9515315447036
+    }
+  ],
+  "count": 839
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "seatbelt",
+    "title": "Why Does a Seat Belt Lock When You Yank It?",
+    "slug": "why-a-seat-belt-locks-pixel-cutaway",
+    "duration": 28,
+    "chapters": [
+      [
+        "YANK THE BELT",
+        "SAME BELT. TWO PULLS."
+      ],
+      [
+        "INSIDE THE PILLAR",
+        "THE REEL"
+      ],
+      [
+        "THE INERTIA SENSOR",
+        "THE FLYWHEEL LAGS"
+      ],
+      [
+        "THE CONTACT",
+        "THE LOCK BAR CATCHES"
+      ],
+      [
+        "BACK IN THE CAR",
+        "THE BELT STOPS"
+      ]
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "voice": "Same seat belt. Pull slowly, and it slides. Yank it, and it locks."
+      },
+      {
+        "start": 5,
+        "voice": "The belt is wound around a reel. A small flywheel normally turns with it."
+      },
+      {
+        "start": 10.9,
+        "voice": "A sudden pull spins the reel up faster than the flywheel can follow."
+      },
+      {
+        "start": 16.7,
+        "voice": "That lag trips a lock bar. It catches the ratchet and stops the reel."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Web-sensitive retractor patent",
+        "url": "https://patents.google.com/patent/US5014926A/en"
+      },
+      {
+        "label": "NHTSA seat-belt campaign",
+        "url": "https://www.trafficsafetymarketing.gov/safety-topics/seat-belt-safety/click-it-or-ticket"
+      }
+    ],
+    "description": "The same belt slides when you pull slowly and locks when you yank it. Follow the reel, inertial flywheel and lock bar in one web-sensitive design.",
+    "tags": "#SeatBelt #Engineering #HowItWorks #PixelCutaway",
+    "score": [
+      23,
+      18,
+      19,
+      17,
+      10
+    ]
+  },
+  {
+    "id": "microwave",
+    "title": "Why Can You See Through a Microwave Door?",
+    "slug": "why-you-can-see-through-a-microwave-door-pixel-cutaway",
+    "duration": 26,
+    "chapters": [
+      [
+        "THROUGH THE WINDOW",
+        "WHY THE TINY HOLES?"
+      ],
+      [
+        "INSIDE THE DOOR",
+        "THE METAL MESH"
+      ],
+      [
+        "WAVELENGTH TEST",
+        "VISIBLE LIGHT PASSES"
+      ],
+      [
+        "WAVELENGTH TEST",
+        "MICROWAVES REFLECT"
+      ],
+      [
+        "BACK IN THE KITCHEN",
+        "SAME MESH. TWO OUTCOMES."
+      ]
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "voice": "You can see dinner spinning through the door. Why do the microwaves stay inside?"
+      },
+      {
+        "start": 5,
+        "voice": "Zoom into the window. Behind the glass is a metal screen full of tiny holes."
+      },
+      {
+        "start": 10.8,
+        "voice": "Visible light has a much shorter wavelength than the holes, so it passes through."
+      },
+      {
+        "start": 16.3,
+        "voice": "Cooking microwaves have a much longer wavelength. The metal screen reflects most of them back inside."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Caltech non-ionizing radiation manual",
+        "url": "https://safety.caltech.edu/documents/17971/Non-Ionizing_Radiation_Manual.pdf"
+      },
+      {
+        "label": "USDA Thanksgiving feature",
+        "url": "https://usda.azureedge.us/about-usda/news/press-releases/2026/11/13/recipe-safe-thanksgiving"
+      }
+    ],
+    "description": "Why can you watch the turntable through a microwave door? Compare visible light and cooking microwaves at the same metal mesh.",
+    "tags": "#Microwave #Physics #Engineering #PixelCutaway",
+    "score": [
+      22,
+      17,
+      19,
+      18,
+      11
+    ]
+  },
+  {
+    "id": "impact",
+    "title": "Why Does an Impact Driver Suddenly Start Hammering?",
+    "slug": "why-an-impact-driver-starts-hammering-pixel-cutaway",
+    "duration": 30,
+    "chapters": [
+      [
+        "WHEN THE SCREW RESISTS",
+        "WHY THE SUDDEN CLACK?"
+      ],
+      [
+        "INSIDE THE TOOL",
+        "THE ROTATING HAMMER"
+      ],
+      [
+        "UNDER LOAD",
+        "THE SPRING COMPRESSES"
+      ],
+      [
+        "THE STRIKE",
+        "HAMMER MEETS ANVIL"
+      ],
+      [
+        "BACK AT THE BIT",
+        "SPIN. STRIKE. REPEAT."
+      ]
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "voice": "This screw turns smoothly. Then it hits resistance, and the driver starts hammering."
+      },
+      {
+        "start": 5.4,
+        "voice": "Inside, the motor turns a hammer that drives the anvil attached to the bit."
+      },
+      {
+        "start": 11.1,
+        "voice": "When the bit slows, the hammer rides back on a ramp and compresses a spring."
+      },
+      {
+        "start": 17.3,
+        "voice": "The spring drives the hammer forward. It strikes the anvil sideways, twisting the screw a step."
+      },
+      {
+        "start": 24.4,
+        "voice_until": 27.2,
+        "voice": "Each strike turns it a little farther."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rotary impact tool patent",
+        "url": "https://patents.google.com/patent/US20200215668A1/en"
+      },
+      {
+        "label": "November tool sale",
+        "url": "https://www.homedepot.com/b/Tools/Black-Friday-Deals/N-5yc1vZc1xyZ1z1zdoh"
+      }
+    ],
+    "description": "Follow the hammer, spring and anvil inside one impact driver to see why a smooth spin turns into a series of twisting blows.",
+    "tags": "#ImpactDriver #Tools #Engineering #PixelCutaway",
+    "score": [
+      23,
+      19,
+      20,
+      17,
+      10
+    ]
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "shot": "approach",
+    "frame_start": 0,
+    "frame_end_exclusive": 83,
+    "voice_end_frame": 80.4,
+    "narration": "This chair slows down. Look at the cable.",
+    "focal_part": "Incoming chair and cable",
+    "action": "Approach the return terminal with the orange end panel in view.",
+    "foley": []
+  },
+  {
+    "shot": "release",
+    "frame_start": 83,
+    "frame_end_exclusive": 217,
+    "voice_end_frame": 214.4,
+    "narration": "Inside the station, a rail presses a lever and opens the grip.",
+    "focal_part": "Lever, jaw and support rollers",
+    "action": "Open the spring-biased grip while the support track carries the chair.",
+    "foley": [
+      {
+        "seconds": 4.9553,
+        "frame": 149,
+        "cue": "metal"
+      },
+      {
+        "seconds": 6.0273,
+        "frame": 181,
+        "cue": "catch"
+      }
+    ]
+  },
+  {
+    "shot": "boarding",
+    "frame_start": 217,
+    "frame_end_exclusive": 381,
+    "voice_end_frame": 362.8,
+    "narration": "The chair rides on its own track. A row of tires slows it for boarding.",
+    "focal_part": "Conveyor tires, boots and seat",
+    "action": "Follow the tire line to the skier. Hold the planted boots through seating.",
+    "foley": [
+      {
+        "seconds": 7.3733,
+        "frame": 221,
+        "cue": "metal"
+      },
+      {
+        "seconds": 7.7803,
+        "frame": 233,
+        "cue": "metal"
+      },
+      {
+        "seconds": 8.1873,
+        "frame": 246,
+        "cue": "metal"
+      },
+      {
+        "seconds": 8.5943,
+        "frame": 258,
+        "cue": "metal"
+      },
+      {
+        "seconds": 9.0013,
+        "frame": 270,
+        "cue": "metal"
+      },
+      {
+        "seconds": 9.4083,
+        "frame": 282,
+        "cue": "metal"
+      },
+      {
+        "seconds": 9.8153,
+        "frame": 294,
+        "cue": "metal"
+      },
+      {
+        "seconds": 10.2223,
+        "frame": 307,
+        "cue": "metal"
+      },
+      {
+        "seconds": 10.6293,
+        "frame": 319,
+        "cue": "metal"
+      },
+      {
+        "seconds": 11.0363,
+        "frame": 331,
+        "cue": "metal"
+      },
+      {
+        "seconds": 11.4433,
+        "frame": 343,
+        "cue": "metal"
+      },
+      {
+        "seconds": 11.8503,
+        "frame": 356,
+        "cue": "metal"
+      },
+      {
+        "seconds": 12.2573,
+        "frame": 368,
+        "cue": "metal"
+      },
+      {
+        "seconds": 12.3829,
+        "frame": 371,
+        "cue": "crunch"
+      },
+      {
+        "seconds": 12.4977,
+        "frame": 375,
+        "cue": "thud"
+      },
+      {
+        "seconds": 12.6643,
+        "frame": 380,
+        "cue": "metal"
+      }
+    ]
+  },
+  {
+    "shot": "speed",
+    "frame_start": 381,
+    "frame_end_exclusive": 511,
+    "voice_end_frame": 507.9,
+    "narration": "Farther along, faster tires bring the chair back up to cable speed.",
+    "focal_part": "Chair and cable side by side",
+    "action": "Follow the tire drive to the exit as the occupied chair gains speed.",
+    "foley": []
+  },
+  {
+    "shot": "grip",
+    "frame_start": 511,
+    "frame_end_exclusive": 659,
+    "voice_end_frame": 638.8,
+    "narration": "Once the speeds match, a spring closes the grip around the cable.",
+    "focal_part": "Spring and jaw",
+    "action": "Hold the contact and show the support track ending after the jaw closes.",
+    "foley": [
+      {
+        "seconds": 19.5493,
+        "frame": 586,
+        "cue": "metal"
+      },
+      {
+        "seconds": 19.5987,
+        "frame": 588,
+        "cue": "catch"
+      }
+    ]
+  },
+  {
+    "shot": "proof",
+    "frame_start": 659,
+    "frame_end_exclusive": 853,
+    "voice_end_frame": 849.8,
+    "narration": "One chair creeps through the station while the other heads uphill at full speed. And here comes another.",
+    "focal_part": "Boarding chair and uphill chair",
+    "action": "Compare both speeds in one frame. Return to the incoming-chair angle for the loop.",
+    "foley": []
+  }
+]

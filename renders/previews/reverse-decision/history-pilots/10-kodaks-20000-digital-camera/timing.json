@@ -1,0 +1,53 @@
+{
+  "count": 1181,
+  "beats": [
+    {
+      "scene": "offer",
+      "frame": 0,
+      "count": 142,
+      "narration": "Kodak shipped a digital camera that started at about twenty thousand dollars."
+    },
+    {
+      "scene": "context",
+      "frame": 142,
+      "count": 184,
+      "narration": "In nineteen ninety one its first professional digital system came with a catch. The camera had a cable."
+    },
+    {
+      "scene": "detail",
+      "frame": 326,
+      "count": 139,
+      "narration": "Follow that cable. Every photo went to a separate storage box you carried with you."
+    },
+    {
+      "scene": "result",
+      "frame": 465,
+      "count": 177,
+      "narration": "For a newsroom, getting pictures out quickly was worth it. For families it was a very different pitch."
+    },
+    {
+      "scene": "rewind",
+      "frame": 642,
+      "count": 75,
+      "narration": ""
+    },
+    {
+      "scene": "alternate",
+      "frame": 717,
+      "count": 152,
+      "narration": "What if Kodak had funded a family camera alongside it? The box would be the first problem."
+    },
+    {
+      "scene": "tradeoff",
+      "frame": 869,
+      "count": 183,
+      "narration": "Smaller storage was the constraint. Kodak did launch a consumer point and shoot in nineteen ninety five."
+    },
+    {
+      "scene": "question",
+      "frame": 1052,
+      "count": 129,
+      "narration": "Would you sell to professionals first or bet on a camera for everyone?"
+    }
+  ]
+}

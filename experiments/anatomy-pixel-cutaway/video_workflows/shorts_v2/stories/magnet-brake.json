@@ -1,0 +1,15 @@
+{
+  "id": "magnet-brake",
+  "channel": "pixel",
+  "title": "The Tube That Slows a Falling Magnet",
+  "duration": 25,
+  "review": [0.33, 1.23, 2.2, 4.53, 8.3, 13.3, 18.27, 22.1, 24.63],
+  "beats": [
+    {"start": 0, "title": ["SAME MAGNETS.", "DIFFERENT FALL."], "caption": "Which hits first?", "voice": "Ready?", "voice_until": 0.91},
+    {"start": 3.1, "title": ["WHAT DID THE", "COPPER DO?"], "caption": "The magnet drops through a clear gap.", "voice": "The magnet isn't touching the copper. So what's slowing it down?"},
+    {"start": 7, "title": ["THE FALL MAKES", "ELECTRIC CURRENT"], "caption": "Current loops form in the copper wall.", "voice": "As it falls, its changing magnetic field drives loops of electric current in the copper."},
+    {"start": 12.3, "title": ["THE CURRENT", "FIGHTS THE FALL"], "caption": "The magnetic force acts upward.", "voice": "Those currents create their own magnetic field. The force pushes back against the fall."},
+    {"start": 17.1, "title": ["WHAT IF WE", "ADD A SLIT?"], "caption": "Same magnets. One tube has a slit.", "voice": "One tube gets a slit.", "voice_until": 18.72},
+    {"start": 21.5, "title": ["THE SLIT WEAKENS", "THE BRAKE"], "caption": "Some paths for current are broken.", "voice": "The slit interrupts current and weakens the brake."}
+  ]
+}

@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:01,300
+Flying this Thanksgiving?
+
+2
+00:00:01,700 --> 00:00:02,333
+Look at the corners
+
+3
+00:00:02,333 --> 00:00:02,967
+of your window.
+
+4
+00:00:03,433 --> 00:00:04,067
+Why would a sharp
+
+5
+00:00:04,067 --> 00:00:05,133
+corner be a problem?
+
+6
+00:00:05,333 --> 00:00:06,633
+At cruise, higher pressure
+
+7
+00:00:06,633 --> 00:00:08,233
+inside pushes outward and
+
+8
+00:00:08,233 --> 00:00:09,700
+stretches the fuselage skin.
+
+9
+00:00:10,333 --> 00:00:11,567
+Repeat that pressure cycle
+
+10
+00:00:11,567 --> 00:00:12,967
+over many flights and
+
+11
+00:00:12,967 --> 00:00:14,133
+a tiny fatigue crack
+
+12
+00:00:14,133 --> 00:00:14,667
+can grow.
+
+13
+00:00:14,967 --> 00:00:15,833
+Follow the load around
+
+14
+00:00:15,833 --> 00:00:16,400
+the cutout.
+
+15
+00:00:16,933 --> 00:00:18,133
+A sharp corner forces
+
+16
+00:00:18,133 --> 00:00:18,967
+the load around a
+
+17
+00:00:18,967 --> 00:00:20,567
+tight bend and concentrates
+
+18
+00:00:20,567 --> 00:00:21,533
+stress in a small
+
+19
+00:00:21,533 --> 00:00:21,967
+area.
+
+20
+00:00:22,167 --> 00:00:23,233
+Now change the shape.
+
+21
+00:00:23,833 --> 00:00:24,700
+Round the corners and
+
+22
+00:00:24,700 --> 00:00:25,533
+the load has a
+
+23
+00:00:25,533 --> 00:00:26,733
+smoother path around the
+
+24
+00:00:26,733 --> 00:00:27,133
+opening.
+
+25
+00:00:27,533 --> 00:00:28,433
+The peak stress at
+
+26
+00:00:28,433 --> 00:00:29,200
+the corner drops.
+
+27
+00:00:29,200 --> 00:00:30,467
+Run the same pressure
+
+28
+00:00:30,467 --> 00:00:31,833
+cycle on both shapes.
+
+29
+00:00:32,433 --> 00:00:33,067
+See how the rounded
+
+30
+00:00:33,067 --> 00:00:34,167
+one spreads the stress
+
+31
+00:00:34,167 --> 00:00:35,033
+across more of the
+
+32
+00:00:35,033 --> 00:00:35,333
+skin?
+
+33
+00:00:35,533 --> 00:00:36,167
+That curve you see
+
+34
+00:00:36,167 --> 00:00:37,267
+from your seat helps
+
+35
+00:00:37,267 --> 00:00:38,500
+the aircraft handle the
+
+36
+00:00:38,500 --> 00:00:39,533
+same pressure change,
+
+37
+00:00:40,033 --> 00:00:40,833
+flight after flight.

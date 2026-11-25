@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aircraft Jet Engine (High-Bypass Turbofan) · 3D WebGL Simulator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+    }
+
+    body {
+      background-color: #050811;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    #webgl-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    /* HUD Layout */
+    .hud-layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 10;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+    }
+
+    .interactive-element {
+      pointer-events: auto;
+    }
+
+    /* Top Navigation Bar */
+    .header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .title-panel {
+      background: rgba(10, 15, 28, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 14px 20px;
+      max-width: 520px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      margin-bottom: 6px;
+    }
+
+    .title-panel h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .title-panel p {
+      font-size: 13px;
+      color: #94a3b8;
+      line-height: 1.4;
+    }
+
+    /* Camera Preset Controls */
+    .camera-presets {
+      display: flex;
+      gap: 6px;
+      background: rgba(10, 15, 28, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 6px;
+    }
+
+    .preset-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: #94a3b8;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .preset-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .preset-btn.active {
+      background: #38bdf8;
+      color: #070d19;
+      font-weight: 600;
+      border-color: #38bdf8;
+    }
+
+    /* Right Telemetry Column */
+    .telemetry-column {
+      position: absolute;
+      top: 95px;
+      right: 20px;
+      width: 330px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      pointer-events: none;
+    }
+
+    .telemetry-card {
+      background: rgba(10, 15, 28, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 14px 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      pointer-events: auto;
+    }
+
+    .card-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #64748b;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .gauge-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+
+    .gauge-val {
+      font-family: monospace;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    /* Engine Stations Navigation */
+    .stations-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .station-btn {
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 11px;
+      color: #cbd5e1;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.2s ease;
+      text-align: left;
+    }
+
+    .station-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+
+    .station-btn.active {
+      border-color: #38bdf8;
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    /* Bottom Interactive Player & Throttle HUD */
+    .bottom-player {
+      background: rgba(10, 15, 28, 0.92);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 14px 22px;
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      pointer-events: auto;
+    }
+
+    .player-controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .transport-buttons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .control-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #e2e8f0;
+      border-radius: 6px;
+      padding: 7px 13px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .control-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .control-btn.primary {
+      background: #38bdf8;
+      color: #070d19;
+      border-color: #38bdf8;
+    }
+
+    .control-btn.primary:hover {
+      background: #7dd3fc;
+    }
+
+    .control-btn.active {
+      border-color: #38bdf8;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.15);
+    }
+
+    /* Throttle Slider */
+    .throttle-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      padding: 6px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .throttle-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .throttle-slider {
+      accent-color: #f97316;
+      cursor: pointer;
+      width: 140px;
+    }
+
+    .instruction-hint {
+      position: absolute;
+      bottom: 105px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 12px;
+      color: #64748b;
+      letter-spacing: 0.04em;
+      pointer-events: none;
+    }
+  </style>
+
+  <!-- Import map for local Three.js in workspace -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../three.js/build/three.module.js",
+        "three/addons/": "../three.js/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="webgl-canvas"></canvas>
+
+  <div class="hud-layer">
+    <!-- Top Header & Camera Presets -->
+    <div class="header-bar">
+      <div class="title-panel interactive-element">
+        <span class="badge">Dual-Spool High-Bypass Turbofan · 3D WebGL Simulator</span>
+        <h1>How a Jet Engine Works</h1>
+        <p>Air enters the giant front fan: 85% bypasses the core for quiet subsonic propulsive thrust; 15% is compressed 45:1 in the core, ignited with jet fuel at 1,700°C, and expanded through turbines to drive the dual concentric spools.</p>
+      </div>
+
+      <div class="camera-presets interactive-element">
+        <button class="preset-btn active" data-cam="cinematic">Cinematic Flyaround</button>
+        <button class="preset-btn" data-cam="front">Front Fan Inlet</button>
+        <button class="preset-btn" data-cam="cutaway">Side Cutaway View</button>
+        <button class="preset-btn" data-cam="core">Combustor & Turbine Core</button>
+        <button class="preset-btn" data-cam="exhaust">Exhaust Jet Nozzle</button>
+        <button class="preset-btn" data-cam="free">Free 3D Orbit</button>
+      </div>
+    </div>
+
+    <!-- Right Telemetry Panel -->
+    <div class="telemetry-column">
+      <!-- Cockpit Flight Deck Instruments -->
+      <div class="telemetry-card">
+        <div class="card-title">
+          <span>Flight Deck Engine Telemetry</span>
+          <span style="color:#10b981" id="engine-status-tag">NORMAL (CRUISE)</span>
+        </div>
+        <div class="gauge-row">
+          <span>N1 Low-Pressure Spool (Fan/LPT):</span>
+          <span class="gauge-val" style="color:#38bdf8" id="val-n1">78.5% RPM</span>
+        </div>
+        <div class="gauge-row">
+          <span>N2 High-Pressure Spool (HPC/HPT):</span>
+          <span class="gauge-val" style="color:#fbbf24" id="val-n2">88.2% RPM</span>
+        </div>
+        <div class="gauge-row">
+          <span>Net Propulsive Thrust:</span>
+          <span class="gauge-val" style="color:#f8fafc" id="val-thrust">34,500 lbf (153 kN)</span>
+        </div>
+        <div class="gauge-row">
+          <span>EGT (Exhaust Gas Temp):</span>
+          <span class="gauge-val" style="color:#f97316" id="val-egt">720 °C</span>
+        </div>
+        <div class="gauge-row">
+          <span>Overall Pressure Ratio (OPR):</span>
+          <span class="gauge-val" id="val-opr">42.5 : 1</span>
+        </div>
+        <div class="gauge-row">
+          <span>Bypass Ratio (Cold : Core):</span>
+          <span class="gauge-val" style="color:#38bdf8">10.2 : 1 (85% Bypass)</span>
+        </div>
+      </div>
+
+      <!-- Engine Stations Interactive Inspector -->
+      <div class="telemetry-card">
+        <div class="card-title">
+          <span>Engine Stations (Brayton Cycle)</span>
+          <span style="color:#94a3b8">Interactive</span>
+        </div>
+        <div class="stations-grid">
+          <button class="station-btn active" data-station="fan">
+            <span>1. Giant Front Fan & Inlet</span>
+            <span style="color:#38bdf8">85% Thrust</span>
+          </button>
+          <button class="station-btn" data-station="compressor">
+            <span>2. High-Pressure Compressor (HPC)</span>
+            <span style="color:#fbbf24">45:1 Ratio</span>
+          </button>
+          <button class="station-btn" data-station="combustor">
+            <span>3. Annular Combustor Chamber</span>
+            <span style="color:#f97316">1,700 °C Jet Flame</span>
+          </button>
+          <button class="station-btn" data-station="turbine">
+            <span>4. HPT & LPT Turbine Spools</span>
+            <span style="color:#ec4899">Shaft Work Extraction</span>
+          </button>
+          <button class="station-btn" data-station="nozzle">
+            <span>5. Core Mixer & Exhaust Nozzle</span>
+            <span style="color:#ef4444">High-Velocity Jet</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="instruction-hint">Drag mouse to orbit 3D camera · Scroll to zoom in/out · Advance throttle below</div>
+
+    <!-- Bottom Interactive Video Player HUD -->
+    <div class="bottom-player">
+      <div class="player-controls-row">
+        <div class="transport-buttons">
+          <button class="control-btn primary" id="btn-play">⏸ Pause Simulation</button>
+          <button class="control-btn active" id="btn-cowl">🔲 Nacelle Cutaway: ON</button>
+          <button class="control-btn active" id="btn-stream">💨 Airflow Streamlines: ON</button>
+          <button class="control-btn" id="btn-audio">🔊 Jet Sound: ON</button>
+        </div>
+
+        <div class="throttle-container">
+          <span class="throttle-label">Engine Throttle (Thrust Lever):</span>
+          <input type="range" id="throttle-slider" class="throttle-slider" min="20" max="100" value="75" step="1" />
+          <span id="throttle-pct-text" style="font-family:monospace;font-size:13px;font-weight:700;color:#f97316">75% (CRUISE)</span>
+        </div>
+
+        <button class="control-btn" id="btn-record">⏺ Record WebM</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main 3D Jet Engine Application -->
+  <script type="module">
+    import * as THREE from "three";
+    import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+    // -----------------------------------------------------------------
+    // 1. RENDERER, SCENE & STUDIO LIGHTING
+    // -----------------------------------------------------------------
+    const canvas = document.getElementById("webgl-canvas");
+    const renderer = new THREE.WebGLRenderer({
+      canvas,
+      antialias: true,
+      alpha: true,
+      powerPreference: "high-performance"
+    });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.35;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color("#050811");
+    scene.fog = new THREE.FogExp2("#050811", 0.0012);
+
+    const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 1, 3000);
+    camera.position.set(280, 120, 320);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.05;
+    controls.minDistance = 60;
+    controls.maxDistance = 800;
+    controls.target.set(0, 0, 0);
+
+    // Studio & Aerodynamic Lighting
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.75);
+    scene.add(ambientLight);
+
+    const sunLight = new THREE.DirectionalLight(0xffffff, 2.2);
+    sunLight.position.set(220, 300, 180);
+    sunLight.castShadow = true;
+    sunLight.shadow.mapSize.width = 2048;
+    sunLight.shadow.mapSize.height = 2048;
+    sunLight.shadow.bias = -0.0005;
+    scene.add(sunLight);
+
+    const blueSkyRim = new THREE.DirectionalLight(0x38bdf8, 1.8);
+    blueSkyRim.position.set(-250, 100, -200);
+    scene.add(blueSkyRim);
+
+    // Combustor Core PointLight (Casting dynamic fire glow inside engine)
+    const combustorLight = new THREE.PointLight(0xf97316, 3.5, 180, 1.5);
+    combustorLight.position.set(0, 0, 15);
+    scene.add(combustorLight);
+
+    // Floor Runway / Shadow Catcher Pedestal
+    const floorGeo = new THREE.CylinderGeometry(360, 360, 4, 64);
+    const floorMat = new THREE.MeshStandardMaterial({
+      color: 0x090e1a,
+      roughness: 0.85,
+      metalness: 0.15
+    });
+    const floor = new THREE.Mesh(floorGeo, floorMat);
+    floor.position.y = -105;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    // -----------------------------------------------------------------
+    // 2. MATERIALS PALETTE (PBR AIRCRAFT SUPERALLOYS & THERMAL GLOW)
+    // -----------------------------------------------------------------
+    const titaniumMat = new THREE.MeshStandardMaterial({
+      color: 0xcfd6df,
+      metalness: 0.92,
+      roughness: 0.22
+    });
+
+    const polishedFanMat = new THREE.MeshStandardMaterial({
+      color: 0xf1f5f9,
+      metalness: 0.96,
+      roughness: 0.14
+    });
+
+    const superalloyHptMat = new THREE.MeshStandardMaterial({
+      color: 0x94a3b8,
+      metalness: 0.85,
+      roughness: 0.35,
+      emissive: 0xf97316,
+      emissiveIntensity: 0.45
+    });
+
+    const combustorLinerMat = new THREE.MeshStandardMaterial({
+      color: 0x241408,
+      metalness: 0.6,
+      roughness: 0.45,
+      emissive: 0xf97316,
+      emissiveIntensity: 0.65
+    });
+
+    const nacelleMat = new THREE.MeshPhysicalMaterial({
+      color: 0x1e293b,
+      metalness: 0.2,
+      roughness: 0.18,
+      transmission: 0.84,
+      thickness: 10.0,
+      transparent: true,
+      opacity: 0.65
+    });
+
+    const cowlOuterMat = new THREE.MeshStandardMaterial({
+      color: 0xe2e8f0,
+      metalness: 0.4,
+      roughness: 0.3,
+      side: THREE.DoubleSide
+    });
+
+    const flameMat = new THREE.MeshBasicMaterial({
+      color: 0xfef08a,
+      transparent: true,
+      opacity: 0.75
+    });
+
+    // -----------------------------------------------------------------
+    // 3. JET ENGINE GEOMETRY CONSTRUCTION (DUAL-SPOOL HIGH-BYPASS)
+    // -----------------------------------------------------------------
+    // Engine axis is along Z:
+    // Z < 0: Front Inlet & Fan (Air Intake)
+    // Z = 0: Low-Pressure Booster & Core Inlet
+    // Z > 0: High-Pressure Core, Combustor, Turbine, Exhaust
+    const engineGroup = new THREE.Group();
+    scene.add(engineGroup);
+
+    // --- A. N1 LOW-PRESSURE SPOOL (Rotates together: Fan + LPC Booster + LPT + Inner Shaft) ---
+    const n1SpoolGroup = new THREE.Group();
+    engineGroup.add(n1SpoolGroup);
+
+    // Inner Concentric N1 Shaft
+    const n1ShaftGeo = new THREE.CylinderGeometry(4.5, 4.5, 290, 24);
+    const n1Shaft = new THREE.Mesh(n1ShaftGeo, titaniumMat);
+    n1Shaft.rotation.x = Math.PI / 2;
+    n1Shaft.position.z = 10;
+    n1SpoolGroup.add(n1Shaft);
+
+    // Spinner Cone with aerodynamic tip
+    const spinnerGeo = new THREE.ConeGeometry(22, 54, 32);
+    const spinner = new THREE.Mesh(spinnerGeo, polishedFanMat);
+    spinner.rotation.x = -Math.PI / 2;
+    spinner.position.z = -120;
+    n1SpoolGroup.add(spinner);
+
+    // Giant Front Swept Wide-Chord Fan Blades (22 Titanium Blades)
+    const FAN_BLADES_COUNT = 22;
+    const FAN_RADIUS = 92;
+    const fanHubGeo = new THREE.CylinderGeometry(24, 28, 22, 32);
+    const fanHub = new THREE.Mesh(fanHubGeo, titaniumMat);
+    fanHub.rotation.x = Math.PI / 2;
+    fanHub.position.z = -92;
+    n1SpoolGroup.add(fanHub);
+
+    for (let i = 0; i < FAN_BLADES_COUNT; i++) {
+      const angle = (i / FAN_BLADES_COUNT) * Math.PI * 2;
+      const bladeGroup = new THREE.Group();
+
+      // Swept composite blade geometry
+      const bladeGeo = new THREE.BoxGeometry(7, FAN_RADIUS - 22, 3.2);
+      const blade = new THREE.Mesh(bladeGeo, polishedFanMat);
+      blade.position.y = (FAN_RADIUS - 22) / 2 + 22;
+      blade.castShadow = true;
+
+      // Aerodynamic twist & chord sweep angle
+      blade.rotation.x = 0.45;
+      blade.rotation.y = 0.28;
+      bladeGroup.add(blade);
+
+      bladeGroup.rotation.z = angle;
+      bladeGroup.position.z = -92;
+      n1SpoolGroup.add(bladeGroup);
+    }
+
+    // Low-Pressure Booster (LPC) Stages (3 rotating blade discs behind fan, inside core inlet)
+    for (const bz of [-55, -42, -30]) {
+      const boosterHub = new THREE.Mesh(new THREE.CylinderGeometry(22, 22, 8, 24), titaniumMat);
+      boosterHub.rotation.x = Math.PI / 2;
+      boosterHub.position.z = bz;
+      n1SpoolGroup.add(boosterHub);
+
+      // Booster small blades
+      for (let j = 0; j < 18; j++) {
+        const ba = (j / 18) * Math.PI * 2;
+        const bMesh = new THREE.Mesh(new THREE.BoxGeometry(3.5, 14, 2), titaniumMat);
+        bMesh.position.set(28 * Math.cos(ba), 28 * Math.sin(ba), bz);
+        bMesh.rotation.z = ba + Math.PI / 2;
+        bMesh.rotation.x = 0.35;
+        n1SpoolGroup.add(bMesh);
+      }
+    }
+
+    // Low-Pressure Turbine (LPT) at Rear (4 large turbine stages driving the N1 shaft)
+    for (let stage = 0; stage < 4; stage++) {
+      const lptZ = 85 + stage * 16;
+      const lptRadius = 42 + stage * 4.5;
+      const lptDisc = new THREE.Mesh(new THREE.CylinderGeometry(22, 22, 9, 24), titaniumMat);
+      lptDisc.rotation.x = Math.PI / 2;
+      lptDisc.position.z = lptZ;
+      n1SpoolGroup.add(lptDisc);
+
+      for (let k = 0; k < 24; k++) {
+        const ta = (k / 24) * Math.PI * 2;
+        const tMesh = new THREE.Mesh(new THREE.BoxGeometry(3.2, lptRadius - 22, 2.2), titaniumMat);
+        tMesh.position.set(
+          ((lptRadius + 22) / 2) * Math.cos(ta),
+          ((lptRadius + 22) / 2) * Math.sin(ta),
+          lptZ
+        );
+        tMesh.rotation.z = ta + Math.PI / 2;
+        tMesh.rotation.x = -0.4;
+        n1SpoolGroup.add(tMesh);
+      }
+    }
+
+    // Central Exhaust Plug Cone
+    const plugGeo = new THREE.ConeGeometry(24, 75, 32);
+    const plug = new THREE.Mesh(plugGeo, titaniumMat);
+    plug.rotation.x = Math.PI / 2;
+    plug.position.z = 175;
+    n1SpoolGroup.add(plug);
+
+    // --- B. N2 HIGH-PRESSURE SPOOL (HPC Drum + HPT + Outer Concentric Sleeve) ---
+    // Spins independently and much faster!
+    const n2SpoolGroup = new THREE.Group();
+    engineGroup.add(n2SpoolGroup);
+
+    // Outer Concentric N2 Shaft
+    const n2ShaftGeo = new THREE.CylinderGeometry(8.5, 8.5, 110, 24);
+    const n2Shaft = new THREE.Mesh(n2ShaftGeo, titaniumMat);
+    n2Shaft.rotation.x = Math.PI / 2;
+    n2Shaft.position.z = 25;
+    n2SpoolGroup.add(n2Shaft);
+
+    // High-Pressure Compressor (HPC) Drum (8 tapering stages compressing air up to 45:1)
+    const hpcStages = [
+      { z: -15, r: 35 },
+      { z: -5,  r: 33 },
+      { z: 5,   r: 31 },
+      { z: 15,  r: 29 },
+      { z: 25,  r: 28 },
+      { z: 35,  r: 27 }
+    ];
+
+    hpcStages.forEach((st) => {
+      const disc = new THREE.Mesh(new THREE.CylinderGeometry(st.r * 0.7, st.r * 0.7, 7, 24), titaniumMat);
+      disc.rotation.x = Math.PI / 2;
+      disc.position.z = st.z;
+      n2SpoolGroup.add(disc);
+
+      for (let k = 0; k < 20; k++) {
+        const ca = (k / 20) * Math.PI * 2;
+        const b = new THREE.Mesh(new THREE.BoxGeometry(2.5, st.r * 0.35, 1.8), polishedFanMat);
+        b.position.set(st.r * 0.85 * Math.cos(ca), st.r * 0.85 * Math.sin(ca), st.z);
+        b.rotation.z = ca + Math.PI / 2;
+        b.rotation.x = 0.45;
+        n2SpoolGroup.add(b);
+      }
+    });
+
+    // High-Pressure Turbine (HPT) Stages (Single-crystal superalloy blades directly extracting heat)
+    for (const hz of [58, 70]) {
+      const hptDisc = new THREE.Mesh(new THREE.CylinderGeometry(26, 26, 8, 24), superalloyHptMat);
+      hptDisc.rotation.x = Math.PI / 2;
+      hptDisc.position.z = hz;
+      n2SpoolGroup.add(hptDisc);
+
+      for (let m = 0; m < 26; m++) {
+        const ma = (m / 26) * Math.PI * 2;
+        const hb = new THREE.Mesh(new THREE.BoxGeometry(3.0, 16, 2.4), superalloyHptMat);
+        hb.position.set(34 * Math.cos(ma), 34 * Math.sin(ma), hz);
+        hb.rotation.z = ma + Math.PI / 2;
+        hb.rotation.x = -0.45;
+        n2SpoolGroup.add(hb);
+      }
+    }
+
+    // --- C. STATIONARY STRUCTURE: CASINGS, COMBUSTOR & NACELLE ---
+    const statorGroup = new THREE.Group();
+    engineGroup.add(statorGroup);
+
+    // Outlet Guide Vanes (OGVs) - Aerodynamic bypass stators behind giant fan
+    for (let n = 0; n < 36; n++) {
+      const na = (n / 36) * Math.PI * 2;
+      const ogv = new THREE.Mesh(new THREE.BoxGeometry(3, FAN_RADIUS - 36, 1.8), titaniumMat);
+      ogv.position.set(
+        ((FAN_RADIUS + 36) / 2) * Math.cos(na),
+        ((FAN_RADIUS + 36) / 2) * Math.sin(na),
+        -68
+      );
+      ogv.rotation.z = na + Math.PI / 2;
+      statorGroup.add(ogv);
+    }
+
+    // Core Engine Inner Shroud (Splits bypass duct from core)
+    const coreShroudGeo = new THREE.CylinderGeometry(38, 44, 210, 32, 1, true);
+    const coreShroud = new THREE.Mesh(coreShroudGeo, nacelleMat);
+    coreShroud.rotation.x = Math.PI / 2;
+    coreShroud.position.z = 45;
+    statorGroup.add(coreShroud);
+
+    // Annular Combustion Chamber (18 Fuel Nozzles with burning flame ring)
+    const combustorGeo = new THREE.TorusGeometry(32, 7.5, 16, 32);
+    const combustorRing = new THREE.Mesh(combustorGeo, combustorLinerMat);
+    combustorRing.position.z = 46;
+    statorGroup.add(combustorRing);
+
+    // Inner burning flame burst mesh
+    const flameGeo = new THREE.TorusGeometry(32, 5.0, 12, 32);
+    const flameMesh = new THREE.Mesh(flameGeo, flameMat);
+    flameMesh.position.z = 47;
+    statorGroup.add(flameMesh);
+
+    // 18 Atomized Fuel Injector Nozzles around combustor
+    for (let f = 0; f < 18; f++) {
+      const fa = (f / 18) * Math.PI * 2;
+      const nozzle = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.2, 8, 12), titaniumMat);
+      nozzle.position.set(38 * Math.cos(fa), 38 * Math.sin(fa), 43);
+      nozzle.rotation.z = fa;
+      statorGroup.add(nozzle);
+    }
+
+    // External Nacelle Cowling (Cutaway 3/4 cylinder so interior is visible)
+    const nacelleGeo = new THREE.CylinderGeometry(FAN_RADIUS + 5, FAN_RADIUS + 3, 220, 48, 1, true, 0, Math.PI * 1.5);
+    const nacelleCowl = new THREE.Mesh(nacelleGeo, cowlOuterMat);
+    nacelleCowl.rotation.x = Math.PI / 2;
+    nacelleCowl.position.z = -10;
+    statorGroup.add(nacelleCowl);
+
+    // -----------------------------------------------------------------
+    // 4. AIRFLOW STREAMLINE PARTICLES (BYPASS VS CORE DUAL-FLOW)
+    // -----------------------------------------------------------------
+    const PARTICLE_COUNT = 900;
+    const particlePositions = new Float32Array(PARTICLE_COUNT * 3);
+    const particleColors = new Float32Array(PARTICLE_COUNT * 3);
+    const particleSpeeds = new Float32Array(PARTICLE_COUNT);
+    const particleTypes = new Uint8Array(PARTICLE_COUNT); // 0: bypass (85%), 1: core (15%)
+
+    for (let i = 0; i < PARTICLE_COUNT; i++) {
+      // 85% bypass, 15% core
+      const isCore = Math.random() < 0.18;
+      particleTypes[i] = isCore ? 1 : 0;
+
+      const z = -140 + Math.random() * 320;
+      let r = isCore ? Math.random() * 34 : 36 + Math.random() * (FAN_RADIUS - 38);
+      const theta = Math.random() * Math.PI * 2;
+
+      particlePositions[i * 3 + 0] = r * Math.cos(theta);
+      particlePositions[i * 3 + 1] = r * Math.sin(theta);
+      particlePositions[i * 3 + 2] = z;
+
+      particleSpeeds[i] = isCore ? (2.2 + Math.random() * 1.5) : (3.5 + Math.random() * 2.0);
+
+      // Color: Bypass is cool cyan; Core heats up to fiery orange in combustor
+      particleColors[i * 3 + 0] = 0.22;
+      particleColors[i * 3 + 1] = 0.74;
+      particleColors[i * 3 + 2] = 0.97;
+    }
+
+    const particleGeo = new THREE.BufferGeometry();
+    particleGeo.setAttribute("position", new THREE.BufferAttribute(particlePositions, 3));
+    particleGeo.setAttribute("color", new THREE.BufferAttribute(particleColors, 3));
+
+    const particleMat = new THREE.PointsMaterial({
+      size: 3.5,
+      vertexColors: true,
+      transparent: true,
+      opacity: 0.85,
+      blending: THREE.AdditiveBlending
+    });
+
+    const particleSystem = new THREE.Points(particleGeo, particleMat);
+    scene.add(particleSystem);
+
+    // -----------------------------------------------------------------
+    // 5. ENGINE SIMULATION DYNAMICS & TELEMETRY
+    // -----------------------------------------------------------------
+    let throttle = 75; // 20% to 100%
+    let isSimulating = true;
+    let isCinematic = true;
+    let showNacelle = true;
+    let showStreamlines = true;
+
+    // Speeds in rad/sec
+    let n1Speed = 0;
+    let n2Speed = 0;
+
+    function updateTelemetry() {
+      // Thrust lever curve (20% idle -> 100% TOGA)
+      const t = throttle / 100.0;
+      const n1Pct = 22.0 + Math.pow(t, 1.4) * 78.0;
+      const n2Pct = 60.0 + Math.pow(t, 1.2) * 39.5;
+      const thrustLbf = 3200 + Math.pow(t, 2.2) * 68000;
+      const thrustKn = thrustLbf * 0.00444822;
+      const egt = 460 + Math.pow(t, 1.6) * 480;
+      const opr = 14.0 + Math.pow(t, 1.3) * 31.0;
+
+      // Rotation speeds
+      n1Speed = (n1Pct / 100.0) * 18.0;
+      n2Speed = (n2Pct / 100.0) * 54.0; // N2 spins ~3x faster!
+
+      // Update HUD
+      document.getElementById("val-n1").textContent = `${n1Pct.toFixed(1)}% RPM`;
+      document.getElementById("val-n2").textContent = `${n2Pct.toFixed(1)}% RPM`;
+      document.getElementById("val-thrust").textContent = `${Math.round(thrustLbf).toLocaleString()} lbf (${Math.round(thrustKn)} kN)`;
+      document.getElementById("val-egt").textContent = `${Math.round(egt)} °C`;
+      document.getElementById("val-opr").textContent = `${opr.toFixed(1)} : 1`;
+
+      let status = "NORMAL (CRUISE)";
+      let statusColor = "#10b981";
+      if (throttle > 92) {
+        status = "TAKEOFF / TOGA FULL POWER";
+        statusColor = "#f97316";
+      } else if (throttle < 30) {
+        status = "FLIGHT IDLE";
+        statusColor = "#38bdf8";
+      }
+      const stEl = document.getElementById("engine-status-tag");
+      stEl.textContent = status;
+      stEl.style.color = statusColor;
+
+      // Dynamic combustor lighting & flame
+      combustorLight.intensity = 2.0 + Math.pow(t, 1.5) * 5.5;
+      flameMesh.material.opacity = 0.5 + Math.pow(t, 1.5) * 0.45;
+      superalloyHptMat.emissiveIntensity = 0.2 + Math.pow(t, 1.5) * 0.8;
+    }
+
+    // -----------------------------------------------------------------
+    // 6. PROCEDURAL AVIATION JET ENGINE ACOUSTICS (WEB AUDIO API)
+    // -----------------------------------------------------------------
+    let audioCtx = null;
+    let isAudioOn = true;
+    let whineOsc = null;
+    let n2WhineOsc = null;
+    let jetRoarNoise = null;
+    let masterGain = null;
+
+    function initJetAudio() {
+      if (audioCtx) return;
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContext();
+
+        // 1. N1 Low-Pressure Fan Whine
+        whineOsc = audioCtx.createOscillator();
+        whineOsc.type = "sine";
+        const whineGain = audioCtx.createGain();
+        whineGain.gain.value = 0.08;
+        whineOsc.connect(whineGain);
+
+        // 2. N2 High-Pressure Compressor Whine (High turbine scream)
+        n2WhineOsc = audioCtx.createOscillator();
+        n2WhineOsc.type = "triangle";
+        const n2Gain = audioCtx.createGain();
+        n2Gain.gain.value = 0.04;
+        n2WhineOsc.connect(n2Gain);
+
+        // 3. Jet Blast Roar (Filtered White Noise)
+        const bufferSize = audioCtx.sampleRate * 2;
+        const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+        const output = noiseBuffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+          output[i] = Math.random() * 2 - 1;
+        }
+
+        const whiteNoise = audioCtx.createBufferSource();
+        whiteNoise.buffer = noiseBuffer;
+        whiteNoise.loop = true;
+
+        const roarFilter = audioCtx.createBiquadFilter();
+        roarFilter.type = "lowpass";
+        roarFilter.frequency.value = 350;
+
+        const roarGain = audioCtx.createGain();
+        roarGain.gain.value = 0.12;
+
+        whiteNoise.connect(roarFilter);
+        roarFilter.connect(roarGain);
+
+        // Master Output
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = 0.18;
+
+        whineGain.connect(masterGain);
+        n2Gain.connect(masterGain);
+        roarGain.connect(masterGain);
+        masterGain.connect(audioCtx.destination);
+
+        whineOsc.start();
+        n2WhineOsc.start();
+        whiteNoise.start();
+      } catch (e) {
+        console.warn("Audio init failed", e);
+      }
+    }
+
+    function updateAudioThrottle(tPct) {
+      if (!audioCtx || !whineOsc) return;
+      const t = tPct / 100.0;
+      // N1 Fan Whine pitch (280 Hz to 680 Hz)
+      whineOsc.frequency.setTargetAtTime(280 + Math.pow(t, 1.4) * 400, audioCtx.currentTime, 0.08);
+      // N2 Compressor High Turbine Whine (900 Hz to 2400 Hz)
+      n2WhineOsc.frequency.setTargetAtTime(900 + Math.pow(t, 1.2) * 1500, audioCtx.currentTime, 0.08);
+    }
+
+    // -----------------------------------------------------------------
+    // 7. CAMERA PRESETS & STATION INSPECTOR
+    // -----------------------------------------------------------------
+    let camTargetPos = camera.position.clone();
+    let camTargetLook = controls.target.clone();
+
+    const PRESETS = {
+      cinematic: { pos: new THREE.Vector3(280, 120, 320), look: new THREE.Vector3(0, 0, 0) },
+      front:     { pos: new THREE.Vector3(0, 15, -340),   look: new THREE.Vector3(0, 0, -80) },
+      cutaway:   { pos: new THREE.Vector3(340, 20, 30),   look: new THREE.Vector3(0, 0, 20) },
+      core:      { pos: new THREE.Vector3(120, 25, 45),   look: new THREE.Vector3(0, 0, 45) },
+      exhaust:   { pos: new THREE.Vector3(0, 30, 380),    look: new THREE.Vector3(0, 0, 140) },
+      free:      null
+    };
+
+    document.querySelectorAll(".preset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".preset-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const mode = btn.getAttribute("data-cam");
+        if (mode === "cinematic") {
+          isCinematic = true;
+        } else {
+          isCinematic = false;
+          const p = PRESETS[mode];
+          if (p) {
+            camTargetPos.copy(p.pos);
+            camTargetLook.copy(p.look);
+          }
+        }
+      });
+    });
+
+    // Station Buttons
+    const STATIONS = {
+      fan:        { pos: new THREE.Vector3(120, 50, -180), look: new THREE.Vector3(0, 0, -90) },
+      compressor: { pos: new THREE.Vector3(140, 40, -10),  look: new THREE.Vector3(0, 0, 10) },
+      combustor:  { pos: new THREE.Vector3(100, 25, 46),   look: new THREE.Vector3(0, 0, 46) },
+      turbine:    { pos: new THREE.Vector3(140, 35, 110),  look: new THREE.Vector3(0, 0, 95) },
+      nozzle:     { pos: new THREE.Vector3(180, 45, 240),  look: new THREE.Vector3(0, 0, 160) }
+    };
+
+    document.querySelectorAll(".station-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".station-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        isCinematic = false;
+        document.querySelectorAll(".preset-btn").forEach((b) => b.classList.remove("active"));
+
+        const st = btn.getAttribute("data-station");
+        const p = STATIONS[st];
+        if (p) {
+          camTargetPos.copy(p.pos);
+          camTargetLook.copy(p.look);
+        }
+      });
+    });
+
+    // -----------------------------------------------------------------
+    // 8. INTERACTIVE HUD CONTROLS & RECORDING
+    // -----------------------------------------------------------------
+    const btnPlay = document.getElementById("btn-play");
+    btnPlay.addEventListener("click", () => {
+      isSimulating = !isSimulating;
+      btnPlay.textContent = isSimulating ? "⏸ Pause Simulation" : "▶ Resume Simulation";
+      if (isSimulating && isAudioOn) initJetAudio();
+    });
+
+    const btnCowl = document.getElementById("btn-cowl");
+    btnCowl.addEventListener("click", () => {
+      showNacelle = !showNacelle;
+      nacelleCowl.visible = showNacelle;
+      btnCowl.classList.toggle("active", showNacelle);
+      btnCowl.textContent = showNacelle ? "🔲 Nacelle Cutaway: ON" : "🔲 Nacelle Cutaway: OFF";
+    });
+
+    const btnStream = document.getElementById("btn-stream");
+    btnStream.addEventListener("click", () => {
+      showStreamlines = !showStreamlines;
+      particleSystem.visible = showStreamlines;
+      btnStream.classList.toggle("active", showStreamlines);
+      btnStream.textContent = showStreamlines ? "💨 Airflow Streamlines: ON" : "💨 Airflow Streamlines: OFF";
+    });
+
+    const btnAudio = document.getElementById("btn-audio");
+    btnAudio.addEventListener("click", () => {
+      isAudioOn = !isAudioOn;
+      btnAudio.textContent = isAudioOn ? "🔊 Jet Sound: ON" : "🔇 Jet Sound: OFF";
+      if (masterGain) masterGain.gain.value = isAudioOn ? 0.18 : 0.0;
+      if (isAudioOn) initJetAudio();
+    });
+
+    const throttleSlider = document.getElementById("throttle-slider");
+    const throttleText = document.getElementById("throttle-pct-text");
+    throttleSlider.addEventListener("input", (e) => {
+      throttle = Number(e.target.value);
+      let label = `${throttle}% (CRUISE)`;
+      if (throttle > 92) label = `${throttle}% (TOGA TAKEOFF)`;
+      else if (throttle < 30) label = `${throttle}% (IDLE)`;
+      throttleText.textContent = label;
+      updateTelemetry();
+      updateAudioThrottle(throttle);
+    });
+
+    // WebM In-Browser Recorder
+    const btnRecord = document.getElementById("btn-record");
+    let mediaRecorder = null;
+    let recordedChunks = [];
+
+    btnRecord.addEventListener("click", () => {
+      if (mediaRecorder && mediaRecorder.state === "recording") {
+        mediaRecorder.stop();
+        btnRecord.textContent = "⏺ Record WebM";
+        btnRecord.style.background = "rgba(255,255,255,0.06)";
+      } else {
+        recordedChunks = [];
+        const stream = canvas.captureStream(30);
+        mediaRecorder = new MediaRecorder(stream, { mimeType: "video/webm;codecs=vp9" });
+        mediaRecorder.ondataavailable = (e) => { if (e.data.size > 0) recordedChunks.push(e.data); };
+        mediaRecorder.onstop = () => {
+          const blob = new Blob(recordedChunks, { type: "video/webm" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "jet_engine_interactive_recording.webm";
+          a.click();
+        };
+        mediaRecorder.start();
+        btnRecord.textContent = "⏹ Stop & Save";
+        btnRecord.style.background = "#ef4444";
+      }
+    });
+
+    // -----------------------------------------------------------------
+    // 9. ANIMATION LOOP
+    // -----------------------------------------------------------------
+    let lastTime = performance.now();
+    let cinematicAngle = 0;
+
+    function animate() {
+      requestAnimationFrame(animate);
+
+      const now = performance.now();
+      const dt = Math.min((now - lastTime) / 1000, 0.1);
+      lastTime = now;
+
+      if (isSimulating) {
+        // Dual-spool differential rotation!
+        n1SpoolGroup.rotation.z += n1Speed * dt;
+        n2SpoolGroup.rotation.z += n2Speed * dt;
+
+        // Particle Streamlines update
+        if (showStreamlines) {
+          const positions = particleGeo.attributes.position.array;
+          const colors = particleGeo.attributes.color.array;
+
+          for (let i = 0; i < PARTICLE_COUNT; i++) {
+            const isCore = particleTypes[i] === 1;
+            positions[i * 3 + 2] += particleSpeeds[i] * (n1Speed / 14.0);
+
+            // Recycle particles back to inlet
+            if (positions[i * 3 + 2] > 220) {
+              positions[i * 3 + 2] = -150;
+              const r = isCore ? Math.random() * 32 : 36 + Math.random() * (FAN_RADIUS - 38);
+              const th = Math.random() * Math.PI * 2;
+              positions[i * 3 + 0] = r * Math.cos(th);
+              positions[i * 3 + 1] = r * Math.sin(th);
+            }
+
+            // Thermal color gradient
+            const z = positions[i * 3 + 2];
+            if (isCore && z > 30 && z < 110) {
+              // Combustion heat glow: orange/yellow
+              colors[i * 3 + 0] = 0.98;
+              colors[i * 3 + 1] = 0.65;
+              colors[i * 3 + 2] = 0.12;
+            } else if (isCore && z >= 110) {
+              // Hot turbine exhaust: crimson/amber
+              colors[i * 3 + 0] = 0.94;
+              colors[i * 3 + 1] = 0.28;
+              colors[i * 3 + 2] = 0.22;
+            } else {
+              // Cool bypass air: cyan
+              colors[i * 3 + 0] = 0.22;
+              colors[i * 3 + 1] = 0.74;
+              colors[i * 3 + 2] = 0.97;
+            }
+          }
+          particleGeo.attributes.position.needsUpdate = true;
+          particleGeo.attributes.color.needsUpdate = true;
+        }
+      }
+
+      // Smooth Camera Interpolation
+      if (isCinematic) {
+        cinematicAngle += dt * 0.12;
+        const radius = 320;
+        camera.position.x = radius * Math.cos(cinematicAngle);
+        camera.position.z = radius * Math.sin(cinematicAngle);
+        camera.position.y = 80 + 40 * Math.sin(cinematicAngle * 0.6);
+        controls.target.set(0, 0, 10);
+      } else if (camTargetPos) {
+        camera.position.lerp(camTargetPos, 0.05);
+        controls.target.lerp(camTargetLook, 0.05);
+      }
+
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+    // Window Resize
+    window.addEventListener("resize", () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    // Start Simulation
+    updateTelemetry();
+    animate();
+
+    // Auto-init audio on first interaction
+    window.addEventListener("click", () => initJetAudio(), { once: true });
+  </script>
+</body>
+</html>

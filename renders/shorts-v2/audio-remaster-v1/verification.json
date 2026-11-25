@@ -1,0 +1,35 @@
+{
+  "half-the-pull-same-load": {
+    "video_packets_identical": 600,
+    "caption_cues": 8,
+    "contact": "click-clip-firm",
+    "measured_offset_ms": -3.0,
+    "original_lufs": -14.0,
+    "revised_lufs": -14.1,
+    "peak_dbtp": -1.9,
+    "clipped_samples": 0,
+    "stereo_correlation": 1.0
+  },
+  "one-gear-flips-the-spin": {
+    "video_packets_identical": 600,
+    "caption_cues": 8,
+    "contact": "mechanical-latch-heavy",
+    "measured_offset_ms": -3.0,
+    "original_lufs": -14.3,
+    "revised_lufs": -14.3,
+    "peak_dbtp": -1.9,
+    "clipped_samples": 0,
+    "stereo_correlation": 1.0
+  },
+  "which-swing-turns-the-bolt": {
+    "video_packets_identical": 780,
+    "caption_cues": 12,
+    "contact": "mechanical-switch-light",
+    "measured_offset_ms": 4.0,
+    "original_lufs": -14.2,
+    "revised_lufs": -14.1,
+    "peak_dbtp": -1.9,
+    "clipped_samples": 0,
+    "stereo_correlation": 1.0
+  }
+}

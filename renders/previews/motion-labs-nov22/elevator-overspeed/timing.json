@@ -1,0 +1,76 @@
+{
+  "id": "elevator-overspeed",
+  "title": "What Stops an Elevator From Falling Too Fast?",
+  "bridge_mode": "mode_3_topical_wrapper",
+  "scores": [
+    2.5,
+    2.5,
+    1.25,
+    2.5
+  ],
+  "editorial_score": 87,
+  "concept_fit": "PASS. A simulated overspeed triggers a visible governor and rope linkage, then the illustrated cab-mounted wedges stop the descent by gripping the rails.",
+  "trend": "NYC Elevator and Escalator Safety Awareness Week ran November 9\u201313. The episode focuses on an evergreen mechanical design.",
+  "sources": [
+    "https://home4.nyc.gov/site/buildings/dob/pr-nat-elevator-wk26.page",
+    "https://www.otis.com/en/us/tools-resources/high-rise-safety-systems/",
+    "https://patents.google.com/patent/WO2024252060A1/en"
+  ],
+  "alternate_title": "CAN THE RAILS STOP IT?",
+  "alternate_hook": "Track a close guide shoe past a fixed landing and expose the waiting brake pad.",
+  "description": "What happens when a traction elevator moves too fast? Follow the governor, its separate rope, and the safety gear that grips the guide rails in this illustrated cutaway.",
+  "hashtags": "#Elevator #Engineering #HowItWorks #PixelArt",
+  "beats": [
+    {
+      "title": "CAB SPEED RISING",
+      "narration": "Picture a high rise elevator that keeps picking up speed. What stops it before it reaches the bottom?",
+      "min_visual_sec": 4.0,
+      "frame": 0,
+      "voice_end": 172.5,
+      "pause_sec": 0.1167
+    },
+    {
+      "title": "OVERSPEED TEST",
+      "narration": "The cab runs past the floor markers. A separate steel rope follows the cab and turns a speed governor. Watch that wheel accelerate with it.",
+      "min_visual_sec": 6.0,
+      "frame": 176,
+      "voice_end": 410.9,
+      "pause_sec": 0.1033
+    },
+    {
+      "title": "X-RAY MODE",
+      "narration": "When it spins too fast, the weights swing outward and trip the governor. The mechanism grips the governor rope and stops it from moving.",
+      "min_visual_sec": 6.0,
+      "frame": 414,
+      "voice_end": 628.5,
+      "pause_sec": 0.1167
+    },
+    {
+      "title": "THE LEVER MOVES",
+      "narration": "The cab keeps moving for a moment. The stopped rope tugs a lever, and that lever engages the safety gear mounted underneath the car.",
+      "min_visual_sec": 6.0,
+      "frame": 632,
+      "voice_end": 854.9,
+      "pause_sec": 0.1033
+    },
+    {
+      "title": "WEDGES GRIP RAILS",
+      "narration": "The wedges press against the guide rails. Friction acts upward against the moving cab, slowing it until it stops.",
+      "min_visual_sec": 5.0,
+      "frame": 858,
+      "voice_end": 1050.0,
+      "pause_sec": 0.1
+    },
+    {
+      "title": "STOPPED ON THE RAILS",
+      "narration": "The rails that guide the elevator also give its mechanical safety gear something solid to grip.",
+      "min_visual_sec": 0,
+      "frame": 1053,
+      "voice_end": 1220.1,
+      "pause_sec": 0.0967
+    }
+  ],
+  "count": 1223,
+  "duration": 40.766666666666666,
+  "speed": 1.1
+}

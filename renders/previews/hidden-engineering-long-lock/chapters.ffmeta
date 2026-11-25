@@ -1,0 +1,31 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=839
+title=Four Hidden Engineering Tricks
+[CHAPTER]
+TIMEBASE=1/30
+START=839
+END=3373
+title=Why Airplane Windows Are Rounded
+[CHAPTER]
+TIMEBASE=1/30
+START=3373
+END=6364
+title=How Train Wheels Take a Curve
+[CHAPTER]
+TIMEBASE=1/30
+START=6364
+END=9452
+title=Why Car Wheels Need Different Speeds
+[CHAPTER]
+TIMEBASE=1/30
+START=9452
+END=12028
+title=How an Elevator Stops on Its Rails
+[CHAPTER]
+TIMEBASE=1/30
+START=12028
+END=12509
+title=The Design Is at the Contact

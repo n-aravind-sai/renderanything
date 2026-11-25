@@ -1,0 +1,18 @@
+{
+  "kind": "pixel",
+  "treatment": "short",
+  "mechanism": "cam",
+  "title": ["HOW DOES A SPIN", "MOVE A BLADE?"],
+  "platform": "shorts",
+  "track": ["SPIN", "SLOT", "SLIDE"],
+  "fps": 30,
+  "max_rpm": 1500,
+  "shaft_per_turn": 1,
+  "seed": 33,
+  "beats": [
+    {"seconds": 2.4, "heading": "Watch the mint pin", "copy": "The disk turns. The blade slides.", "rpm": [360, 360], "speed": [0.095, 0.095], "zoom": [0.97, 1.01], "reset_turns": 0.21, "highlight": 0, "color": "#83eed5"},
+    {"seconds": 2.8, "heading": "The pin goes round", "copy": "It's mounted off the disk's center.", "rpm": [360, 360], "speed": [0.061, 0.061], "zoom": [1.1, 1.06], "highlight": 0, "color": "#83eed5"},
+    {"seconds": 3.2, "heading": "The pin slides in the slot", "copy": "Up and down, inside the yoke.", "rpm": [360, 360], "speed": [0.052, 0.059], "zoom": [1.06, 1.06], "highlight": 1, "color": "#ffc568"},
+    {"seconds": 3.6, "heading": "The blade moves sideways", "copy": "A Scotch yoke turns spin into slide.", "rpm": [360, 720], "speed": [0.059, 0.095], "zoom": [1.06, 0.98], "highlight": 2, "color": "#83eed5", "accent": true}
+  ]
+}

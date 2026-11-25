@@ -1,0 +1,14 @@
+{
+  "id": "pulley-lift",
+  "channel": "pixel",
+  "title": "Half the Pull, Same Load",
+  "duration": 20,
+  "reference": "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/20.09.html",
+  "review": [0.35, 1.65, 3.25, 4.65, 6.25, 7.65, 9.2, 10.6, 12.15, 13.65, 15.4, 17.3, 19.65],
+  "beats": [
+    {"start": 0, "title": ["CAN A ROPE MAKE", "THIS LIFT EASIER?"], "voice": "Can this rope make the same block easier to lift?"},
+    {"start": 3.65, "start_on": "one strand", "title": ["ONE STRAND", "CARRIES IT ALL"], "voice": "One strand holds the block. The pull matches its weight."},
+    {"start": 7.75, "start_on": "clip a pulley", "title": ["CLIP ON", "A MOVING PULLEY"], "voice": "Clip a pulley to the block. Two strands share the weight."},
+    {"start": 12.75, "start_on": "same lift", "title": ["SAME LOAD", "HALF THE PULL"], "voice": "Same lift, half the pull. Watch the rope. It moves twice as far."}
+  ]
+}

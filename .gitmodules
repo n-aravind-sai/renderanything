@@ -1,0 +1,12 @@
+[submodule "sound-effects"]
+	path = sfx-kit
+	url = https://github.com/wyzowl/sfx-kit.git
+[submodule "blender-mcp-ultra"]
+	path = blender-mcp
+	url = https://github.com/carlosh7/blender-mcp.git
+[submodule "blender-cli"]
+	path = renders/previews/pilatus-rtx/blender-tool-benchmark/cli_blender
+	url = https://github.com/tobrun/cli_blender.git
+[submodule "hand-drawn-canvas"]
+	path = renders/previews/pilatus-rtx/passenger-hand-drawn/alesha-tools
+	url = https://github.com/alesha-pro/tools.git

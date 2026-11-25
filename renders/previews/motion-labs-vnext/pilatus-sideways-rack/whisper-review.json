@@ -1,0 +1,42 @@
+[
+  {
+    "beat": "climb",
+    "expected": [
+      "forty-eight",
+      "percent"
+    ],
+    "heard": [
+      "48",
+      "%"
+    ]
+  },
+  {
+    "beat": "route",
+    "expected": [
+      "Pilatus."
+    ],
+    "heard": [
+      "Pilates,"
+    ]
+  },
+  {
+    "beat": "climb-out",
+    "expected": [
+      "Pilatus,"
+    ],
+    "heard": [
+      "Pilates,"
+    ]
+  },
+  {
+    "beat": "locher",
+    "expected": [
+      "Eduard",
+      "Locher"
+    ],
+    "heard": [
+      "Edward",
+      "Lottcher"
+    ]
+  }
+]

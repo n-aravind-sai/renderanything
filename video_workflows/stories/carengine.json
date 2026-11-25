@@ -1,0 +1,144 @@
+{
+  "kind": "pixel",
+  "mechanism": "carengine",
+  "series": "HOW THINGS WORK",
+  "edition": "08 / AUTOMOTIVE",
+  "title": [
+    "HOW A CAR",
+    "ENGINE WORKS"
+  ],
+  "subtitle": "From highway cruise down to the 4-stroke cylinder",
+  "footer": "SCHEMATIC / 4-STROKE RECIPROCATING INTERNAL COMBUSTION",
+  "track": [
+    "HIGHWAY",
+    "INTAKE",
+    "COMBUST",
+    "CRANK"
+  ],
+  "fps": 30,
+  "max_rpm": 7000,
+  "shaft_per_turn": 1,
+  "seed": 42,
+  "beats": [
+    {
+      "seconds": 3.0,
+      "badge": "00:00 / 140 MPH",
+      "heading": "5,000 BPM Machine",
+      "copy": "Controlled explosions drive your car.",
+      "rpm": [3000, 3200],
+      "speed": [1.0, 1.0],
+      "view": "highway",
+      "highlight": 0,
+      "zoom": [1.0, 1.25],
+      "accent": true
+    },
+    {
+      "seconds": 6.0,
+      "badge": "00:03 / ENGINE BAY",
+      "heading": "Under The Hood",
+      "copy": "Diving into Cylinder 1 cutaway.",
+      "rpm": [3200, 3500],
+      "speed": [1.0, 1.0],
+      "view": "hood_zoom",
+      "highlight": 0,
+      "zoom": [1.15, 1.35],
+      "accent": true
+    },
+    {
+      "seconds": 11.0,
+      "badge": "00:09 / STROKE 1",
+      "heading": "Intake: Air & Fuel",
+      "copy": "Intake valve drops; 14.7:1 vacuum.",
+      "rpm": [3000, 3000],
+      "speed": [0.85, 0.85],
+      "view": "intake",
+      "highlight": 1,
+      "zoom": [1.0, 1.05],
+      "accent": true
+    },
+    {
+      "seconds": 5.0,
+      "badge": "00:20 / SQUEEZE",
+      "heading": "Pressure Chamber",
+      "copy": "Uncompressed vapor produces zero power.",
+      "rpm": [3000, 3200],
+      "speed": [0.85, 0.85],
+      "view": "compression",
+      "highlight": 1,
+      "zoom": [1.05, 1.1],
+      "accent": false
+    },
+    {
+      "seconds": 8.0,
+      "badge": "00:25 / STROKE 2",
+      "heading": "Compression Stroke",
+      "copy": "Valves seal; 10:1 ratio at 500 F.",
+      "rpm": [3200, 3600],
+      "speed": [0.75, 0.75],
+      "view": "compression",
+      "highlight": 2,
+      "zoom": [1.1, 1.15],
+      "accent": true
+    },
+    {
+      "seconds": 8.0,
+      "badge": "00:33 / STROKE 3",
+      "heading": "Power Stroke Explosion",
+      "copy": "20,000V spark; 2 tons explosive force.",
+      "rpm": [3600, 4200],
+      "speed": [0.9, 0.9],
+      "view": "combustion",
+      "highlight": 2,
+      "zoom": [1.15, 1.25],
+      "accent": true
+    },
+    {
+      "seconds": 4.0,
+      "badge": "00:41 / PURGE",
+      "heading": "Thermal Scavenge",
+      "copy": "Clearing cylinder before cycle stalls.",
+      "rpm": [4200, 4200],
+      "speed": [0.85, 0.85],
+      "view": "exhaust",
+      "highlight": 2,
+      "zoom": [1.15, 1.1],
+      "accent": false
+    },
+    {
+      "seconds": 4.0,
+      "badge": "00:45 / STROKE 4",
+      "heading": "Exhaust Stroke",
+      "copy": "Exhaust valve opens; 1500 F gas expelled.",
+      "rpm": [4200, 4000],
+      "speed": [0.9, 0.9],
+      "view": "exhaust",
+      "highlight": 3,
+      "zoom": [1.1, 1.05],
+      "accent": true
+    },
+    {
+      "seconds": 5.0,
+      "badge": "00:49 / ROTATION",
+      "heading": "Crankshaft Torque",
+      "copy": "Linear piston thrust to wheel rotation.",
+      "rpm": [4000, 4500],
+      "speed": [1.0, 1.0],
+      "view": "crankshaft",
+      "highlight": 3,
+      "zoom": [1.0, 1.1],
+      "accent": true
+    },
+    {
+      "seconds": 6.0,
+      "badge": "00:54 / BLUEPRINT",
+      "heading": "Free Engine Blueprint",
+      "copy": "Comment ENGINE below for the free PDF.",
+      "rpm": [4500, 4800],
+      "speed": [1.0, 1.0],
+      "view": "highway",
+      "highlight": 0,
+      "zoom": [1.1, 1.3],
+      "accent": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "beat": "reversal",
+    "expected": [],
+    "heard": [
+      "So"
+    ]
+  },
+  {
+    "beat": "reveal",
+    "expected": [
+      "So"
+    ],
+    "heard": []
+  },
+  {
+    "beat": "reveal",
+    "expected": [
+      "seated"
+    ],
+    "heard": [
+      "seeded"
+    ]
+  },
+  {
+    "beat": "reveal",
+    "expected": [
+      "ball"
+    ],
+    "heard": [
+      "bowl"
+    ]
+  }
+]

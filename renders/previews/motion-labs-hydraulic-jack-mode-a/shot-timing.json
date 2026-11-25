@@ -1,0 +1,117 @@
+{
+  "duration": 50.13333333333333,
+  "fps": 30,
+  "frame_count": 1504,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_frame": 0,
+      "end_frame_exclusive": 193,
+      "narration": "The steel block stayed in the air as Maya raised the handle. A run earlier, that same move had dropped it.",
+      "action": "Raised jack handle and stationary block at the yellow line.",
+      "action_cues": [
+        {
+          "phrase": "Maya raised",
+          "time_seconds": 1.867
+        }
+      ]
+    },
+    {
+      "beat": "stakes",
+      "start_frame": 193,
+      "end_frame_exclusive": 404,
+      "narration": "Maya had to lift the same block to that yellow line. She had two tools, and the long lever looked like the quickest way.",
+      "action": "Maya checks the target and takes the plain lever. The jack sits behind it.",
+      "action_cues": [
+        {
+          "phrase": "long lever",
+          "time_seconds": 11.5
+        }
+      ]
+    },
+    {
+      "beat": "early",
+      "start_frame": 404,
+      "end_frame_exclusive": 626,
+      "narration": "One push took the block almost all the way there. The little jack barely cleared the first mark. Maya went back to the lever.",
+      "action": "Match the lever's large first step to the jack's small first step.",
+      "action_cues": [
+        {
+          "phrase": "one push",
+          "time_seconds": 13.5
+        },
+        {
+          "phrase": "little jack",
+          "time_seconds": 16.667
+        },
+        {
+          "phrase": "Maya went back",
+          "time_seconds": 19.533
+        }
+      ]
+    },
+    {
+      "beat": "reversal",
+      "start_frame": 626,
+      "end_frame_exclusive": 870,
+      "narration": "Then the lever hit its stop. Maya raised it for another push, and the block came right back down. She\u2019d lost the whole lift.",
+      "action": "The loaded lever follows the returning handle down. Maya looks at the lost lift.",
+      "action_cues": [
+        {
+          "phrase": "Maya raised",
+          "time_seconds": 22.8
+        },
+        {
+          "phrase": "block came right back down",
+          "time_seconds": 24.833
+        }
+      ]
+    },
+    {
+      "beat": "reveal",
+      "start_frame": 870,
+      "end_frame_exclusive": 1267,
+      "narration": "So Maya tried the jack again. A push sent oil under the wide piston. On the return stroke, that pressure seated a steel ball and trapped the oil. The pump refilled through a separate valve while the block stayed put.",
+      "action": "Registered exterior and cutaway. Oil moves under the wide piston, the outlet ball seats, and the separate inlet opens.",
+      "action_cues": [
+        {
+          "phrase": "a push",
+          "time_seconds": 31.067
+        },
+        {
+          "phrase": "return stroke",
+          "time_seconds": 34.233
+        },
+        {
+          "phrase": "steel ball",
+          "time_seconds": 36.233
+        },
+        {
+          "phrase": "pump refilled",
+          "time_seconds": 38.6
+        }
+      ]
+    },
+    {
+      "beat": "proof",
+      "start_frame": 1267,
+      "end_frame_exclusive": 1504,
+      "narration": "Now she could build on every push. The block climbed a little at a time and finally reached the line. Every stroke counted because\u2026",
+      "action": "Three more downward strokes bring the block to the line. The first return movement matches the opening.",
+      "action_cues": [
+        {
+          "phrase": "reached the line",
+          "time_seconds": 46.933
+        },
+        {
+          "phrase": "because",
+          "time_seconds": 49.367
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.hyjacks.com/H7.HTM",
+    "https://blog.enerpac.com/pascals-law-and-hydraulic-tools/"
+  ]
+}

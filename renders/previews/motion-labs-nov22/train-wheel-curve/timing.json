@@ -1,0 +1,75 @@
+{
+  "id": "train-wheel-curve",
+  "title": "How Do Train Wheels Take a Curve?",
+  "bridge_mode": "mode_3_seasonal_wrapper",
+  "scores": [
+    2.5,
+    2.5,
+    1.5,
+    2.5
+  ],
+  "editorial_score": 86,
+  "concept_fit": "PASS. Equal flat treads scrub on a bend, the cross-section shows the two contact radii, and the same axle rolls the gentle curve with profiled treads.",
+  "trend": "Amtrak and Connecticut DOT added Thanksgiving service. The short holiday rail hook sets up a real wheel-and-rail mechanism.",
+  "sources": [
+    "https://portal.ct.gov/dot/ctdot-press-releases/2026/additional-hl-service-during-thanksgiving-travel",
+    "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/14599/Analytical%20and%20Expermimental%20Determination%20of%20Nonlinear%20Wheel%20Rail%20Geometric%20Constraints%20Dec%201975.pdf"
+  ],
+  "alternate_title": "ONE AXLE, TWO ARCS",
+  "alternate_hook": "In plan view, synchronized paint dots turn while the outside rail draws a longer path.",
+  "description": "Both train wheels on a rigid axle turn together. On a gentle curve, tapered treads help the outside wheel cover more rail per revolution. Watch both contact points move across the treads.",
+  "hashtags": "#Railway #Trains #Engineering #PixelArt",
+  "beats": [
+    {
+      "title": "ONE AXLE, ONE SPIN",
+      "narration": "Taking the train this week? The wheels turn together. How can one of them travel farther on a curve?",
+      "min_visual_sec": 4.0,
+      "frame": 0,
+      "voice_end": 150.3,
+      "pause_sec": 0.1233
+    },
+    {
+      "title": "FLAT WHEELS SCRUB",
+      "narration": "The outside rail is longer through the bend. On this flat tread test axle, both wheels cover the same distance per turn. Something has to slip.",
+      "min_visual_sec": 6.0,
+      "frame": 154,
+      "voice_end": 395.5,
+      "pause_sec": 0.1167
+    },
+    {
+      "title": "X-RAY MODE",
+      "narration": "Look at a real wheel profile. The tread tapers, so the distance from the axle to the rail depends on where the wheel touches.",
+      "min_visual_sec": 6.0,
+      "frame": 399,
+      "voice_end": 600.9,
+      "pause_sec": 0.1033
+    },
+    {
+      "title": "CONTACTS SHIFT",
+      "narration": "On a gentle curve, the axle shifts outward. The outer rail meets a larger radius on its wheel. The inner rail meets a smaller one.",
+      "min_visual_sec": 6.0,
+      "frame": 604,
+      "voice_end": 818.5,
+      "pause_sec": 0.1167
+    },
+    {
+      "title": "SAME AXLE SPEED",
+      "narration": "Watch the paint marks. Both wheels still turn together, but the larger radius rolls farther along the rail with each turn.",
+      "min_visual_sec": 5.0,
+      "frame": 822,
+      "voice_end": 1023.9,
+      "pause_sec": 0.1033
+    },
+    {
+      "title": "GEOMETRY GUIDES IT",
+      "narration": "That difference lets the wheelset follow a gentle bend with less scrubbing. The rails guide it through the contact geometry.",
+      "min_visual_sec": 0,
+      "frame": 1027,
+      "voice_end": 1214.5,
+      "pause_sec": 0.0833
+    }
+  ],
+  "count": 1217,
+  "duration": 40.56666666666667,
+  "speed": 1.15
+}

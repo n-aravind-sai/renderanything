@@ -1,0 +1,236 @@
+{
+  "schema_version": "3.1",
+  "id": "flood-gate-under-the-road",
+  "channel": "@The_Motion_Labs",
+  "watermark": "THE MOTION LABS",
+  "title": "Why This Flood Gate Is Hidden Under the Road",
+  "mechanism": "flood-gate",
+  "music": "fiber-bend",
+  "story_arc": "6_beat_genius_wrapper",
+  "format": "short_9x16",
+  "fps": 30,
+  "ui_rules": {
+    "header_text": "HE BURIED THE GATE",
+    "header_max_sec": 3,
+    "caption_style": "1_to_2_words_bold",
+    "remove_status_pills": true
+  },
+  "audio": {
+    "voice": "am_michael:0.65,bm_daniel:0.35",
+    "speed": 1.12,
+    "trim_silence_db": -45,
+    "bgm_db": -26,
+    "vo_target_db": -4,
+    "sfx_db": -12,
+    "tail_pad_sec": 0.06,
+    "whisper_align": true
+  },
+  "loop_check": {
+    "opening_clause": "the engineer buried the flood gate just as water reached the road.",
+    "final_clause": "all because"
+  },
+  "trend_bridge": {
+    "source_trend": "Seasonal flood-defence relevance. The UK Environment Agency announced the Severn Stoke project was operating on November 6, 2026.",
+    "bridge_mode": "SEASONAL_WRAPPER",
+    "scores": [
+      2.5,
+      2.5,
+      1.5,
+      2.5
+    ],
+    "rubric_score": 9,
+    "evergreen_longform_bucket": "Machines That Work Without Power"
+  },
+  "sources": [
+    "https://www.dsd.gov.hk/EN/Files/Technical_Manual/PN_2023_02_Guidelines-on-Flood-Resilience.pdf",
+    "https://www.gov.uk/government/news/flood-risk-reduced-for-severn-stoke-ahead-of-winter-months"
+  ],
+  "beats": [
+    {
+      "id": "bury",
+      "role": "ABSURD_ACTION_HOOK",
+      "scene": "bury",
+      "narration": "the engineer buried the flood gate just as water reached the road.",
+      "min_visual_sec": 0,
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-latch-light.wav",
+          "progress": 0.73,
+          "gain": 0.8,
+          "pan": 0,
+          "time_ms": 2579,
+          "frame": 77
+        }
+      ],
+      "caption_accents": {
+        "buried": "accent",
+        "gate": "motion"
+      },
+      "frame": 0,
+      "stop": 106,
+      "voice_end": 103.2
+    },
+    {
+      "id": "stakes",
+      "role": "STAKES_SETUP",
+      "scene": "stakes",
+      "narration": "The crew had one job, keep the pump station dry, and they had two gates to test before they chose what would protect the equipment behind those doors.",
+      "min_visual_sec": 0,
+      "badge": "DRAMATIZED TEST",
+      "sfx_events": [
+        {
+          "kit": "interface/click-latch-soft.wav",
+          "progress": 0.23,
+          "gain": 0.5,
+          "pan": 0,
+          "time_ms": 5442,
+          "frame": 163
+        }
+      ],
+      "caption_accents": {
+        "dry": "accent",
+        "two": "motion"
+      },
+      "frame": 106,
+      "stop": 355,
+      "voice_end": 352.6
+    },
+    {
+      "id": "powered",
+      "role": "NAIVE_DESIGN_WINS",
+      "scene": "powered",
+      "narration": "The powered gate went first and it rose as soon as the engineer pressed the button, so the crew marked it ready when they saw the green light on the control box.",
+      "min_visual_sec": 0,
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-switch-light.wav",
+          "progress": 0.22,
+          "gain": 0.8,
+          "pan": 0,
+          "time_ms": 13681,
+          "frame": 410
+        },
+        {
+          "kit": "mechanical/mechanical-latch-light.wav",
+          "progress": 0.7,
+          "gain": 0.73,
+          "pan": 0,
+          "time_ms": 17713,
+          "frame": 531
+        }
+      ],
+      "caption_accents": {
+        "powered": "motion",
+        "green": "accent",
+        "ready": "accent"
+      },
+      "frame": 355,
+      "stop": 607,
+      "voice_end": 604.3
+    },
+    {
+      "id": "blackout",
+      "role": "ESCALATION_CRISIS",
+      "scene": "blackout",
+      "narration": "Then they reset both gates for the same flood test and cut the power, but the water kept rising. The button did nothing and the first water slipped under the door.",
+      "min_visual_sec": 0,
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-switch-heavy.wav",
+          "progress": 0.28,
+          "gain": 1.05,
+          "pan": 0,
+          "time_ms": 22669,
+          "frame": 680
+        },
+        {
+          "kit": "everyday-props/props-splash.wav",
+          "progress": 0.68,
+          "gain": 0.9,
+          "pan": 0,
+          "time_ms": 26149,
+          "frame": 784
+        }
+      ],
+      "caption_accents": {
+        "cut": "danger",
+        "nothing": "danger",
+        "water": "motion"
+      },
+      "frame": 607,
+      "stop": 868,
+      "voice_end": 865.3
+    },
+    {
+      "id": "float",
+      "role": "XRAY_REVEAL",
+      "scene": "float",
+      "narration": "Look at the other entrance, where the same rising water runs through an inlet into a chamber beneath the road, filling it and lifting the hollow gate like a boat in a lock, until it stands across the entrance and holds the flood back.",
+      "min_visual_sec": 0,
+      "transition_in": "xray_scan_06s",
+      "sfx_events": [
+        {
+          "kit": "whooshes/whoosh-fast-soft.wav",
+          "progress": 0,
+          "gain": 0.57,
+          "pan": 0,
+          "time_ms": 28933,
+          "frame": 868
+        },
+        {
+          "kit": "everyday-props/props-splash.wav",
+          "progress": 0.33,
+          "gain": 0.62,
+          "pan": -0.15,
+          "time_ms": 33091,
+          "frame": 993
+        },
+        {
+          "kit": "mechanical/mechanical-latch-light.wav",
+          "progress": 0.83,
+          "gain": 0.68,
+          "pan": 0,
+          "time_ms": 39391,
+          "frame": 1182
+        }
+      ],
+      "caption_accents": {
+        "inlet": "motion",
+        "lifting": "accent",
+        "hollow": "accent",
+        "holds": "motion"
+      },
+      "frame": 868,
+      "stop": 1246,
+      "voice_end": 1243.3
+    },
+    {
+      "id": "proof",
+      "role": "IRONIC_PAYOFF_AND_LOOP",
+      "scene": "proof",
+      "narration": "Same water level, same blackout, but this equipment stays dry. The one thing that threatened the station is what raised its shield, all because",
+      "min_visual_sec": 0,
+      "transition_in": "split_wipe_5f",
+      "sfx_events": [
+        {
+          "kit": "notifications/notification-success-warm.wav",
+          "progress": 0.36,
+          "gain": 0.55,
+          "pan": 0,
+          "time_ms": 44473,
+          "frame": 1334
+        }
+      ],
+      "caption_accents": {
+        "blackout": "danger",
+        "dry": "motion",
+        "shield": "accent"
+      },
+      "frame": 1246,
+      "stop": 1491,
+      "voice_end": 1488.4
+    }
+  ],
+  "count": 1491,
+  "duration": 49.7
+}

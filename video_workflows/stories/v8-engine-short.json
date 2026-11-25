@@ -1,0 +1,20 @@
+{
+  "title": "How Eight Pistons Turn One Shaft",
+  "workflow": "The Motion LAB · Pixel Cutaway",
+  "slug": "how-a-v8-engine-works",
+  "duration": 30,
+  "narration": [
+    {"start": 0, "voice": "Eight pistons turn one shaft. Here is how."},
+    {"start": 3.5, "voice": "Four cylinders on each side form the V."},
+    {"start": 6.9, "voice": "Intake. The piston draws in air and fuel."},
+    {"start": 10.4, "voice": "Compression. The piston squeezes the trapped mixture."},
+    {"start": 13.9, "voice": "A spark ignites the mix, driving the piston down."},
+    {"start": 17.75, "voice": "Exhaust. The piston pushes the burned gases out."},
+    {"start": 21.0, "voice": "Now watch all eight cylinders fire in sequence."},
+    {"start": 24.5, "voice_until": 28.2, "voice": "Four power strokes per turn keep the crankshaft spinning."}
+  ],
+  "sources": [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/internal-combustion-engine-otto-cycle/",
+    "https://news.chevrolet.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet-trucks/1972-Chevrolet-Truck.pdf"
+  ]
+}

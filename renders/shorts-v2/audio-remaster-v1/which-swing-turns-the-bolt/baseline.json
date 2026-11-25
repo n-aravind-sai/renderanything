@@ -1,0 +1,487 @@
+{
+  "story": "ratchet",
+  "fps": 30,
+  "duration": 26,
+  "words": [
+    {
+      "text": "The",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "text": "handle",
+      "start": 11,
+      "end": 18
+    },
+    {
+      "text": "swings",
+      "start": 18,
+      "end": 28
+    },
+    {
+      "text": "both",
+      "start": 28,
+      "end": 38
+    },
+    {
+      "text": "ways,",
+      "start": 38,
+      "end": 48
+    },
+    {
+      "text": "which",
+      "start": 59,
+      "end": 65
+    },
+    {
+      "text": "swing",
+      "start": 65,
+      "end": 73
+    },
+    {
+      "text": "actually",
+      "start": 73,
+      "end": 88
+    },
+    {
+      "text": "turns",
+      "start": 88,
+      "end": 97
+    },
+    {
+      "text": "the",
+      "start": 97,
+      "end": 103
+    },
+    {
+      "text": "bolt.",
+      "start": 103,
+      "end": 112
+    },
+    {
+      "text": "Inside",
+      "start": 145,
+      "end": 157
+    },
+    {
+      "text": "is",
+      "start": 157,
+      "end": 166
+    },
+    {
+      "text": "a",
+      "start": 166,
+      "end": 170
+    },
+    {
+      "text": "small",
+      "start": 170,
+      "end": 178
+    },
+    {
+      "text": "lever",
+      "start": 178,
+      "end": 185
+    },
+    {
+      "text": "called",
+      "start": 185,
+      "end": 192
+    },
+    {
+      "text": "a",
+      "start": 192,
+      "end": 199
+    },
+    {
+      "text": "pawl.",
+      "start": 199,
+      "end": 206
+    },
+    {
+      "text": "It",
+      "start": 218,
+      "end": 223
+    },
+    {
+      "text": "catches",
+      "start": 223,
+      "end": 231
+    },
+    {
+      "text": "a",
+      "start": 231,
+      "end": 239
+    },
+    {
+      "text": "tooth",
+      "start": 239,
+      "end": 246
+    },
+    {
+      "text": "and",
+      "start": 246,
+      "end": 253
+    },
+    {
+      "text": "turns",
+      "start": 253,
+      "end": 261
+    },
+    {
+      "text": "the",
+      "start": 261,
+      "end": 269
+    },
+    {
+      "text": "socket.",
+      "start": 269,
+      "end": 277
+    },
+    {
+      "text": "On",
+      "start": 301,
+      "end": 305
+    },
+    {
+      "text": "the",
+      "start": 305,
+      "end": 309
+    },
+    {
+      "text": "way",
+      "start": 309,
+      "end": 313
+    },
+    {
+      "text": "back,",
+      "start": 313,
+      "end": 321
+    },
+    {
+      "text": "the",
+      "start": 323,
+      "end": 326
+    },
+    {
+      "text": "pawl",
+      "start": 326,
+      "end": 332
+    },
+    {
+      "text": "rides",
+      "start": 332,
+      "end": 341
+    },
+    {
+      "text": "over",
+      "start": 341,
+      "end": 347
+    },
+    {
+      "text": "the",
+      "start": 347,
+      "end": 353
+    },
+    {
+      "text": "teeth.",
+      "start": 353,
+      "end": 359
+    },
+    {
+      "text": "Those",
+      "start": 370,
+      "end": 377
+    },
+    {
+      "text": "are",
+      "start": 377,
+      "end": 383
+    },
+    {
+      "text": "the",
+      "start": 383,
+      "end": 386
+    },
+    {
+      "text": "clicks.",
+      "start": 386,
+      "end": 394
+    },
+    {
+      "text": "The",
+      "start": 404,
+      "end": 409
+    },
+    {
+      "text": "bolt",
+      "start": 409,
+      "end": 417
+    },
+    {
+      "text": "stays",
+      "start": 417,
+      "end": 426
+    },
+    {
+      "text": "put.",
+      "start": 426,
+      "end": 438
+    },
+    {
+      "text": "Flip",
+      "start": 453,
+      "end": 458
+    },
+    {
+      "text": "the",
+      "start": 458,
+      "end": 465
+    },
+    {
+      "text": "selector.",
+      "start": 465,
+      "end": 475
+    },
+    {
+      "text": "Now",
+      "start": 491,
+      "end": 497
+    },
+    {
+      "text": "the",
+      "start": 497,
+      "end": 503
+    },
+    {
+      "text": "other",
+      "start": 503,
+      "end": 510
+    },
+    {
+      "text": "end",
+      "start": 510,
+      "end": 514
+    },
+    {
+      "text": "of",
+      "start": 514,
+      "end": 519
+    },
+    {
+      "text": "the",
+      "start": 519,
+      "end": 523
+    },
+    {
+      "text": "pawl",
+      "start": 523,
+      "end": 527
+    },
+    {
+      "text": "catches.",
+      "start": 527,
+      "end": 541
+    },
+    {
+      "text": "Same",
+      "start": 585,
+      "end": 593
+    },
+    {
+      "text": "swings.",
+      "start": 593,
+      "end": 605
+    },
+    {
+      "text": "Now",
+      "start": 617,
+      "end": 623
+    },
+    {
+      "text": "the",
+      "start": 623,
+      "end": 628
+    },
+    {
+      "text": "other",
+      "start": 628,
+      "end": 635
+    },
+    {
+      "text": "swing",
+      "start": 635,
+      "end": 640
+    },
+    {
+      "text": "turns",
+      "start": 640,
+      "end": 648
+    },
+    {
+      "text": "the",
+      "start": 648,
+      "end": 654
+    },
+    {
+      "text": "bolt.",
+      "start": 654,
+      "end": 662
+    }
+  ],
+  "cues": [
+    [
+      0.0,
+      "metal",
+      630,
+      0.15,
+      0
+    ],
+    [
+      1.5333333333333334,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      1.7666666666666666,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      2.2,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      2.1999999999999997,
+      "metal",
+      630,
+      0.15,
+      0
+    ],
+    [
+      3.7333333333333334,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      3.966666666666667,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      4.4,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      7.433333333333334,
+      "metal",
+      630,
+      0.15,
+      0
+    ],
+    [
+      12.333333333333334,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      13.1,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      14.366666666666667,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      19.766666666666666,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      20.066666666666666,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      20.633333333333333,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      20.64,
+      "metal",
+      630,
+      0.15,
+      0
+    ],
+    [
+      22.633333333333333,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      22.966666666666665,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      23.533333333333335,
+      "metal",
+      1480,
+      0.28,
+      0.12
+    ],
+    [
+      23.52,
+      "metal",
+      630,
+      0.15,
+      0
+    ],
+    [
+      15.389999999999999,
+      "metal",
+      850,
+      0.43,
+      0
+    ]
+  ],
+  "old_video_stream": "SHA256=c9ab2d1e50b1411cfb691e3c3734afc75b91d6b21898aa7a40cd54abcb6204df",
+  "old_aac_stream": "SHA256=68c91fdc75be86fdeb9ed2e291db05e26327f5476ff585853b84105304159649",
+  "rebuilt_aac_stream": "SHA256=8afa3404cfe04cd19a95facd64285713890a47d0c580faa0de8e12eb6fb88518",
+  "exact_aac_match": false,
+  "old_master_sha256": "ac1ca9572fc865f7370ef0e2776d2f239e9bceb5d8c81229fe5180f144ee2e08",
+  "narration_sha256": "50a07246becc47bb5a60118a7009e0ba1270df7964c59ad310d86531c70f6294"
+}

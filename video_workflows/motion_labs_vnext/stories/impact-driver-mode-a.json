@@ -1,0 +1,199 @@
+{
+  "schema_version": "3.1",
+  "id": "impact-driver-mode-a",
+  "channel": "@The_Motion_Labs",
+  "watermark": "THE MOTION LABS",
+  "title": "Why Does an Impact Driver Start Hammering?",
+  "mechanism": "impact-driver",
+  "music": "ratchet",
+  "story_arc": "6_beat_genius_wrapper",
+  "format": "short_9x16",
+  "fps": 30,
+  "ui_rules": {
+    "header_text": "IT HITS SIDEWAYS",
+    "header_max_sec": 3,
+    "caption_style": "1_to_2_words_bold",
+    "remove_status_pills": true
+  },
+  "audio": {
+    "voice": "am_michael:0.65,bm_daniel:0.35",
+    "speed": 1.12,
+    "trim_silence_db": -45,
+    "bgm_db": -26,
+    "vo_target_db": -4,
+    "sfx_db": -12,
+    "tail_pad_sec": 0.06,
+    "whisper_align": true
+  },
+  "loop_check": {
+    "opening_clause": "A repairer grabs a driver that hits the screw sideways.",
+    "final_clause": "when a screw stalls,"
+  },
+  "trend_bridge": {
+    "source_trend": "Unpublished workflow test using the approved workshop cutaway. Current interest unscored.",
+    "bridge_mode": "DIRECT_MECHANISM",
+    "scores": [
+      2.5,
+      2.5,
+      0,
+      2.5
+    ],
+    "rubric_score": 7.5,
+    "evergreen_longform_bucket": "How Power Tools Deliver Torque"
+  },
+  "sources": [
+    {
+      "label": "Makita impact mechanism service diagram",
+      "url": "https://makita.in/wp-content/uploads/2020/01/TD0101_view.pdf"
+    },
+    {
+      "label": "Makita rotary impact driver patent",
+      "url": "https://patents.google.com/patent/EP1574294A2/en"
+    }
+  ],
+  "description": "A stubborn screw stops turning smoothly. A workshop cutaway follows the hammer, cam, spring and anvil to show what each clack does to the bit.",
+  "beats": [
+    {
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.08,
+      "id": "hook",
+      "role": "ABSURD_ACTION_HOOK",
+      "scene": "hook",
+      "narration": "A repairer grabs a driver that hits the screw sideways. Listen to that clack.",
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.09,
+          "contact": true
+        },
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.31,
+          "contact": true
+        },
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.53,
+          "contact": true
+        },
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.75,
+          "contact": true
+        }
+      ]
+    },
+    {
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.08,
+      "id": "stakes",
+      "role": "STAKES_SETUP",
+      "scene": "stakes",
+      "narration": "The bracket on this wobbly workbench needs one last turn before the leg can hold steady. As the screw pulls the two parts together, the wood grips the threads harder.",
+      "caption_accents": {
+        "grips": "accent"
+      }
+    },
+    {
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.08,
+      "id": "naive-design",
+      "role": "NAIVE_DESIGN",
+      "scene": "stall",
+      "narration": "The obvious answer seems to be steady rotation, so the helper keeps pushing for one smooth turn. Watch the painted mark on the bit as the load rises. It creeps forward, then stops moving while the tool is still under load.",
+      "caption_accents": {
+        "stops": "danger"
+      },
+      "sfx_events": [
+        {
+          "kit": "interface/click-latch-firm.wav",
+          "progress": 0.74,
+          "gain": 0.55
+        }
+      ]
+    },
+    {
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.08,
+      "id": "crisis",
+      "role": "ESCALATION",
+      "scene": "crisis",
+      "narration": "The bracket still has a gap and the screw is barely moving, so look right where the tool meets the wood. The bit pauses, a sharp click breaks the silence, and the paint mark jumps. Something just changed inside the nose.",
+      "transition_in": "impact_shake_6f",
+      "sfx_events": [
+        {
+          "kit": "interface/click-latch-soft.wav",
+          "progress": 0.19,
+          "gain": 0.55
+        },
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.54,
+          "contact": true
+        }
+      ],
+      "caption_accents": {
+        "jumps": "danger"
+      }
+    },
+    {
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.08,
+      "id": "reveal",
+      "role": "XRAY_REVEAL",
+      "scene": "reveal",
+      "narration": "You see, the motor turns a hammer that normally drives the anvil and bit together. When the bit slows, a cam guides the spinning hammer backward and squeezes a spring. The spring sends the hammer forward again, and its lug strikes the anvil sideways. That gives the bit a short, hard twist.",
+      "transition_in": "xray_scan_06s",
+      "sfx_events": [
+        {
+          "kit": "whooshes/whoosh-fast-soft.wav",
+          "progress": 0,
+          "gain": 0.62
+        },
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.82,
+          "contact": true
+        }
+      ],
+      "caption_accents": {
+        "hammer": "motion",
+        "spring": "accent",
+        "strikes": "danger"
+      }
+    },
+    {
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.08,
+      "id": "payoff",
+      "role": "IRONIC_PAYOFF_AND_LOOP",
+      "scene": "payoff",
+      "narration": "Now the mark advances in little steps and the bracket pulls tight. That clack is the reason why, when a screw stalls,",
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.16,
+          "contact": true
+        },
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.3,
+          "contact": true
+        },
+        {
+          "kit": "mechanical/mechanical-latch-heavy.wav",
+          "progress": 0.48,
+          "contact": true
+        },
+        {
+          "kit": "interface/click-latch-firm.wav",
+          "progress": 0.57,
+          "gain": 0.6
+        }
+      ],
+      "caption_accents": {
+        "tight": "motion"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+1
+00:00:00,133 --> 00:00:01,667
+This crank turns clockwise.
+
+2
+00:00:01,933 --> 00:00:03,133
+Which way will the wheel spin?
+
+3
+00:00:04,033 --> 00:00:05,133
+Look at the teeth.
+
+4
+00:00:05,233 --> 00:00:07,267
+One contact flips
+the direction of spin.
+
+5
+00:00:08,567 --> 00:00:09,900
+Add one gear in the middle.
+
+6
+00:00:10,000 --> 00:00:11,433
+Now the spin flips twice.
+
+7
+00:00:13,500 --> 00:00:14,867
+Same crank, same speed.
+
+8
+00:00:15,200 --> 00:00:17,033
+Now the wheel turns clockwise too.

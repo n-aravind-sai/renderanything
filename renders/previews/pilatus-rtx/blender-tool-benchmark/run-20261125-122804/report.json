@@ -1,0 +1,212 @@
+{
+  "ultra-1": {
+    "arm": "ultra",
+    "replicate": 1,
+    "startup_seconds": 6.702582699999994,
+    "tools_exposed": 26,
+    "discovery_tokens": 2444,
+    "used_tool_schema_tokens": 113,
+    "prompt_tokens": 28,
+    "call_tokens": [
+      106,
+      90
+    ],
+    "calls": [
+      {
+        "request": {
+          "name": "execute_blender_code",
+          "arguments": {
+            "code": "import bpy, json\nnames = ('Look to the track', 'Hand', 'Upper sleeve', 'Forearm sleeve')\nprint(json.dumps({n: bpy.data.objects[n].parent.name for n in names}, sort_keys=True))"
+          }
+        },
+        "response": "Salida:\n{\"Forearm sleeve\": \"Jacket and arms\", \"Hand\": \"Jacket and arms\", \"Look to the track\": \"Jacket and arms\", \"Upper sleeve\": \"Jacket and arms\"}\n",
+        "seconds": 0.031461299999932635
+      },
+      {
+        "request": {
+          "name": "execute_blender_code",
+          "arguments": {
+            "code": "from passenger_edit import render_passenger\nprint(render_passenger())"
+          }
+        },
+        "response": "Salida:\nVERIFIED_GPU NVIDIA Corporation NVIDIA GeForce RTX 4050 Laptop GPU VULKAN\n{'frames': ['frame-265.png', 'frame-278.png', 'frame-329.png'], 'device': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'backend': 'VULKAN'}\n",
+        "seconds": 4.459471000000008
+      }
+    ]
+  },
+  "cli-1": {
+    "arm": "cli",
+    "replicate": 1,
+    "startup_seconds": 3.0666634000000386,
+    "tools_exposed": null,
+    "discovery_tokens": 344,
+    "used_tool_schema_tokens": 0,
+    "prompt_tokens": 28,
+    "call_tokens": [
+      102,
+      86
+    ],
+    "calls": [
+      {
+        "request": [
+          "blender-cli",
+          "exec",
+          "-c",
+          "import bpy, json\nnames = ('Look to the track', 'Hand', 'Upper sleeve', 'Forearm sleeve')\nprint(json.dumps({n: bpy.data.objects[n].parent.name for n in names}, sort_keys=True))"
+        ],
+        "response": "{\"Forearm sleeve\": \"Jacket and arms\", \"Hand\": \"Jacket and arms\", \"Look to the track\": \"Jacket and arms\", \"Upper sleeve\": \"Jacket and arms\"}\n",
+        "seconds": 2.374294099999929
+      },
+      {
+        "request": [
+          "blender-cli",
+          "exec",
+          "-c",
+          "from passenger_edit import render_passenger\nprint(render_passenger())"
+        ],
+        "response": "VERIFIED_GPU NVIDIA Corporation NVIDIA GeForce RTX 4050 Laptop GPU VULKAN\n{'frames': ['frame-265.png', 'frame-278.png', 'frame-329.png'], 'device': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'backend': 'VULKAN'}\n",
+        "seconds": 5.537185800000088
+      }
+    ]
+  },
+  "cli-2": {
+    "arm": "cli",
+    "replicate": 2,
+    "startup_seconds": 3.0607466999999815,
+    "tools_exposed": null,
+    "discovery_tokens": 344,
+    "used_tool_schema_tokens": 0,
+    "prompt_tokens": 28,
+    "call_tokens": [
+      102,
+      86
+    ],
+    "calls": [
+      {
+        "request": [
+          "blender-cli",
+          "exec",
+          "-c",
+          "import bpy, json\nnames = ('Look to the track', 'Hand', 'Upper sleeve', 'Forearm sleeve')\nprint(json.dumps({n: bpy.data.objects[n].parent.name for n in names}, sort_keys=True))"
+        ],
+        "response": "{\"Forearm sleeve\": \"Jacket and arms\", \"Hand\": \"Jacket and arms\", \"Look to the track\": \"Jacket and arms\", \"Upper sleeve\": \"Jacket and arms\"}\n",
+        "seconds": 1.6454704999999876
+      },
+      {
+        "request": [
+          "blender-cli",
+          "exec",
+          "-c",
+          "from passenger_edit import render_passenger\nprint(render_passenger())"
+        ],
+        "response": "VERIFIED_GPU NVIDIA Corporation NVIDIA GeForce RTX 4050 Laptop GPU VULKAN\n{'frames': ['frame-265.png', 'frame-278.png', 'frame-329.png'], 'device': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'backend': 'VULKAN'}\n",
+        "seconds": 3.7577631999999994
+      }
+    ]
+  },
+  "ultra-2": {
+    "arm": "ultra",
+    "replicate": 2,
+    "startup_seconds": 3.0396744999999328,
+    "tools_exposed": 26,
+    "discovery_tokens": 2444,
+    "used_tool_schema_tokens": 113,
+    "prompt_tokens": 28,
+    "call_tokens": [
+      106,
+      90
+    ],
+    "calls": [
+      {
+        "request": {
+          "name": "execute_blender_code",
+          "arguments": {
+            "code": "import bpy, json\nnames = ('Look to the track', 'Hand', 'Upper sleeve', 'Forearm sleeve')\nprint(json.dumps({n: bpy.data.objects[n].parent.name for n in names}, sort_keys=True))"
+          }
+        },
+        "response": "Salida:\n{\"Forearm sleeve\": \"Jacket and arms\", \"Hand\": \"Jacket and arms\", \"Look to the track\": \"Jacket and arms\", \"Upper sleeve\": \"Jacket and arms\"}\n",
+        "seconds": 0.016557599999941885
+      },
+      {
+        "request": {
+          "name": "execute_blender_code",
+          "arguments": {
+            "code": "from passenger_edit import render_passenger\nprint(render_passenger())"
+          }
+        },
+        "response": "Salida:\nVERIFIED_GPU NVIDIA Corporation NVIDIA GeForce RTX 4050 Laptop GPU VULKAN\n{'frames': ['frame-265.png', 'frame-278.png', 'frame-329.png'], 'device': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'backend': 'VULKAN'}\n",
+        "seconds": 2.2122220999999627
+      }
+    ]
+  },
+  "ultra-3": {
+    "arm": "ultra",
+    "replicate": 3,
+    "startup_seconds": 3.87893669999994,
+    "tools_exposed": 26,
+    "discovery_tokens": 2444,
+    "used_tool_schema_tokens": 113,
+    "prompt_tokens": 28,
+    "call_tokens": [
+      106,
+      90
+    ],
+    "calls": [
+      {
+        "request": {
+          "name": "execute_blender_code",
+          "arguments": {
+            "code": "import bpy, json\nnames = ('Look to the track', 'Hand', 'Upper sleeve', 'Forearm sleeve')\nprint(json.dumps({n: bpy.data.objects[n].parent.name for n in names}, sort_keys=True))"
+          }
+        },
+        "response": "Salida:\n{\"Forearm sleeve\": \"Jacket and arms\", \"Hand\": \"Jacket and arms\", \"Look to the track\": \"Jacket and arms\", \"Upper sleeve\": \"Jacket and arms\"}\n",
+        "seconds": 0.0054298000000017055
+      },
+      {
+        "request": {
+          "name": "execute_blender_code",
+          "arguments": {
+            "code": "from passenger_edit import render_passenger\nprint(render_passenger())"
+          }
+        },
+        "response": "Salida:\nVERIFIED_GPU NVIDIA Corporation NVIDIA GeForce RTX 4050 Laptop GPU VULKAN\n{'frames': ['frame-265.png', 'frame-278.png', 'frame-329.png'], 'device': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'backend': 'VULKAN'}\n",
+        "seconds": 2.3169398
+      }
+    ]
+  },
+  "cli-3": {
+    "arm": "cli",
+    "replicate": 3,
+    "startup_seconds": 3.476051400000074,
+    "tools_exposed": null,
+    "discovery_tokens": 344,
+    "used_tool_schema_tokens": 0,
+    "prompt_tokens": 28,
+    "call_tokens": [
+      102,
+      86
+    ],
+    "calls": [
+      {
+        "request": [
+          "blender-cli",
+          "exec",
+          "-c",
+          "import bpy, json\nnames = ('Look to the track', 'Hand', 'Upper sleeve', 'Forearm sleeve')\nprint(json.dumps({n: bpy.data.objects[n].parent.name for n in names}, sort_keys=True))"
+        ],
+        "response": "{\"Forearm sleeve\": \"Jacket and arms\", \"Hand\": \"Jacket and arms\", \"Look to the track\": \"Jacket and arms\", \"Upper sleeve\": \"Jacket and arms\"}\n",
+        "seconds": 1.535950200000002
+      },
+      {
+        "request": [
+          "blender-cli",
+          "exec",
+          "-c",
+          "from passenger_edit import render_passenger\nprint(render_passenger())"
+        ],
+        "response": "VERIFIED_GPU NVIDIA Corporation NVIDIA GeForce RTX 4050 Laptop GPU VULKAN\n{'frames': ['frame-265.png', 'frame-278.png', 'frame-329.png'], 'device': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'backend': 'VULKAN'}\n",
+        "seconds": 3.8211691999999857
+      }
+    ]
+  }
+}

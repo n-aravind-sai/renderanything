@@ -1,0 +1,58 @@
+[
+  {
+    "beat": "bury",
+    "expected": [],
+    "heard": [
+      "While"
+    ]
+  },
+  {
+    "beat": "stakes",
+    "expected": [
+      "While"
+    ],
+    "heard": []
+  },
+  {
+    "beat": "stakes",
+    "expected": [],
+    "heard": [
+      "When"
+    ]
+  },
+  {
+    "beat": "powered",
+    "expected": [
+      "When"
+    ],
+    "heard": []
+  },
+  {
+    "beat": "powered",
+    "expected": [],
+    "heard": [
+      "Maya"
+    ]
+  },
+  {
+    "beat": "blackout",
+    "expected": [
+      "Maya"
+    ],
+    "heard": []
+  },
+  {
+    "beat": "float",
+    "expected": [],
+    "heard": [
+      "Water"
+    ]
+  },
+  {
+    "beat": "proof",
+    "expected": [
+      "Water"
+    ],
+    "heard": []
+  }
+]

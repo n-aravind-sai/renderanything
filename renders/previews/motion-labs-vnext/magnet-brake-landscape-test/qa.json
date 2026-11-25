@@ -1,0 +1,39 @@
+{
+  "format": "long_16x9",
+  "duration_sec": 30.7,
+  "fps": 30,
+  "frames": 921,
+  "output_size": [
+    1920,
+    1080
+  ],
+  "tail_silence_sec": 0.09,
+  "longest_stage_hold_sec": 1.0,
+  "whisper_word_count": 102,
+  "whisper_edit_groups": 0,
+  "header_clears_sec": 3.0,
+  "seam_changed_stage_pixels_pct": null,
+  "max_caption_words": 2,
+  "concept_score": 7.5,
+  "review_frames": [
+    0,
+    15,
+    58,
+    95,
+    113,
+    194,
+    360,
+    494,
+    503,
+    511,
+    599,
+    706,
+    708,
+    710,
+    801,
+    813,
+    891,
+    920
+  ],
+  "decode": "pass"
+}

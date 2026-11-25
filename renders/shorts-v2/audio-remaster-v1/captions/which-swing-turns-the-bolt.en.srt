@@ -1,0 +1,48 @@
+1
+00:00:00,133 --> 00:00:01,700
+The handle swings both ways.
+
+2
+00:00:01,967 --> 00:00:03,800
+Which swing actually turns the bolt?
+
+3
+00:00:04,833 --> 00:00:07,067
+Inside is a small lever called a pawl.
+
+4
+00:00:07,267 --> 00:00:09,300
+It catches a tooth and turns the socket.
+
+5
+00:00:10,033 --> 00:00:12,167
+On the way back, the pawl
+rides over the teeth.
+
+6
+00:00:12,333 --> 00:00:13,267
+Those are the clicks.
+
+7
+00:00:13,467 --> 00:00:14,633
+The bolt stays put.
+
+8
+00:00:15,100 --> 00:00:15,967
+Flip the selector.
+
+9
+00:00:16,367 --> 00:00:18,167
+Now the other end of the pawl catches.
+
+10
+00:00:19,500 --> 00:00:20,333
+Same swings.
+
+11
+00:00:20,567 --> 00:00:22,167
+Now the other swing turns the bolt.
+
+12
+00:00:22,633 --> 00:00:23,633
+[Ratchet clicks]

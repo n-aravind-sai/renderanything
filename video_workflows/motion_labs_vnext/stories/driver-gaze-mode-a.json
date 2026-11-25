@@ -1,0 +1,58 @@
+{
+  "id": "the-tree-that-kept-getting-hit",
+  "mode": "A",
+  "audio": {
+    "voice": "am_michael:0.65,bm_daniel:0.35",
+    "speed": 0.82,
+    "tail_pad_sec": 1.1233333333
+  },
+  "beats": [
+    {
+      "id": "stump",
+      "narration": "The sheriff cut down the tree everyone kept hitting. On his next drive, he hit the stump.",
+      "action": "The cruiser bumps the stump. The sheriff looks down over the hood. Snap back to the tree still standing.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.1666666667
+    },
+    {
+      "id": "warning",
+      "narration": "Before that, there was one tree on this straight stretch of road. After another crash, the town wrapped it in flashing lights.",
+      "action": "An overhead shot shows the empty road and lone tree. At dusk, a worker switches on the lights.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.90,
+      "allow_pause": true
+    },
+    {
+      "id": "tow",
+      "narration": "They thought a brighter warning would keep people away. By dusk, the tow operator had pulled up a chair. He didn’t even have to drive back to town.",
+      "action": "The operator unfolds his chair beside the tow truck. Headlights drift toward the shoulder again.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.10
+    },
+    {
+      "id": "crash",
+      "narration": "The sheriff figured everyone else was going too fast. He slowed down, put both hands on the wheel, and rolled right off the road.",
+      "action": "Inside the cruiser, the speedometer drops. His eyes settle on the lights. The cruiser clips the tree.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.10
+    },
+    {
+      "id": "reveal",
+      "narration": "Watch his eyes on the replay. They stay on the lights while the wheel turns a little at a time. That’s target fixation. In driving experiments, holding your gaze to one side can bias your steering that way.",
+      "action": "Replay in slow motion. Show the eyes first, the hands second, then the front tires crossing the white line.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.5666666667,
+      "allow_pause": true
+    },
+    {
+      "id": "proof",
+      "narration": "Now replay the approach with his eyes on the open lane. Same speed, same stump. This time the cruiser goes straight past.",
+      "action": "Repeat the opening approach from the same angle. The cruiser stays in its lane and passes the stump.",
+      "min_visual_sec": 0
+    }
+  ],
+  "sources": [
+    "https://www.youtube.com/watch?v=aD73kaL_PtY",
+    "https://eprints.whiterose.ac.uk/id/eprint/78729/"
+  ]
+}

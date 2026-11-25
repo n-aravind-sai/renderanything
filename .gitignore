@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+*.log
+*.tmp
+*.blend[0-9]
+
+# Local production runs. The first commit explicitly tracks approved fixtures,
+# editable source, and review artifacts from these runs.
+/renders/
+/assets/models/
+
+# Research checkouts. The production dependencies are pinned in .gitmodules.
+/anatomy/
+/anime/
+/concat/
+/gl-transitions/
+/gsap-skills/
+/hyperframes/
+/hypit/
+/matter-js/
+/motion/
+/openverse/
+/postprocessing/
+/raea/
+/raea-skills/
+/react-three-fiber/
+/remotion/
+/rive-runtime/
+/Starter-Kit-Basic-Scene/
+/Starter-Kit-City-Builder/
+/three.js/
+/tsparticles/
+/video-shotcraft/
+/whisper.cpp/

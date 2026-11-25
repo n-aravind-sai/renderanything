@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Motion Labs · Inside an Electric Toothbrush</title>
+<!--
+__LICENSE__
+-->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #072f39; color: #ecfff4; font: 16px "Segoe UI", sans-serif; }
+  main { width: min(100%, __WIDTH__px); margin: auto; }
+  svg { display: block; width: 100%; height: auto; background: #0e424c; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px; }
+  input[type="range"] { flex: 1; min-width: 90px; accent-color: #ffd575; }
+  button { color: #082c36; background: #bdfae2; padding: 7px 10px; border: 0; border-radius: 4px; font: inherit; }
+  button[aria-pressed="true"] { background: #ffd575; }
+  .export main { width: __WIDTH__px; margin: 0; }
+  .export .controls { display: none; }
+</style>
+<body>
+<main>
+  <svg id="plate" class="iso-plate" viewBox="0 0 __WIDTH__ __HEIGHT__" width="__WIDTH__" height="__HEIGHT__"
+       role="img" aria-label="An electric toothbrush cutaway. An off-center pin slides in a slot, rocking the brush head."></svg>
+  <div class="controls">
+    <button id="play" type="button">Play</button>
+    <input id="scrub" type="range" min="0" step="1" value="0" aria-label="Scrub the cutaway">
+    <button id="cover" type="button" aria-pressed="false">Show casing</button>
+  </div>
+</main>
+<script type="module">
+const config = __CONFIG__;
+__ANATOMY__
+__SCENE__
+</script>
+</body>
+</html>

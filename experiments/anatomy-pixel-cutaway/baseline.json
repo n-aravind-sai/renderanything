@@ -1,0 +1,213 @@
+{
+  "sources": {
+    "video_workflows\\car_engine_pixel_cutaway.py": "09bfb1c5b2224c46450bc1f224e34fe88722797ed22392b9319af1579849d885",
+    "video_workflows\\car_opening.py": "3c6c36cafc9824d1210c542f13d62dd0d9bc3edff5d40e55e6aaadcd99e56752",
+    "video_workflows\\delivery.py": "bd4a2999b88c2299478acc0a4391d6d26b5fa99ac44066f8fd1ed0803c1316c1",
+    "video_workflows\\electric_toothbrush.py": "e358a60608805f17f4f20155beb0e11ee2ad10fd68be7369352f6f63e402e678",
+    "video_workflows\\electric_toothbrush_long_form.py": "8cac0c7f2e878b8bb3f0f7db530917b9e8741040ce58b56801be2c7e9b581aac",
+    "video_workflows\\electric_toothbrush_pixel_cutaway.py": "4e51cb9ff642bf93ff3a3e799ad8f83e70006f5ba63f2ca4442ec500454da682",
+    "video_workflows\\layout.py": "3033ef0db863f8f79705a3066e125778f860f2d453751b9a8c0c56c2957bed86",
+    "video_workflows\\mantis_scene.py": "dce600d158ca6a8fd16c772ca47f8fb4e8343ec5c43262d942f3a74ee8bda53e",
+    "video_workflows\\master_audio.py": "b4a0664410d29177c05b1e9c030ce1118228fba6a0456577245a75b4f0b4190d",
+    "video_workflows\\mini3d.py": "b3a37122280c3884704b18b343f81623bf121e888a28bcbd363a75dea2ee2dec",
+    "video_workflows\\narration.py": "e509f882dda3514210b802c72ce75a39399736420d0c67811c3ea179a00fc70f",
+    "video_workflows\\one_bad_decision.py": "3bc368189204202bb4eab92598b81ab8d16786b091f7b306527b43a26ed59bcd",
+    "video_workflows\\one_bad_decision_comic.py": "af6097447452848746970ec321c2cdc41bf19909fc37f0ec10cf8ee7ca6da31c",
+    "video_workflows\\one_bad_decision_hybrid.py": "8a071e9904250622e9afd00ac87e8ee90ce933bf1aaf6872a4c0e0f6bf3a993a",
+    "video_workflows\\one_bad_decision_illustrated_unlock.py": "8dc2cc472beab94b483e590a0873c40f270562a0c29e7ac8900e02ccbc3af653",
+    "video_workflows\\one_bad_decision_miniature_unlock.py": "6c33523dca22a5f04a41faa6eeb13317ad225577bd03ace43425cce8560506f9",
+    "video_workflows\\one_bad_decision_style_frames.py": "fd0ed1fb8744ee952111daadd30d6911a202ae366b24402f940e2d1603221d44",
+    "video_workflows\\one_decision_episodes.py": "634628f36d33259382c964c99f34f71594d425032fb0c6f73d9b18c8059068fa",
+    "video_workflows\\pipeline_scene.py": "d5965dd1b7ed4b20340e0428a1a6f59c0594180abc3cb88552937d6912381c92",
+    "video_workflows\\pixel_cutaway_beats.py": "348829251102ad0ca84e84182f56bdc4852949d62fa317868caa8d17d60014a7",
+    "video_workflows\\pixel_scene.py": "5586d160c2a340392d2d2affc682d067f9eed9b42943b82491275c9c78225e01",
+    "video_workflows\\pixel_shorts.py": "8275d7f016b0a36b22e156657bf481732ce32eb3797750f97015be138fd5f5c9",
+    "video_workflows\\presets.py": "2f7626f55e876fb096675d231aec110f7afaf3091edd9dcc70d4fc5de557de68",
+    "video_workflows\\rainforest.py": "c4896d7b0a3635f81bf71495f90e6c4c0601f976edd337a3c604dab60a804352",
+    "video_workflows\\README.md": "94699a9823ed6da0ac6269beb72621d79504000d6b8b1ceaf41dfbefea292df7",
+    "video_workflows\\render.py": "207bea27a18d84c6a33e223f16333e8aeb1ebb20b1b63c762b78fc9ad83a5306",
+    "video_workflows\\requirements.txt": "05f7be7ec9e1c1f793d047572bc9be98f494c21d71967411368ee841cb071860",
+    "video_workflows\\reverse_decision_batch.py": "f7f76255b2e70697ad48008de50b5cd4a3ecb3f2acf27bae8ea59216159d7d49",
+    "video_workflows\\reverse_decision_batch_foley.py": "b946ed136325de3b5276d86757811a38447ea3b468dfaa38adbb91cd75674428",
+    "video_workflows\\reverse_decision_batch_scenes.py": "3ef63b84e25be605972537410e164fb23d77748a3183906ae432e82bf60af806",
+    "video_workflows\\reverse_decision_blockbuster.py": "14e1e0cd4bc8ebc83c22f41d5d1799e5bd4230d8c8a90c3eb40b243b16c64936",
+    "video_workflows\\reverse_decision_blockbuster_art.py": "f9bed97489aea9803b019e1a87de07666a655d0a076fb0db0e6a600599a7be22",
+    "video_workflows\\reverse_decision_blockbuster_score.py": "dafa7d3891cacf018f67dcc4044df65a0f4ffae04a3329b6238548df62a66c16",
+    "video_workflows\\reverse_decision_branding.py": "d32490e0c7dddc71ebed8fcc8d679448dd0b8decf27d949a8f0d655c21560852",
+    "video_workflows\\reverse_decision_history.py": "25e473d1aeef9a216ede083ac986fd88347f9c6c38c7fe3c6c460e4ebfa1dbc2",
+    "video_workflows\\reverse_decision_history_art.py": "aa5acb8c294612dfd9632e92dd210d8fbfc2fcbad06b56285914409fd93d86b5",
+    "video_workflows\\reverse_decision_pixel_branding.py": "cc001773fe15e6c1f60d12c49367f4aa24cb4c3017603555c132414507670528",
+    "video_workflows\\reverse_decision_rewind.py": "0af1d35818788d9ecea1d212218778d03a93a27a32c249ce599626df4147080c",
+    "video_workflows\\scenes3d.py": "aae2dd7a5ffc66722ff254da432463aab88527f501de9226094c10466215ab7b",
+    "video_workflows\\scene_plan.py": "c127c813d1bff0f96427a1c94357475c0fb1c7c9bdd806f16a827ea2f9ce1594",
+    "video_workflows\\sound.py": "39ce3802902068019a3647a68d80e4ba87aad461efad16295f685b160a0820c8",
+    "video_workflows\\storyboard.py": "512d6d82518c1b3a9308c2fe34ca1cfe455d119e3753112e6326c57848c255da",
+    "video_workflows\\story_scene.py": "a1a7adc1d3ba7e61dcba6498b9e0f8ea25d915b97fdbceeb22ffb3393b9075be",
+    "video_workflows\\studio_scene.py": "e92edac55997f12c1ff02920c20922fa3c9b58744ee9d6b44ef8c73540e11e44",
+    "video_workflows\\wildlife.py": "1579937658892a049607727ca46b4b9a059ffc788a21e595391560c547acaa66",
+    "video_workflows\\wildlife_scene.py": "39752dc1e65065778b5138b0d6d10a39db08d4983d4883620b01858d6227ed3f",
+    "video_workflows\\audio\\highway-engine.wav": "041023f49061177e3e4e3ca782c1a410d684499089993a77598bc62ab4117a40",
+    "video_workflows\\audio\\highway-engine.words.json": "6205507611a86ab6aa489a5ce6c59cce6014df8e1fb6e5ae4b42e667bd2bce75",
+    "video_workflows\\audio\\oilrig_narration.wav": "f6c4f68110e5d406fa22ea8d137d89a747bc8d7f0282ea77b611c4b59d6c7ddd",
+    "video_workflows\\audio\\test_voice.wav": "f2af3c29cb61dc687085b2e251904d7b2b911c8aa86b27a9e546f6f3a84cc902",
+    "video_workflows\\shorts_v2\\blueprint_audio.py": "3685f5973fc26f29b684ed197017739d3416083d73029c5b4daaa01ac73e44d9",
+    "video_workflows\\shorts_v2\\blueprint_foley.py": "6740d88bd4df470aef63d3c71c622c0858bb9fa7e5a2753270046652aa728bc1",
+    "video_workflows\\shorts_v2\\blueprint_picture.py": "3e586a80c7d4456e2162b3fb62d8f7ac38c9ed90d4f3332f0a3e3638d999c9d1",
+    "video_workflows\\shorts_v2\\blueprint_safety.py": "ea3b826b76acc63db32902d87793c1eb6d33c43b43e2a2b02afb9f5420e73104",
+    "video_workflows\\shorts_v2\\blueprint_wheels.py": "678e7e2f24ad601b829589fe803aa590c0c0785177dc33d32f5f441356db00dd",
+    "video_workflows\\shorts_v2\\cone_roll.py": "80dedf63a8f133845b831dac077a5e70e1e8aa54f78f15063e1ea1fc7e486752",
+    "video_workflows\\shorts_v2\\fiber_bend.py": "ac88812d0c58405278e88e15d6711cf7b412e85311c0e53658540aad8181839b",
+    "video_workflows\\shorts_v2\\idler_gear.py": "434b9c18dd35b3702c5ed8543bbf1bf3293616d1461f548ee1fcb86676149dea",
+    "video_workflows\\shorts_v2\\lab_test.py": "6044047eeca7572334a8e918bceffb580c8f360fe711adaf7ea2f62ed2d80cbe",
+    "video_workflows\\shorts_v2\\long_narration.py": "dc1036c8ae738b3eb0f10a0157cb9eb1b9ffa71fbbdf535dc4ae28411c5fdd46",
+    "video_workflows\\shorts_v2\\long_picture.py": "d2834e7c185f397a298b232ebb45732c43940c3387605bec31455e7b66495755",
+    "video_workflows\\shorts_v2\\paper_bridge.py": "5b3a31340347601a9d7560f3a80112d94123b2b227a3968c8a2cf4223715dcf4",
+    "video_workflows\\shorts_v2\\pixel_experiments.py": "6cdedcbb8859f5d3f140aa3a41cd81589602f719ecc3d6567b3d9fe6fffc694c",
+    "video_workflows\\shorts_v2\\pulley_lift.py": "4436b6b8b3b3802247899b33959eb45e49bdbdd0ef45b7a78153dc838732212d",
+    "video_workflows\\shorts_v2\\ratchet.py": "bba8bfcc63353124da6ff25d3eba1d1dc3fe89a446395e9cf0213b7e38ae2b44",
+    "video_workflows\\shorts_v2\\README.md": "cc632b6875fc946dc1116e2f5250086e3f1938bdc0b233a003c65bcf9602972c",
+    "video_workflows\\shorts_v2\\render_blueprint.py": "21d05476b68e24d97b1fa668db764eb18aa9ed8f852b496d66990a4e455db653",
+    "video_workflows\\shorts_v2\\render_long.py": "94cc0372d20468f7f98d66811c696b95be14ce630a086db5b3a50fa5d23ec18b",
+    "video_workflows\\shorts_v2\\render_short.py": "3820e731ef19cab685521237c9d356d1d3faef4f9a0d5fc24ea0a508f91ebac1",
+    "video_workflows\\shorts_v2\\short_audio.py": "394a93075a1112aca6578abcbb3122af94f8ce63659f9e3df48af3eaf18b4664",
+    "video_workflows\\stories\\cam-example.json": "4a2678c8c226a4066fcf679b8c07e7d8f11d175f11707531886b8c5447740535",
+    "video_workflows\\stories\\car-engine-pixel-cutaway.json": "7c71e4869aae562fa137e86b424cd643e117a530c183109b09b22398fb7134ca",
+    "video_workflows\\stories\\carengine.json": "8b20e0b731fbb4518cc4cb568c35c5233f736c51a4601fe3e9ba37008369496b",
+    "video_workflows\\stories\\clipper.json": "b79f7fe1ecfc31327b744abab1c2180d47801c14f8b7186728d749832e0f9d2f",
+    "video_workflows\\stories\\cutter-example.json": "767eceed3d1847bac503a269e114ff1bf11cb233fb3ddaae7c41e7d95e431afb",
+    "video_workflows\\stories\\electric-toothbrush-long-form.json": "310fdab257f4dac444ddd1179fb6b69ca11646837a50ea054514b492961e7868",
+    "video_workflows\\stories\\electric-toothbrush-pixel-cutaway.json": "18ffbc449255e908ec84fdb324d767145f1c1b5cddfe68991822f388082024d1",
+    "video_workflows\\stories\\electric-toothbrush.json": "27a796bc6337849c36c5ed9204317bc61d4fdf19a2f9eef3cf59dd7515202fda",
+    "video_workflows\\stories\\highway-engine.json": "190e9edb45d2e2c6bb9463eda59be1a3c64c0e41cab77730611f4eeca31bb06a",
+    "video_workflows\\stories\\oilrig.json": "e8b7bc813ef4e9a7c8ca9fcabfb2589e14ffce2106e43021fc2e9ee4ff27b448",
+    "video_workflows\\stories\\wankel.json": "63d0bf98e61cf0c80368855618d71dba7da3f1ea18bf12d182c4a1896b94f061",
+    "video_workflows\\stories\\shorts\\four-strokes-one-rotor.json": "1cb0d290abbfbde01979f8674eb9580426c47e0a56b9c793130dba9fc3bed364",
+    "video_workflows\\stories\\shorts\\how-a-spin-moves-a-blade.json": "2f3d2975359cc97cc9c1e02a670bf3137ca80849ff8c4dd84a95bf2cc1083fbe",
+    "video_workflows\\stories\\shorts\\how-hair-clippers-cut.json": "5dcd1e2eaa814d48b37b03cdf467603533ac2b9346546ce6cbda737e86bf923e",
+    "video_workflows\\stories\\shorts\\README.md": "63bacc83874f5e6e539ff3dca2badf4e40f952839d7929367f782ecfe41880bf",
+    "video_workflows\\shorts_v2\\stories\\backward-wheel.json": "98fbfe6d6dfdd3fa84a76bae04a23aeb8fea3e1169be5d1222fb8943161166f2",
+    "video_workflows\\shorts_v2\\stories\\blueprint-batch-nov22.json": "111804c0ce69c2914fafaf7f43d52c1b9e9c7a5d73774709ab92961db3e467ad",
+    "video_workflows\\shorts_v2\\stories\\bottle-race.json": "08f51d6e43fb56983588946068679d567acfe8872e6913a382c5d2a4d7c7a3b0",
+    "video_workflows\\shorts_v2\\stories\\cone-rolls-uphill.json": "c12df4d35638e3e8a61813496c5cfe1a7c2c4611c69a551bf46b0acb7e06f027",
+    "video_workflows\\shorts_v2\\stories\\fiber-bend-light.json": "78b2afb4487a05021a5a6a89c17f2b441efd4a4d9a4be703d2aaf02e612e23cc",
+    "video_workflows\\shorts_v2\\stories\\half-the-pull-same-load.json": "27df824efaa50ae1da9f73fe441bb30945a9174e78b8994b24a998cebdb4aeae",
+    "video_workflows\\shorts_v2\\stories\\hidden-engineering-long.json": "a81942bd8ac2c9cbdcdf192ee23c25092aa8785afd26fce27674cdcf73072b72",
+    "video_workflows\\shorts_v2\\stories\\magnet-brake.json": "05301ce45e597e1cb4c1d3476f759c6239f8ff18c333e23ac07f3a403e6540d2",
+    "video_workflows\\shorts_v2\\stories\\one-gear-flips-the-spin.json": "458b19d23eaaf038856c4827f786eef293a9d25560f3c24ffde531684281c13c",
+    "video_workflows\\shorts_v2\\stories\\paper-bridge-coins.json": "9f8b30884d1b81d14ea9e477268b32e1a5eab5f7bff3689d9182d6caa70ffa46",
+    "video_workflows\\shorts_v2\\stories\\ratchet.json": "43c139f6544e9453b2ea7f1e47ac589183cfcacec58f52afca4ecd49a972b109",
+    "docs\\the-motion-lab-pixel-cutaway-workflow.md": "6a4816afc7e2f2bbf996182bb13f2fbdf09fc775783a7c8e6baa2a0c101d3c41",
+    "docs\\the-motion-labs-channel-blueprint.md": "f1f0daa79039788d8a682b90f6633753f7419490a79a404a690c9615d39f3cd6"
+  },
+  "delivery": {
+    "4-hidden-engineering-tricks-publishing.md": [
+      1776,
+      1795368867374831800
+    ],
+    "4-hidden-engineering-tricks.mp4": [
+      36304573,
+      1795368820454750400
+    ],
+    "backward-wheel.mp4": [
+      3363639,
+      1795105743397840000
+    ],
+    "bottle-race.mp4": [
+      1750084,
+      1795129656250276700
+    ],
+    "car-wheel-speeds.mp4": [
+      7013315,
+      1795356398392756200
+    ],
+    "cone-rolls-uphill.mp4": [
+      4086981,
+      1795267342672757900
+    ],
+    "elevator-overspeed.mp4": [
+      2593967,
+      1795356398444573600
+    ],
+    "fiber-bend-light.mp4": [
+      2931962,
+      1795266136258869000
+    ],
+    "half-the-pull-same-load.mp4": [
+      1785522,
+      1795128879138619800
+    ],
+    "how-a-car-engine-works-pixel-cutaway.mp4": [
+      5891662,
+      1795370019402653800
+    ],
+    "how-a-car-engine-works.mp4": [
+      6138742,
+      1795094845781116800
+    ],
+    "how-an-electric-toothbrush-works-long-form-publishing.md": [
+      2451,
+      1795376056425809400
+    ],
+    "how-an-electric-toothbrush-works-long-form-xray-reveal.mp4": [
+      40256001,
+      1795375988670819000
+    ],
+    "how-an-electric-toothbrush-works-pixel-cutaway.mp4": [
+      7966151,
+      1795372506738699800
+    ],
+    "inside-a-hair-clipper.mp4": [
+      3326377,
+      1795044747878340300
+    ],
+    "inside-a-wankel-engine.mp4": [
+      19819410,
+      1795043328188527500
+    ],
+    "inside-an-oil-rig-30s.mp4": [
+      2536813,
+      1795084440412008300
+    ],
+    "magnet-brake.mp4": [
+      1742572,
+      1795129781368943100
+    ],
+    "one-gear-flips-the-spin.mp4": [
+      3484378,
+      1795128872822498400
+    ],
+    "paper-bridge-coins.mp4": [
+      2084564,
+      1795264999158850500
+    ],
+    "rounded-airplane-windows.mp4": [
+      2521009,
+      1795356398414047500
+    ],
+    "The Motion labs": [
+      1521720,
+      1795108648180517300
+    ],
+    "The motion Labs - profile": [
+      1355684,
+      1795108680201188800
+    ],
+    "train-wheel-curve.mp4": [
+      3935495,
+      1795356398429050200
+    ],
+    "upload_batch.py": [
+      7809,
+      1795109931683448100
+    ],
+    "which-swing-turns-the-bolt.mp4": [
+      3602416,
+      1795128886576264000
+    ],
+    "YouTube Publishing.md": [
+      36042,
+      1795376056425809400
+    ]
+  },
+  "toothbrush_master": "d66bdf67b154d5e44938dfabd0043b711b40a870f50e738000f602712c840e4b"
+}

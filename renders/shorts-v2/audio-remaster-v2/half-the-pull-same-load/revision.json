@@ -1,0 +1,67 @@
+{
+  "lufs": -14.19,
+  "true_peak_dbtp": -1.65,
+  "background_gain": 1.0,
+  "cues": [
+    {
+      "sound": "pulley-recording.mp3",
+      "at": 0,
+      "length": 2.56,
+      "distance": 39.91649922076017
+    },
+    {
+      "sound": "rope-recording.mp3",
+      "at": 0,
+      "length": 2.56,
+      "distance": 39.91649922076017
+    },
+    {
+      "sound": "pulley-recording.mp3",
+      "at": 6.633333333333333,
+      "length": 1.4600000000000009,
+      "distance": 40.000000000000014
+    },
+    {
+      "sound": "pulley-recording.mp3",
+      "at": 13.566666666666666,
+      "length": 4.449999999999999,
+      "distance": 80.0
+    },
+    {
+      "sound": "rope-recording.mp3",
+      "at": 13.566666666666666,
+      "length": 4.449999999999999,
+      "distance": 80.0
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 0.22
+    },
+    {
+      "sound": "whoosh-fast-soft",
+      "at": 4.243333333333333
+    },
+    {
+      "sound": "impact-medium-firm",
+      "at": 8.093333333333334
+    },
+    {
+      "sound": "click-clip-firm",
+      "at": 9.5
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 13.641666666666666
+    },
+    {
+      "sound": "tone-step-3",
+      "at": 15.833333333333334
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 18.016666666666666
+    }
+  ],
+  "video_stream": "SHA256=ecf653635843609478aba4210990cbc6d6a41d2621deb4ef2abe6218cbde56d7",
+  "sha256": "dc8fba4226af4ce4ffc03c26b09637eb918e256499597a23dc9fa58019a3023e"
+}

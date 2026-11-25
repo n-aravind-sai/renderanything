@@ -1,0 +1,284 @@
+{
+  "story": "half-the-pull-same-load",
+  "fps": 30,
+  "duration": 20,
+  "words": [
+    {
+      "text": "Can",
+      "start": 0,
+      "end": 12
+    },
+    {
+      "text": "this",
+      "start": 12,
+      "end": 19
+    },
+    {
+      "text": "rope",
+      "start": 19,
+      "end": 26
+    },
+    {
+      "text": "make",
+      "start": 26,
+      "end": 35
+    },
+    {
+      "text": "the",
+      "start": 35,
+      "end": 44
+    },
+    {
+      "text": "same",
+      "start": 44,
+      "end": 48
+    },
+    {
+      "text": "block",
+      "start": 48,
+      "end": 56
+    },
+    {
+      "text": "easier",
+      "start": 56,
+      "end": 65
+    },
+    {
+      "text": "to",
+      "start": 65,
+      "end": 73
+    },
+    {
+      "text": "lift?",
+      "start": 73,
+      "end": 83
+    },
+    {
+      "text": "One",
+      "start": 118,
+      "end": 127
+    },
+    {
+      "text": "strand",
+      "start": 127,
+      "end": 134
+    },
+    {
+      "text": "holds",
+      "start": 134,
+      "end": 144
+    },
+    {
+      "text": "the",
+      "start": 144,
+      "end": 150
+    },
+    {
+      "text": "block,",
+      "start": 150,
+      "end": 158
+    },
+    {
+      "text": "the",
+      "start": 172,
+      "end": 173
+    },
+    {
+      "text": "pull",
+      "start": 173,
+      "end": 181
+    },
+    {
+      "text": "matches",
+      "start": 181,
+      "end": 189
+    },
+    {
+      "text": "its",
+      "start": 189,
+      "end": 199
+    },
+    {
+      "text": "weight.",
+      "start": 199,
+      "end": 214
+    },
+    {
+      "text": "Clip",
+      "start": 244,
+      "end": 245
+    },
+    {
+      "text": "a",
+      "start": 244,
+      "end": 251
+    },
+    {
+      "text": "pulley",
+      "start": 251,
+      "end": 256
+    },
+    {
+      "text": "to",
+      "start": 256,
+      "end": 260
+    },
+    {
+      "text": "the",
+      "start": 260,
+      "end": 265
+    },
+    {
+      "text": "block,",
+      "start": 265,
+      "end": 274
+    },
+    {
+      "text": "two",
+      "start": 285,
+      "end": 292
+    },
+    {
+      "text": "strands",
+      "start": 292,
+      "end": 301
+    },
+    {
+      "text": "share",
+      "start": 301,
+      "end": 308
+    },
+    {
+      "text": "the",
+      "start": 308,
+      "end": 313
+    },
+    {
+      "text": "weight.",
+      "start": 313,
+      "end": 324
+    },
+    {
+      "text": "Same",
+      "start": 392,
+      "end": 400
+    },
+    {
+      "text": "lift",
+      "start": 400,
+      "end": 407
+    },
+    {
+      "text": "half",
+      "start": 407,
+      "end": 414
+    },
+    {
+      "text": "the",
+      "start": 414,
+      "end": 419
+    },
+    {
+      "text": "pull,",
+      "start": 419,
+      "end": 428
+    },
+    {
+      "text": "watch",
+      "start": 438,
+      "end": 440
+    },
+    {
+      "text": "the",
+      "start": 440,
+      "end": 446
+    },
+    {
+      "text": "rope.",
+      "start": 446,
+      "end": 452
+    },
+    {
+      "text": "It",
+      "start": 466,
+      "end": 467
+    },
+    {
+      "text": "moves",
+      "start": 467,
+      "end": 475
+    },
+    {
+      "text": "twice",
+      "start": 475,
+      "end": 485
+    },
+    {
+      "text": "as",
+      "start": 485,
+      "end": 491
+    },
+    {
+      "text": "far.",
+      "start": 491,
+      "end": 499
+    }
+  ],
+  "cues": [
+    [
+      0.22,
+      "metal",
+      440,
+      0.14,
+      0.3
+    ],
+    [
+      3.933333333333333,
+      "rise",
+      273,
+      0.105,
+      -0.27
+    ],
+    [
+      8.093333333333334,
+      "thud",
+      175,
+      0.24,
+      -0.27
+    ],
+    [
+      9.5,
+      "metal",
+      620,
+      0.32,
+      -0.15
+    ],
+    [
+      13.566666666666666,
+      "metal",
+      420,
+      0.14,
+      0.3
+    ],
+    [
+      15.833333333333334,
+      "bell",
+      550,
+      0.17,
+      0.3
+    ],
+    [
+      18.016666666666666,
+      "bell",
+      682,
+      0.145,
+      0.2
+    ]
+  ],
+  "old_video_stream": "SHA256=ecf653635843609478aba4210990cbc6d6a41d2621deb4ef2abe6218cbde56d7",
+  "old_aac_stream": "SHA256=759c2a3191ff1d816cc115f145fe07ee40ed0acc4430318c7e6a9e6aff4fa22f",
+  "rebuilt_aac_stream": "SHA256=759c2a3191ff1d816cc115f145fe07ee40ed0acc4430318c7e6a9e6aff4fa22f",
+  "exact_aac_match": true,
+  "old_master_sha256": "b3e4a71217e912467b5c7123090bf185a9ee65f21efbb26b2659fa2e29453152",
+  "narration_sha256": "311c1159eac89e47ea54c9383825f741bc83bfb6a1d35adfc28469d270e2aa18"
+}

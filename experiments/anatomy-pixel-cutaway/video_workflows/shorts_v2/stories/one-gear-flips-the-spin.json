@@ -1,0 +1,14 @@
+{
+  "id": "idler-gear",
+  "channel": "pixel",
+  "title": "One Gear Flips the Spin",
+  "duration": 20,
+  "reference": "https://mechanics.ju.se/MachineElements/transmissions.html",
+  "review": [0.35, 1.8, 3.4, 4.75, 6.65, 8.2, 9.65, 11.6, 12.55, 14.55, 16.55, 18.15, 19.65],
+  "beats": [
+    {"start": 0, "title": ["WHICH WAY WILL", "THE WHEEL SPIN?"], "voice": "This crank turns clockwise. Which way will the wheel spin?"},
+    {"start": 3.75, "start_on": "look at", "title": ["THE TEETH", "FLIP THE SPIN"], "voice": "Look at the teeth. One contact flips the direction of spin."},
+    {"start": 8.35, "start_on": "add one gear", "title": ["ADD ONE", "MIDDLE GEAR"], "voice": "Add one gear in the middle. Now the spin flips twice."},
+    {"start": 13.2, "start_on": "same crank", "title": ["SAME CRANK", "OPPOSITE RESULT"], "voice": "Same crank, same speed. Now the wheel turns clockwise too."}
+  ]
+}

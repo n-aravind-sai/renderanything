@@ -1,0 +1,28 @@
+{
+  "title": "How Does an Electric Toothbrush Work?",
+  "slug": "how-an-electric-toothbrush-works",
+  "duration": 27,
+  "narration": [
+    {
+      "start": 0,
+      "voice": "This brush head keeps changing direction. So why does the motor spin just one way?"
+    },
+    {
+      "start": 4.7,
+      "voice": "A battery powers a tiny motor. Its shaft spins in one direction."
+    },
+    {
+      "start": 9.55,
+      "voice": "A gear turns an off-center pin. The pin slides in a slot and rocks the lever back and forth."
+    },
+    {
+      "start": 16.1,
+      "voice_until": 22.25,
+      "voice": "That rocking motion turns the brush head back and forth. The motor keeps spinning the same way."
+    }
+  ],
+  "sources": [
+    "https://patents.google.com/patent/EP0094490B1/en",
+    "https://patents.google.com/patent/US20220265408A1/en"
+  ]
+}

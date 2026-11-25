@@ -1,0 +1,84 @@
+{
+  "key": "car-wheel-speeds",
+  "name": "Why Car Wheels Need Different Speeds",
+  "beats": [
+    {
+      "scene": "curve",
+      "title": "Same corner, two paths",
+      "text": "Take the same view of a car turning. The outside tire traces the longer arc again. Here the driven tires are roughly the same size, so the outer wheel needs more turns in the same time. Watch what happens when we force their speeds to match.",
+      "principle": "Equal tire size",
+      "note": "Outer path is longer",
+      "frame": 0,
+      "count": 460,
+      "speech_start": 16.8,
+      "speech_end": 451.5
+    },
+    {
+      "scene": 0,
+      "title": "Lock the axle and a tire scrubs",
+      "text": "In the locked axle test, the two driven wheels have to spin together. As the car rounds the corner, their rolling distances no longer match the road underneath. One or both tires can scrub. Look at the red contact mark. That\u2019s the part we want to fix.",
+      "principle": "Locked axle baseline",
+      "note": "Watch the tire contact",
+      "frame": 460,
+      "count": 462,
+      "speech_start": 464.8,
+      "speech_end": 914.2
+    },
+    {
+      "scene": 2,
+      "title": "Follow the drive into the gears",
+      "text": "Now open the differential housing. The small drive pinion turns the big ring gear. The ring gear moves a carrier with small spider gears sitting on pins. Those spider gears mesh with side gears attached to the two axle shafts, one shaft for each driven wheel.",
+      "principle": "Pinion \u2192 Ring gear \u2192 Carrier",
+      "note": "The carrier still drives both sides",
+      "frame": 922,
+      "count": 491,
+      "speech_start": 926.8,
+      "speech_end": 1404.4
+    },
+    {
+      "scene": 3,
+      "title": "What the spider gears do on a bend",
+      "text": "On a straight road, the side gears move together. The spider gears go around with the carrier without needing to spin on their own pins. In a turn they do spin on those pins, letting the inner wheel slow down while the outer wheel speeds up.",
+      "principle": "Straight \u00b7 same speed",
+      "note": "Turn \u00b7 different speeds",
+      "frame": 1413,
+      "count": 429,
+      "speech_start": 1417.8,
+      "speech_end": 1833.3
+    },
+    {
+      "scene": "rpm",
+      "title": "The average speed stays with the carrier",
+      "text": "Here\u2019s a simple example. Suppose the carrier turns at sixty revolutions per minute. One side can drop to fifty and the other rise to seventy. The two sides still average sixty. Those are illustrative numbers, but that equal change in opposite directions is what the gears enforce.",
+      "principle": "Illustrative speeds",
+      "note": "Carrier = average of both sides",
+      "frame": 1842,
+      "count": 556,
+      "speech_start": 1846.8,
+      "speech_end": 2389.5
+    },
+    {
+      "scene": 4,
+      "title": "Replay the same turn",
+      "text": "Run the same corner twice. The red run locks the wheels and leaves a mismatch between what they roll and what the road asks for. The green run lets the speeds separate. The outer wheel now covers the longer path without forcing its partner to do the same.",
+      "principle": "Locked axle vs open differential",
+      "note": "Same curve and tire sizes",
+      "frame": 2398,
+      "count": 469,
+      "speech_start": 2402.8,
+      "speech_end": 2858.8
+    },
+    {
+      "scene": 5,
+      "title": "Wheel speed and grip are different jobs",
+      "text": "The differential solves the speed mismatch. Tire grip still matters. If one wheel is on ice, an ordinary open differential can leave very little useful drive at the other wheel. Cornering and getting power down are two different jobs, even though they happen in the same axle.",
+      "principle": "Two speeds through the bend",
+      "note": "Grip depends on the road",
+      "frame": 2867,
+      "count": 510,
+      "speech_start": 2871.8,
+      "speech_end": 3368.6
+    }
+  ],
+  "count": 3377
+}

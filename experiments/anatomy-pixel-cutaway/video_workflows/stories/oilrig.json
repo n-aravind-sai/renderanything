@@ -1,0 +1,85 @@
+{
+  "kind": "pixel",
+  "mechanism": "oilrig",
+  "series": "AFTER HOURS ENGINEERING",
+  "edition": "04 / OFFSHORE",
+  "title": ["HOW AN", "OIL RIG WORKS"],
+  "subtitle": "From surface derrick to seabed reservoir",
+  "footer": "SCHEMATIC / ROTARY DRILL STRING SPEED",
+  "track": ["RIG", "BOP STACK", "MUD CYCLE", "CRUDE FLOW"],
+  "fps": 30,
+  "max_rpm": 300,
+  "shaft_per_turn": 1,
+  "seed": 88,
+  "beats": [
+    {
+      "seconds": 5.0,
+      "badge": "01 / THE PLATFORM",
+      "heading": "Offshore Platform",
+      "copy": "Semi-submersible rig anchored in deep water.",
+      "rpm": [60, 60],
+      "speed": [1.0, 1.0],
+      "view": "platform",
+      "highlight": 0,
+      "zoom": [1.0, 1.05]
+    },
+    {
+      "seconds": 5.0,
+      "badge": "02 / THE DRILL STRING",
+      "heading": "Top Drive & String",
+      "copy": "High-torque electric motors turn miles of pipe.",
+      "rpm": [90, 120],
+      "speed": [1.0, 1.0],
+      "view": "derrick",
+      "highlight": 0,
+      "zoom": [1.0, 1.08]
+    },
+    {
+      "seconds": 5.0,
+      "badge": "03 / 100X SLOW-MO",
+      "heading": "BOP Shear Rams",
+      "copy": "Hydraulic rams clamp shut to seal wellbore.",
+      "rpm": [120, 120],
+      "speed": [0.01, 0.01],
+      "view": "bop",
+      "highlight": 1,
+      "accent": true,
+      "zoom": [1.05, 1.0]
+    },
+    {
+      "seconds": 5.0,
+      "badge": "04 / CIRCULATION",
+      "heading": "Drilling Mud Cycle",
+      "copy": "Dense fluid cools the bit and lifts cuttings.",
+      "rpm": [140, 140],
+      "speed": [1.0, 1.0],
+      "view": "mud",
+      "highlight": 2,
+      "zoom": [1.0, 1.06]
+    },
+    {
+      "seconds": 5.0,
+      "badge": "05 / 50X SLOW-MO",
+      "heading": "Carbide Roller Bit",
+      "copy": "Tungsten teeth crush subterranean rock formation.",
+      "rpm": [150, 180],
+      "speed": [0.02, 0.02],
+      "view": "bit",
+      "highlight": 2,
+      "accent": true,
+      "zoom": [1.08, 1.15]
+    },
+    {
+      "seconds": 5.0,
+      "badge": "06 / EXTRACTION",
+      "heading": "Crude Oil Inflow",
+      "copy": "Subterranean pressure drives crude to surface.",
+      "rpm": [180, 220],
+      "speed": [1.0, 1.0],
+      "view": "flow",
+      "highlight": 3,
+      "accent": true,
+      "zoom": [1.0, 1.12]
+    }
+  ]
+}

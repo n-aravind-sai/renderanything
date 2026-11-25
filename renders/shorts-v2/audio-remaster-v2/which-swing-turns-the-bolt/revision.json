@@ -1,0 +1,127 @@
+{
+  "lufs": -14.19,
+  "true_peak_dbtp": -1.97,
+  "background_gain": 1.0,
+  "cues": [
+    {
+      "sound": "whoosh-fast-soft",
+      "at": 5.0249999999999995
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 0.0
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 1.5333333333333334
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 1.7666666666666666
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 2.2
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 2.1999999999999997
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 3.7333333333333334
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 3.966666666666667
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 4.4
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 7.433333333333334
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 12.333333333333334
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 13.1
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 14.366666666666667
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 19.766666666666666
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 20.066666666666666
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 20.633333333333333
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 20.64
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 22.633333333333333
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 22.966666666666665
+    },
+    {
+      "sound": "recorded tool tick",
+      "at": 23.533333333333335
+    },
+    {
+      "sound": "mechanical-latch-light",
+      "at": 23.52
+    },
+    {
+      "sound": "mechanical-switch-light",
+      "at": 15.389999999999999
+    },
+    {
+      "sound": "gear-recording.mp3",
+      "at": 0.0,
+      "length": 1.0999999999999999,
+      "distance": 44.999999988843044
+    },
+    {
+      "sound": "gear-recording.mp3",
+      "at": 2.1999999999999997,
+      "length": 1.1,
+      "distance": 44.999999988843044
+    },
+    {
+      "sound": "gear-recording.mp3",
+      "at": 7.433333333333334,
+      "length": 2.166666666666668,
+      "distance": 44.99999999712426
+    },
+    {
+      "sound": "gear-recording.mp3",
+      "at": 20.64,
+      "length": 1.4399999999999977,
+      "distance": 44.99999999348961
+    },
+    {
+      "sound": "gear-recording.mp3",
+      "at": 23.52,
+      "length": 1.4400000000000013,
+      "distance": 44.99999999348961
+    }
+  ],
+  "video_stream": "SHA256=c9ab2d1e50b1411cfb691e3c3734afc75b91d6b21898aa7a40cd54abcb6204df",
+  "sha256": "a902688df584c881a77929f861534f34d246b0f70263d7b929312f2e67b36bab"
+}

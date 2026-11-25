@@ -1,0 +1,15 @@
+{
+  "id": "bottle-race",
+  "channel": "pixel",
+  "title": "Which Bottle Empties First?",
+  "duration": 25,
+  "review": [0, 1.3, 3.5, 6.87, 8.67, 13.3, 18.6, 20.4, 24.7],
+  "beats": [
+    {"start": 0, "title": ["ONE TINY HOLE.", "WHICH WINS?"], "caption": "Same bottles. Same amount of water.", "voice": "Two identical bottles. One tiny extra hole. Pick the winner."},
+    {"start": 3.8, "title": ["THE RIGHT ONE", "PULLS AHEAD"], "caption": "The left bottle keeps stopping to glug.", "voice": "The right bottle pours smoothly. The left one keeps stopping to glug."},
+    {"start": 7.8, "title": ["WATER OUT.", "AIR BACK IN."], "caption": "Both have to use the same opening.", "voice": "As water leaves the left bottle, air has to squeeze back through the same mouth."},
+    {"start": 12.4, "title": ["GIVE AIR", "ITS OWN WAY IN"], "caption": "The vent lets air enter above the water.", "voice": "That tiny hole gives air its own way in. Now the water can keep flowing."},
+    {"start": 16.9, "title": ["NOW COVER", "THE HOLE"], "caption": "Follow the stream when the vent closes.", "voice": "Vent shut.", "voice_until": 18.02},
+    {"start": 22, "title": ["AIR IN.", "WATER OUT."], "caption": "A separate air path wins the race.", "voice": "That extra way in is why it wins."}
+  ]
+}

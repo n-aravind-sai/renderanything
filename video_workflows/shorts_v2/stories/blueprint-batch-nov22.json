@@ -1,0 +1,226 @@
+{
+  "format": "short_9x16",
+  "fps": 30,
+  "longform_bucket": "Hidden Engineering That Keeps Everyday Machines Working",
+  "episodes": [
+    {
+      "id": "car-wheel-speeds",
+      "title": "Why Do Car Wheels Spin at Different Speeds?",
+      "bridge_mode": "mode_2_pop_culture",
+      "scores": [
+        2.5,
+        2.5,
+        2.25,
+        2.5
+      ],
+      "editorial_score": 89,
+      "concept_fit": "PASS. A locked axle scrubs, its cutaway reveals differential action, and the same car rounds the bend at unequal driven-wheel speeds.",
+      "trend": "Rockstar launched GTA VI on November 19. The episode bridges the driving-game interest to a real road-car mechanism.",
+      "sources": [
+        "https://www.rockstargames.com/VI/out-now",
+        "https://www.eaton.com/br/en-us/products/differentials-traction-control/open-differential.html",
+        "https://caterpillar.scene7.com/is/content/Caterpillar/CM20150527-41706-20407"
+      ],
+      "alternate_title": "TWO TIRE PATHS",
+      "alternate_hook": "Two painted dots start together and trace unequal arcs in a top view.",
+      "description": "A locked axle makes a tire scrub in a tight turn. Follow the axle into X-ray and watch the spider gears let one driven wheel turn faster than the other. Then replay the same corner.",
+      "hashtags": "#Differential #Engineering #Physics #PixelArt",
+      "beats": [
+        {
+          "title": "WHY TIRES SCRUB",
+          "narration": "Why does this tire slip in a turn? Start by watching both wheels.",
+          "min_visual_sec": 3.7
+        },
+        {
+          "title": "AXLE LOCKED",
+          "narration": "The outside wheel has farther to go. This locked axle makes both wheels spin at the same speed, so a tire has to slide.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "X-RAY MODE",
+          "narration": "Now look inside an open differential. The drive pinion turns the ring gear. The ring gear moves the carrier and its small spider gears.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "SPIDER GEARS TURN",
+          "narration": "On a straight road, both axle shafts turn together. In a bend, the spider gears also spin on their own pins. That lets the shafts turn at different speeds.",
+          "min_visual_sec": 7.0
+        },
+        {
+          "title": "SAME CORNER",
+          "narration": "Follow the painted marks through the same corner. The inside wheel slows down while the outside wheel speeds up.",
+          "min_visual_sec": 5.0
+        },
+        {
+          "title": "TWO WHEEL SPEEDS",
+          "narration": "Both tires can roll through the turn. Each wheel covers the distance its path calls for.",
+          "min_visual_sec": 0
+        }
+      ]
+    },
+    {
+      "id": "rounded-airplane-windows",
+      "title": "Why Are Airplane Windows Rounded?",
+      "bridge_mode": "mode_3_seasonal_wrapper",
+      "scores": [
+        2.5,
+        2.5,
+        2.0,
+        2.5
+      ],
+      "editorial_score": 88,
+      "concept_fit": "PASS. Repeated pressure loads expose a sharp-corner fatigue risk, an X-ray maps qualitative stress, and the same load on a rounded cutout spreads it.",
+      "trend": "AAA forecasts 5.96 million US domestic flyers from November 24 to 30. The Thanksgiving hook introduces an evergreen fatigue mechanism.",
+      "sources": [
+        "https://newsroom.aaa.com/2026/11/aaa-thanksgiving-holiday-travel-forecast/",
+        "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV",
+        "https://ntrs.nasa.gov/api/citations/20190002562/downloads/20190002562.pdf"
+      ],
+      "alternate_title": "LOOK AT THE CORNER",
+      "alternate_hook": "A passenger window silhouette tracks into the outer test skin.",
+      "description": "A sharp corner and a rounded one face the same pressure cycle. Follow the stress around both cutouts to see how shape helps a fuselage handle repeated flights. The stress colors and crack growth are schematic.",
+      "hashtags": "#Aviation #Engineering #Physics #PixelArt",
+      "beats": [
+        {
+          "title": "WATCH THIS CORNER",
+          "narration": "Why are airplane windows rounded? Watch the corner of this test window.",
+          "min_visual_sec": 4.0
+        },
+        {
+          "title": "PRESSURE CYCLES",
+          "narration": "Each time the cabin pressurizes, the skin stretches. After many pressure cycles, a tiny crack can start at the corner and grow.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "X-RAY MODE",
+          "narration": "Follow the load around the opening. A sharp corner concentrates stress in a small area. The brighter lines show where the stress is highest.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "SHARP TO ROUNDED",
+          "narration": "Now round the corners. The load follows a smoother path around the opening, and the peak stress near the corner drops.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "SAME PRESSURE",
+          "narration": "Apply the same pressure to both shapes. Watch how the stress spreads around the rounded opening.",
+          "min_visual_sec": 5.0
+        },
+        {
+          "title": "BUILT TO REPEAT",
+          "narration": "That curve you see from your seat helps the aircraft carry the load, flight after flight.",
+          "min_visual_sec": 0
+        }
+      ]
+    },
+    {
+      "id": "train-wheel-curve",
+      "title": "How Do Train Wheels Take a Curve?",
+      "bridge_mode": "mode_3_seasonal_wrapper",
+      "scores": [
+        2.5,
+        2.5,
+        1.5,
+        2.5
+      ],
+      "editorial_score": 86,
+      "concept_fit": "PASS. Equal flat treads scrub on a bend, the cross-section shows the two contact radii, and the same axle rolls the gentle curve with profiled treads.",
+      "trend": "Amtrak and Connecticut DOT added Thanksgiving service. The short holiday rail hook sets up a real wheel-and-rail mechanism.",
+      "sources": [
+        "https://portal.ct.gov/dot/ctdot-press-releases/2026/additional-hl-service-during-thanksgiving-travel",
+        "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/14599/Analytical%20and%20Expermimental%20Determination%20of%20Nonlinear%20Wheel%20Rail%20Geometric%20Constraints%20Dec%201975.pdf"
+      ],
+      "alternate_title": "ONE AXLE, TWO ARCS",
+      "alternate_hook": "In plan view, synchronized paint dots turn while the outside rail draws a longer path.",
+      "description": "Both train wheels on a rigid axle turn together. On a gentle curve, tapered treads help the outside wheel cover more rail per revolution. Watch both contact points move across the treads.",
+      "hashtags": "#Railway #Trains #Engineering #PixelArt",
+      "beats": [
+        {
+          "title": "ONE AXLE, ONE SPIN",
+          "narration": "How do train wheels take a curve? Watch both wheels on this one axle.",
+          "min_visual_sec": 4.0
+        },
+        {
+          "title": "FLAT WHEELS SCRUB",
+          "narration": "The outer rail is longer through the bend. Two flat wheels on a rigid axle roll the same distance per turn, so they scrub.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "X-RAY MODE",
+          "narration": "Look where the real wheel touches the rail. Its tread tapers. Moving the contact point changes the distance from the rail to the axle.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "CONTACTS SHIFT",
+          "narration": "On a gentle curve, the wheelset shifts outward. The outside wheel rides on a larger radius. The inside wheel rides on a smaller one.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "SAME AXLE SPEED",
+          "narration": "Follow the paint marks. Both wheels still turn together. The larger radius covers more rail with each turn.",
+          "min_visual_sec": 5.0
+        },
+        {
+          "title": "GEOMETRY GUIDES IT",
+          "narration": "That extra distance helps the wheelset follow the curve with less scrubbing.",
+          "min_visual_sec": 0
+        }
+      ]
+    },
+    {
+      "id": "elevator-overspeed",
+      "title": "What Stops an Elevator From Falling Too Fast?",
+      "bridge_mode": "mode_3_topical_wrapper",
+      "scores": [
+        2.5,
+        2.5,
+        1.25,
+        2.5
+      ],
+      "editorial_score": 87,
+      "concept_fit": "PASS. A simulated overspeed triggers a visible governor and rope linkage, then the illustrated cab-mounted wedges stop the descent by gripping the rails.",
+      "trend": "NYC Elevator and Escalator Safety Awareness Week ran November 9–13. The episode focuses on an evergreen mechanical design.",
+      "sources": [
+        "https://home4.nyc.gov/site/buildings/dob/pr-nat-elevator-wk26.page",
+        "https://www.otis.com/en/us/tools-resources/high-rise-safety-systems/",
+        "https://patents.google.com/patent/WO2024252060A1/en"
+      ],
+      "alternate_title": "CAN THE RAILS STOP IT?",
+      "alternate_hook": "Track a close guide shoe past a fixed landing and expose the waiting brake pad.",
+      "description": "What happens when a traction elevator moves too fast? Follow the governor, its separate rope, and the safety gear that grips the guide rails in this illustrated cutaway.",
+      "hashtags": "#Elevator #Engineering #HowItWorks #PixelArt",
+      "beats": [
+        {
+          "title": "CAB SPEED RISING",
+          "narration": "What stops an elevator that's falling too fast? Start with the moving cab.",
+          "min_visual_sec": 4.0
+        },
+        {
+          "title": "OVERSPEED TEST",
+          "narration": "As the cab passes each floor, a separate rope moves with it. That rope turns the governor wheel. The faster the cab moves, the faster the wheel spins.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "X-RAY MODE",
+          "narration": "At a set speed, weights swing outward and trip the governor. The mechanism grips the governor rope so the rope stops moving.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "THE LEVER MOVES",
+          "narration": "The cab keeps moving for a moment. The stopped rope pulls a lever. That lever moves the safety gear underneath the cab.",
+          "min_visual_sec": 6.0
+        },
+        {
+          "title": "WEDGES GRIP RAILS",
+          "narration": "The wedges press into the guide rails. Friction pushes upward against the moving cab, slowing it to a stop.",
+          "min_visual_sec": 5.0
+        },
+        {
+          "title": "STOPPED ON THE RAILS",
+          "narration": "The rails that guide the cab also give its safety gear something solid to grip.",
+          "min_visual_sec": 0
+        }
+      ]
+    }
+  ]
+}

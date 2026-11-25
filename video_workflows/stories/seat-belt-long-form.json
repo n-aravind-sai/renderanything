@@ -1,0 +1,50 @@
+{
+  "title": "How a Seat Belt Knows When to Lock",
+  "slug": "how-a-seat-belt-knows-when-to-lock-long-form-pixel-cutaway",
+  "duration": 249,
+  "concept": {
+    "fit": "PASS. The gentle pull and sharp tug are visible immediately. The retractor cutaway and controlled braking trial show two separate inputs bringing the same bar to the ratchet.",
+    "bridge": "Evergreen mechanism with a seasonal seat belt safety tie-in. Public NHTSA campaign dates establish the seasonal link.",
+    "concept_score": [2.5, 2.5, 1.75, 2.5],
+    "format": "Narrated 16:9 Pixel Cutaway, 4:09, on the native 640 × 360 grid.",
+    "opening": "A. Moving strap inside a sunlit car, selected over B. Matched side-by-side reels. Phone-size review showed the car gives the belt a recognizable context from frame zero.",
+    "payoff": "Watch belt withdrawal and sudden braking trigger the same locking bar in a representative dual-sensitive design. Keep both routes separate until the merge."
+  },
+  "beats": [
+    {"start": 0, "scene": "cabin", "shot": "opening", "chapter": "Same belt, two pulls", "voice": "Watch the belt. A gentle pull gives you more webbing. A sharp tug stops it with a click. The car hasn't moved an inch. So what did the belt feel?"},
+    {"start": 9, "scene": "compare", "shot": "pull", "voice": "Same length of belt, same starting position. On the left, the reel gets up to speed gently. On the right, it's forced to speed up almost all at once."},
+    {"start": 18, "scene": "cabin", "shot": "xray", "chapter": "Inside the pillar", "voice": "Follow the webbing up through the guide, then down inside the pillar behind the trim. At the bottom is the retractor. That's where the extra belt is stored."},
+    {"start": 27, "scene": "bench", "shot": "reel", "voice": "The strap is wound around a spool. Pull the strap and the spool turns. The gold stripe is painted on our model so you can follow that rotation."},
+    {"start": 36, "scene": "bench", "shot": "spring", "voice": "A rewind spring sits on the other end of the spool. Pulling out the belt winds the spring tighter. Let go, and the spring turns the spool back."},
+    {"start": 45, "scene": "cabin", "shot": "retract", "voice": "That's why the strap follows you when you lean back into the seat. The spring takes up slack. Now watch what happens when we pull in the opposite direction."},
+    {"start": 54, "scene": "bench", "shot": "flyweight", "chapter": "Trigger one · The sharp tug", "voice": "There's a weighted disc riding on the spool. When the pull builds gently, both turn together. The blue mark belongs to the disc. The gold one belongs to the spool."},
+    {"start": 64, "scene": "compare", "shot": "fly", "voice": "Give the spool a sharp tug and watch those marks separate. The blue disc briefly falls behind. Inertia is the reason. The heavier disc resists the sudden change in rotation."},
+    {"start": 74, "scene": "bench", "shot": "trip", "voice": "That little lag has a job. A pin on the disc shifts a small trigger catch. Watch the gold tooth. It swings out and grabs the control ring."},
+    {"start": 83, "scene": "bench", "shot": "ring", "voice": "Once the catch hooks in, the spool carries the ring through a short turn. A cam on the ring pushes the steel locking bar up toward the ratchet."},
+    {"start": 92, "scene": "bench", "shot": "lock", "voice": "Look at the gap above the bar. The gap closes, the bar seats against a ratchet tooth, and the spool stops paying out. That's the click you heard."},
+    {"start": 101, "scene": "bench", "shot": "full-tug", "voice": "Run the whole chain in one shot. The spool jumps ahead. The disc lags. The catch couples the ring, and the bar takes the load at the ratchet."},
+    {"start": 110, "scene": "cabin", "shot": "allow", "voice": "Try again with an easy pull. There's barely any separation between those marks. The little catch stays tucked away, and you can reach forward without locking the belt."},
+    {"start": 119, "scene": "road", "shot": "road-question", "chapter": "Trigger two · Sudden braking", "voice": "Here's the bigger puzzle. Suppose the belt is already on and nobody yanks it. Can the retractor still get ready to lock when the car brakes hard?"},
+    {"start": 128, "scene": "road", "shot": "brake", "voice": "On this illustrated test track, both runs start the same way. In the first, the car slows gently. In the second, it loses speed much more quickly."},
+    {"start": 137, "scene": "cabin", "shot": "brake-xray", "voice": "The second trigger lives down below the reel. It moves with the car. Peel away the trim again. This time, follow the little silver ball in its cup."},
+    {"start": 146, "scene": "bench", "shot": "ball", "voice": "As the car brakes, the cup slows with it. The ball tends to keep moving forward. Relative to the cup, it climbs the front edge and lifts the lever above it."},
+    {"start": 156, "scene": "compare", "shot": "ball-match", "voice": "Try that side by side. Mild braking leaves the ball near the middle. Hard braking lifts the lever far enough to touch the next part. Watch the tip of the lever."},
+    {"start": 166, "scene": "bench", "shot": "lever", "voice": "The lifted lever puts a second catch in the path of the spinning teeth. Now we've reached the same control ring from below, by a completely different route."},
+    {"start": 175, "scene": "bench", "shot": "armed", "voice": "There's one small detail here. The sensor can get the lock ready. A little further belt movement turns the ring and brings the steel bar fully into its tooth."},
+    {"start": 185, "scene": "bench", "shot": "full-brake", "voice": "Here's that sequence together. The car slows. The ball lifts the lever. Then the strap starts to pull out, the ring turns, and the same ratchet is caught."},
+    {"start": 194, "scene": "cabin", "shot": "occupant", "chapter": "What the lock actually stops", "voice": "Back in the car, the seat belt is already buckled. As the passenger shifts forward under braking, the locked spool limits how much extra belt can come out."},
+    {"start": 203, "scene": "bench", "shot": "load", "voice": "Trace the load from the webbing into the spool, into the steel bar and into the frame. The tiny trigger parts have already done their job by this point."},
+    {"start": 212, "scene": "bench", "shot": "reset", "voice": "Take away that pull and the spool can turn back a little. The bar can drop clear. With the trigger reset, a gentle pull can pay out belt again."},
+    {"start": 221, "scene": "compare", "shot": "same-lock", "chapter": "Two triggers, one lock", "voice": "One last match. On the left, a sharp tug spins the spool ahead of the disc. On the right, sudden braking moves the ball in its cup."},
+    {"start": 230, "scene": "bench", "shot": "merge", "voice": "Both routes arrive here. The control ring turns, the steel bar rises, and the ratchet stops. Watch the gold tooth meet the bar in both replays."},
+    {"start": 239, "scene": "cabin", "shot": "final", "voice_until": 247.6, "voice": "A gentle pull gives you room to move. A sudden tug or hard braking can make the same reel lock. Listen for that click."}
+  ],
+  "sources": [
+    {"label": "TRW dual-sensitive retractor patent", "url": "https://patents.google.com/patent/US5014926A/en"},
+    {"label": "Vehicle inertia sensor reference", "url": "https://patents.google.com/patent/EP1251047A2/en"},
+    {"label": "NHTSA November 23–29 seat-belt campaign", "url": "https://www.trafficsafetymarketing.gov/safety-topics/seat-belt-safety/click-it-or-ticket"}
+  ],
+  "description": "Why does a seat belt glide when you pull slowly and click shut when you tug? Follow a dual-sensitive retractor from the spool and rewind spring to two separate inertia triggers. Then watch a simple braking test reveal how both paths engage the same lock.",
+  "tags": "#SeatBelt #Engineering #HowItWorks #PixelCutaway #TheMotionLabs",
+  "score": [24, 19, 19, 18, 11]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "beat": "blackout",
+    "expected": [],
+    "heard": [
+      "Look"
+    ]
+  },
+  {
+    "beat": "float",
+    "expected": [
+      "Look"
+    ],
+    "heard": []
+  }
+]

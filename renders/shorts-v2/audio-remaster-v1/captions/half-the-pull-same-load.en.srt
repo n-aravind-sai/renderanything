@@ -1,0 +1,32 @@
+1
+00:00:00,133 --> 00:00:02,867
+Can this rope make the same
+block easier to lift?
+
+2
+00:00:03,933 --> 00:00:05,533
+One strand holds the block.
+
+3
+00:00:05,733 --> 00:00:07,000
+The pull matches its weight.
+
+4
+00:00:08,100 --> 00:00:09,400
+Clip a pulley to the block.
+
+5
+00:00:09,500 --> 00:00:10,867
+Two strands share the weight.
+
+6
+00:00:13,067 --> 00:00:14,333
+Same lift, half the pull.
+
+7
+00:00:14,600 --> 00:00:15,400
+Watch the rope.
+
+8
+00:00:15,533 --> 00:00:16,800
+It moves twice as far.

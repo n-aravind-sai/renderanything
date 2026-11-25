@@ -1,0 +1,43 @@
+[
+  {
+    "beat": "supply",
+    "expected": [
+      "building\u2019s"
+    ],
+    "heard": [
+      "building"
+    ]
+  },
+  {
+    "beat": "throttle",
+    "expected": [],
+    "heard": [
+      "Then"
+    ]
+  },
+  {
+    "beat": "equalize",
+    "expected": [
+      "Then"
+    ],
+    "heard": []
+  },
+  {
+    "beat": "equalize",
+    "expected": [],
+    "heard": [
+      "A"
+    ]
+  },
+  {
+    "beat": "regulator",
+    "expected": [
+      "A",
+      "pressure-reducing"
+    ],
+    "heard": [
+      "pressure",
+      "reducing"
+    ]
+  }
+]

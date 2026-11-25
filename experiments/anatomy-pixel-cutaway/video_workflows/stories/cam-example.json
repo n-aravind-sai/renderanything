@@ -1,0 +1,19 @@
+{
+  "kind": "pixel",
+  "mechanism": "cam",
+  "series": "AFTER HOURS ENGINEERING",
+  "edition": "02 / MOTION",
+  "title": ["TURNING INTO", "SLIDING"],
+  "subtitle": "A slotted yoke in three beats",
+  "footer": "SCHEMATIC / SHAFT SPEED",
+  "track": ["TURN", "FOLLOW", "SLIDE"],
+  "fps": 30,
+  "max_rpm": 1500,
+  "shaft_per_turn": 1,
+  "seed": 33,
+  "beats": [
+    {"seconds": 3.5, "badge": "01 / CAM", "heading": "The pin goes round", "copy": "An offset pin orbits the shaft.", "rpm": [300, 300], "speed": [0.05, 0.05], "highlight": 0},
+    {"seconds": 3.5, "badge": "02 / YOKE", "heading": "The slot follows", "copy": "The pin slides up and down the slot.", "rpm": [300, 300], "speed": [0.05, 0.07], "highlight": 1},
+    {"seconds": 5, "badge": "03 / SLIDER", "heading": "The blade moves sideways", "copy": "The shaft turns. The blade slides.", "rpm": [300, 1200], "speed": [0.07, 0.13], "highlight": 2, "zoom": [1.0, 1.08]}
+  ]
+}

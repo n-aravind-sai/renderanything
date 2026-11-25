@@ -1,0 +1,29 @@
+[
+  {
+    "beat": "slit",
+    "expected": [
+      "and"
+    ],
+    "heard": [
+      "in"
+    ]
+  },
+  {
+    "beat": "slit",
+    "expected": [
+      "paths"
+    ],
+    "heard": [
+      "path's"
+    ]
+  },
+  {
+    "beat": "slit",
+    "expected": [
+      "brake"
+    ],
+    "heard": [
+      "break"
+    ]
+  }
+]

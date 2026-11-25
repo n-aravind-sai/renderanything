@@ -1,0 +1,34 @@
+{
+  "source_size": [
+    360,
+    640
+  ],
+  "output_size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frames": 171,
+  "duration": 5.7,
+  "lufs": -13.95,
+  "true_peak_dbtp": -1.95,
+  "aligned_words": {
+    "gear": 32,
+    "pin": 65,
+    "slot": 114,
+    "lever": 143
+  },
+  "foley_frames": [
+    65,
+    144,
+    165
+  ],
+  "deterministic_frames": {
+    "0": "b0d172a3e0b545f4a5c426621e6e9eb9ca0a1e58d8b9a8d28a042a5646acf377",
+    "32": "147dbe2a92aec76529aacbe6370dad35cb42815855a8836fbb1b3f5ca148f6bc",
+    "65": "794f1241fbe99dd566141f65f79fc764d69aec34f57e0bc75d5c2ffd61eac6bf",
+    "114": "370e75d3ecebfa0fa921aae26a788fb4ad5e4606f1d412d24df36465f95fe994",
+    "143": "0f43ac54ff65a9d9180ad04453e469adcdff99fe5d1f4b5c7983cd801cfb029b",
+    "170": "a81f6345901788fd4a8a6fde1843699e7d590e9fea41b0cf121d5828afd64cba"
+  }
+}

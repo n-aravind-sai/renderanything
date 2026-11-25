@@ -1,0 +1,722 @@
+[
+  {
+    "text": "This",
+    "from": 8,
+    "to": 17
+  },
+  {
+    "text": "car",
+    "from": 17,
+    "to": 25
+  },
+  {
+    "text": "is",
+    "from": 25,
+    "to": 32
+  },
+  {
+    "text": "flying",
+    "from": 32,
+    "to": 40
+  },
+  {
+    "text": "down",
+    "from": 40,
+    "to": 49
+  },
+  {
+    "text": "the",
+    "from": 49,
+    "to": 55
+  },
+  {
+    "text": "highway,",
+    "from": 55,
+    "to": 66
+  },
+  {
+    "text": "what",
+    "from": 76,
+    "to": 80
+  },
+  {
+    "text": "keeps",
+    "from": 80,
+    "to": 89
+  },
+  {
+    "text": "the",
+    "from": 89,
+    "to": 97
+  },
+  {
+    "text": "wheels",
+    "from": 97,
+    "to": 103
+  },
+  {
+    "text": "turning.",
+    "from": 103,
+    "to": 118
+  },
+  {
+    "text": "Under",
+    "from": 142,
+    "to": 146
+  },
+  {
+    "text": "the",
+    "from": 146,
+    "to": 152
+  },
+  {
+    "text": "hood,",
+    "from": 152,
+    "to": 160
+  },
+  {
+    "text": "zoom",
+    "from": 170,
+    "to": 171
+  },
+  {
+    "text": "into",
+    "from": 170,
+    "to": 178
+  },
+  {
+    "text": "one",
+    "from": 178,
+    "to": 187
+  },
+  {
+    "text": "cylinder,",
+    "from": 187,
+    "to": 197
+  },
+  {
+    "text": "inside",
+    "from": 209,
+    "to": 215
+  },
+  {
+    "text": "it,",
+    "from": 215,
+    "to": 229
+  },
+  {
+    "text": "a",
+    "from": 238,
+    "to": 243
+  },
+  {
+    "text": "piston",
+    "from": 243,
+    "to": 248
+  },
+  {
+    "text": "slides",
+    "from": 248,
+    "to": 262
+  },
+  {
+    "text": "up",
+    "from": 262,
+    "to": 269
+  },
+  {
+    "text": "and",
+    "from": 269,
+    "to": 275
+  },
+  {
+    "text": "down.",
+    "from": 275,
+    "to": 292
+  },
+  {
+    "text": "First,",
+    "from": 305,
+    "to": 320
+  },
+  {
+    "text": "intake,",
+    "from": 323,
+    "to": 334
+  },
+  {
+    "text": "the",
+    "from": 342,
+    "to": 349
+  },
+  {
+    "text": "intake",
+    "from": 349,
+    "to": 358
+  },
+  {
+    "text": "valve",
+    "from": 358,
+    "to": 367
+  },
+  {
+    "text": "opens",
+    "from": 367,
+    "to": 378
+  },
+  {
+    "text": "and",
+    "from": 378,
+    "to": 384
+  },
+  {
+    "text": "the",
+    "from": 384,
+    "to": 395
+  },
+  {
+    "text": "piston",
+    "from": 395,
+    "to": 396
+  },
+  {
+    "text": "moves",
+    "from": 396,
+    "to": 405
+  },
+  {
+    "text": "down,",
+    "from": 405,
+    "to": 423
+  },
+  {
+    "text": "drawing",
+    "from": 434,
+    "to": 442
+  },
+  {
+    "text": "in",
+    "from": 442,
+    "to": 449
+  },
+  {
+    "text": "a",
+    "from": 449,
+    "to": 451
+  },
+  {
+    "text": "fresh",
+    "from": 451,
+    "to": 458
+  },
+  {
+    "text": "mix",
+    "from": 458,
+    "to": 464
+  },
+  {
+    "text": "of",
+    "from": 464,
+    "to": 469
+  },
+  {
+    "text": "air",
+    "from": 469,
+    "to": 474
+  },
+  {
+    "text": "and",
+    "from": 474,
+    "to": 480
+  },
+  {
+    "text": "fuel.",
+    "from": 480,
+    "to": 491
+  },
+  {
+    "text": "Next,",
+    "from": 578,
+    "to": 591
+  },
+  {
+    "text": "compression,",
+    "from": 610,
+    "to": 611
+  },
+  {
+    "text": "both",
+    "from": 618,
+    "to": 627
+  },
+  {
+    "text": "valves",
+    "from": 627,
+    "to": 635
+  },
+  {
+    "text": "close",
+    "from": 635,
+    "to": 649
+  },
+  {
+    "text": "as",
+    "from": 649,
+    "to": 654
+  },
+  {
+    "text": "the",
+    "from": 654,
+    "to": 662
+  },
+  {
+    "text": "piston",
+    "from": 662,
+    "to": 668
+  },
+  {
+    "text": "comes",
+    "from": 668,
+    "to": 678
+  },
+  {
+    "text": "back",
+    "from": 678,
+    "to": 687
+  },
+  {
+    "text": "up,",
+    "from": 687,
+    "to": 695
+  },
+  {
+    "text": "that",
+    "from": 700,
+    "to": 709
+  },
+  {
+    "text": "squeezes",
+    "from": 709,
+    "to": 721
+  },
+  {
+    "text": "the",
+    "from": 721,
+    "to": 730
+  },
+  {
+    "text": "same",
+    "from": 730,
+    "to": 735
+  },
+  {
+    "text": "mixture",
+    "from": 735,
+    "to": 745
+  },
+  {
+    "text": "into",
+    "from": 745,
+    "to": 752
+  },
+  {
+    "text": "a",
+    "from": 752,
+    "to": 757
+  },
+  {
+    "text": "much",
+    "from": 757,
+    "to": 763
+  },
+  {
+    "text": "smaller",
+    "from": 763,
+    "to": 772
+  },
+  {
+    "text": "space.",
+    "from": 772,
+    "to": 794
+  },
+  {
+    "text": "A",
+    "from": 835,
+    "to": 851
+  },
+  {
+    "text": "spark",
+    "from": 851,
+    "to": 859
+  },
+  {
+    "text": "plug",
+    "from": 859,
+    "to": 871
+  },
+  {
+    "text": "fires",
+    "from": 871,
+    "to": 881
+  },
+  {
+    "text": "near",
+    "from": 881,
+    "to": 889
+  },
+  {
+    "text": "the",
+    "from": 889,
+    "to": 892
+  },
+  {
+    "text": "top",
+    "from": 892,
+    "to": 896
+  },
+  {
+    "text": "of",
+    "from": 896,
+    "to": 903
+  },
+  {
+    "text": "the",
+    "from": 903,
+    "to": 906
+  },
+  {
+    "text": "stroke,",
+    "from": 906,
+    "to": 914
+  },
+  {
+    "text": "hot",
+    "from": 920,
+    "to": 923
+  },
+  {
+    "text": "gases",
+    "from": 923,
+    "to": 934
+  },
+  {
+    "text": "expand",
+    "from": 934,
+    "to": 949
+  },
+  {
+    "text": "and",
+    "from": 949,
+    "to": 956
+  },
+  {
+    "text": "drive",
+    "from": 956,
+    "to": 964
+  },
+  {
+    "text": "the",
+    "from": 964,
+    "to": 974
+  },
+  {
+    "text": "piston",
+    "from": 974,
+    "to": 979
+  },
+  {
+    "text": "down,",
+    "from": 979,
+    "to": 990
+  },
+  {
+    "text": "that's",
+    "from": 995,
+    "to": 1007
+  },
+  {
+    "text": "the",
+    "from": 1007,
+    "to": 1014
+  },
+  {
+    "text": "power",
+    "from": 1014,
+    "to": 1021
+  },
+  {
+    "text": "stroke.",
+    "from": 1021,
+    "to": 1036
+  },
+  {
+    "text": "Finally",
+    "from": 1120,
+    "to": 1126
+  },
+  {
+    "text": "exhaust,",
+    "from": 1126,
+    "to": 1144
+  },
+  {
+    "text": "the",
+    "from": 1156,
+    "to": 1163
+  },
+  {
+    "text": "exhaust",
+    "from": 1163,
+    "to": 1175
+  },
+  {
+    "text": "valve",
+    "from": 1175,
+    "to": 1187
+  },
+  {
+    "text": "opens,",
+    "from": 1187,
+    "to": 1200
+  },
+  {
+    "text": "the",
+    "from": 1208,
+    "to": 1215
+  },
+  {
+    "text": "piston",
+    "from": 1215,
+    "to": 1220
+  },
+  {
+    "text": "moves",
+    "from": 1220,
+    "to": 1228
+  },
+  {
+    "text": "back",
+    "from": 1228,
+    "to": 1237
+  },
+  {
+    "text": "up",
+    "from": 1237,
+    "to": 1242
+  },
+  {
+    "text": "and",
+    "from": 1242,
+    "to": 1246
+  },
+  {
+    "text": "pushes",
+    "from": 1246,
+    "to": 1255
+  },
+  {
+    "text": "the",
+    "from": 1255,
+    "to": 1264
+  },
+  {
+    "text": "burned",
+    "from": 1264,
+    "to": 1270
+  },
+  {
+    "text": "gases",
+    "from": 1270,
+    "to": 1279
+  },
+  {
+    "text": "out,",
+    "from": 1279,
+    "to": 1295
+  },
+  {
+    "text": "ready",
+    "from": 1304,
+    "to": 1307
+  },
+  {
+    "text": "for",
+    "from": 1307,
+    "to": 1314
+  },
+  {
+    "text": "another",
+    "from": 1314,
+    "to": 1323
+  },
+  {
+    "text": "cycle.",
+    "from": 1323,
+    "to": 1334
+  },
+  {
+    "text": "The",
+    "from": 1357,
+    "to": 1361
+  },
+  {
+    "text": "connecting",
+    "from": 1361,
+    "to": 1370
+  },
+  {
+    "text": "rods",
+    "from": 1370,
+    "to": 1382
+  },
+  {
+    "text": "turn",
+    "from": 1382,
+    "to": 1393
+  },
+  {
+    "text": "that",
+    "from": 1393,
+    "to": 1399
+  },
+  {
+    "text": "up",
+    "from": 1399,
+    "to": 1402
+  },
+  {
+    "text": "and",
+    "from": 1402,
+    "to": 1409
+  },
+  {
+    "text": "down",
+    "from": 1409,
+    "to": 1415
+  },
+  {
+    "text": "motion",
+    "from": 1415,
+    "to": 1424
+  },
+  {
+    "text": "into",
+    "from": 1424,
+    "to": 1432
+  },
+  {
+    "text": "rotation",
+    "from": 1432,
+    "to": 1445
+  },
+  {
+    "text": "at",
+    "from": 1445,
+    "to": 1453
+  },
+  {
+    "text": "the",
+    "from": 1453,
+    "to": 1456
+  },
+  {
+    "text": "crankshaft,",
+    "from": 1456,
+    "to": 1472
+  },
+  {
+    "text": "the",
+    "from": 1478,
+    "to": 1481
+  },
+  {
+    "text": "transmission",
+    "from": 1481,
+    "to": 1493
+  },
+  {
+    "text": "sends",
+    "from": 1493,
+    "to": 1506
+  },
+  {
+    "text": "that",
+    "from": 1506,
+    "to": 1513
+  },
+  {
+    "text": "rotation",
+    "from": 1513,
+    "to": 1526
+  },
+  {
+    "text": "to",
+    "from": 1526,
+    "to": 1534
+  },
+  {
+    "text": "the",
+    "from": 1534,
+    "to": 1540
+  },
+  {
+    "text": "wheels.",
+    "from": 1540,
+    "to": 1549
+  },
+  {
+    "text": "Four",
+    "from": 1648,
+    "to": 1663
+  },
+  {
+    "text": "strokes,",
+    "from": 1663,
+    "to": 1676
+  },
+  {
+    "text": "over",
+    "from": 1684,
+    "to": 1687
+  },
+  {
+    "text": "and",
+    "from": 1687,
+    "to": 1693
+  },
+  {
+    "text": "over,",
+    "from": 1693,
+    "to": 1700
+  },
+  {
+    "text": "that's",
+    "from": 1709,
+    "to": 1717
+  },
+  {
+    "text": "what",
+    "from": 1717,
+    "to": 1724
+  },
+  {
+    "text": "keeps",
+    "from": 1724,
+    "to": 1733
+  },
+  {
+    "text": "the",
+    "from": 1733,
+    "to": 1739
+  },
+  {
+    "text": "car",
+    "from": 1739,
+    "to": 1743
+  },
+  {
+    "text": "moving.",
+    "from": 1743,
+    "to": 1757
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "kind": "pixel",
+  "treatment": "short",
+  "mechanism": "clipper",
+  "title": ["HOW CLIPPERS", "CUT HAIR"],
+  "platform": "shorts",
+  "track": ["FIXED", "SLIDE", "CUT"],
+  "fps": 30,
+  "max_rpm": 6000,
+  "shaft_per_turn": 1,
+  "seed": 43,
+  "beats": [
+    {"seconds": 2.3, "heading": "Watch the gap", "copy": "Follow the three gold strands.", "rpm": [4500, 4500], "speed": [0.0024, 0.0024], "reset_turns": 0.534, "view": "teeth", "zoom": [1.0, 1.06], "shear": true, "accent_at": 1.2},
+    {"seconds": 2.5, "heading": "This comb stays put", "copy": "Its teeth separate and guide hair.", "rpm": [4500, 4500], "speed": [0.0018, 0.0018], "view": "teeth", "zoom": [0.95, 0.95], "highlight": 0, "color": "#c2d3e1"},
+    {"seconds": 2.4, "heading": "The top blade slides", "copy": "Watch it pass the fixed teeth.", "rpm": [4500, 4500], "speed": [0.0036, 0.0036], "view": "teeth", "zoom": [0.95, 0.99], "highlight": 1, "color": "#83eed5"},
+    {"seconds": 3.2, "heading": "The edges shear the hair", "copy": "The loose ends flick away.", "rpm": [4500, 4500], "speed": [0.0018, 0.0018], "reset_turns": 0.56775, "view": "teeth", "zoom": [1.07, 1.08], "highlight": 2, "shear": true, "accent_at": 1.35},
+    {"seconds": 3.6, "heading": "At speed, it sounds like this", "copy": "One blade cycle per motor turn.", "rpm": [3300, 5400], "speed": [1, 1], "zoom": [1.02, 1.04], "view": "tool", "highlight": 2, "accent": true}
+  ]
+}

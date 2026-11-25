@@ -1,0 +1,15 @@
+{
+  "id": "backward-wheel",
+  "channel": "pixel",
+  "title": "Why the Camera Makes a Wheel Spin Backwards",
+  "duration": 24,
+  "review": [0.4, 2.27, 4.37, 7.2, 9.63, 13.8, 17.65, 20.47, 23.67],
+  "beats": [
+    {"start": 0, "title": ["SAME WHEEL.", "OPPOSITE SPIN?"], "caption": "Two recordings of one clockwise wheel.", "voice": "Both cameras are filming the same wheel. Why does one look backwards?"},
+    {"start": 3.8, "title": ["A VIDEO IS", "A SET OF FRAMES"], "caption": "The slow camera skips most of the motion.", "voice": "A camera sees a series of snapshots. Look at what happens between two frames."},
+    {"start": 8.1, "title": ["IT MOVED 36°", "CLOCKWISE"], "caption": "Each spoke almost reaches the next slot.", "voice": "Each spoke moves thirty-six degrees clockwise. It almost reaches the next spoke's old spot."},
+    {"start": 12.5, "title": ["IT LOOKS LIKE", "9° BACKWARDS"], "caption": "The nearest matching spoke sits behind it.", "voice": "But the nearest matching spoke is nine degrees back. That's the motion you see."},
+    {"start": 17.05, "title": ["TAKE MORE", "FRAMES PER SECOND"], "caption": "The faster camera catches smaller steps.", "voice": "Raise the frame rate and you catch smaller steps. Now both look clockwise."},
+    {"start": 21.15, "title": ["THE WHEEL", "NEVER REVERSED"], "caption": "The illusion is called temporal aliasing.", "voice": "The wheel never reversed. That's temporal aliasing."}
+  ]
+}

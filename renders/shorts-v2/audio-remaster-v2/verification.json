@@ -1,0 +1,23 @@
+{
+  "which-swing-turns-the-bolt": {
+    "prior_sha256": "eb0edd335bd85cfdbdb1074e5949837d8067ba3cef1cb7136593372e340d9bd0",
+    "staged_sha256": "a902688df584c881a77929f861534f34d246b0f70263d7b929312f2e67b36bab",
+    "lufs": -14.19,
+    "true_peak": -1.97,
+    "contact_offset_ms": 4.0
+  },
+  "one-gear-flips-the-spin": {
+    "prior_sha256": "56dad9b8483d64371327c37b08816b9832ab35de515b030c4bc685ba87bde6cd",
+    "staged_sha256": "c309523b11ef28823c1357609516688cf9bc60f9db90870064b9781d96b061f3",
+    "lufs": -14.8,
+    "true_peak": -1.8,
+    "contact_offset_ms": -3.0
+  },
+  "half-the-pull-same-load": {
+    "prior_sha256": "e371068a1f881d8d6c2c21cd13a8f12164f7dda51f98910373124a9ada9ce27d",
+    "staged_sha256": "dc8fba4226af4ce4ffc03c26b09637eb918e256499597a23dc9fa58019a3023e",
+    "lufs": -14.19,
+    "true_peak": -1.65,
+    "contact_offset_ms": -3.0
+  }
+}

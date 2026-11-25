@@ -1,0 +1,25 @@
+{
+  "kind": "pixel",
+  "mechanism": "carengine",
+  "cinematic_intro": true,
+  "series": "THE MOTION LAB",
+  "edition": "GASOLINE / 4-STROKE",
+  "title": ["HOW A CAR", "ENGINE WORKS"],
+  "subtitle": "From a moving car to one firing cylinder",
+  "footer": "SIMPLIFIED GASOLINE ENGINE / CUTAWAY",
+  "track": ["INTAKE", "COMPRESS", "POWER", "EXHAUST"],
+  "fps": 30,
+  "max_rpm": 6500,
+  "shaft_per_turn": 1,
+  "seed": 307,
+  "beats": [
+    {"seconds": 4.5, "view": "highway", "badge": "HIGHWAY / CHASE CAMERA", "heading": "What turns the wheels?", "copy": "Follow the motion under the hood.", "rpm": [2600, 3100], "speed": [1, 1], "narration": "This car is flying down the highway. What keeps the wheels turning?"},
+    {"seconds": 5.5, "view": "hood_zoom", "start_on": "Under the hood", "badge": "CAMERA / UNDER THE HOOD", "heading": "Inside one cylinder", "copy": "A piston slides up and down.", "rpm": [3100, 3100], "speed": [1, 1], "narration": "Under the hood, zoom into one cylinder. Inside it, a piston slides up and down."},
+    {"seconds": 9, "view": "intake", "start_on": "First intake", "badge": "01 / INTAKE", "heading": "Draw in air and fuel", "copy": "Intake valve open. Piston down.", "rpm": [2400, 2400], "speed": [0.02, 0.02], "highlight": 0, "narration": "First, intake. The intake valve opens and the piston moves down, drawing in a fresh mix of air and fuel."},
+    {"seconds": 9, "view": "compression", "start_on": "Next compression", "badge": "02 / COMPRESSION", "heading": "Squeeze the mixture", "copy": "Both valves closed. Piston up.", "rpm": [2400, 2400], "speed": [0.02, 0.02], "highlight": 1, "narration": "Next, compression. Both valves close as the piston comes back up. That squeezes the same mixture into a much smaller space."},
+    {"seconds": 9, "view": "combustion", "start_on": "A spark plug", "spark_after": 0.5333333333, "badge": "03 / POWER", "heading": "Turn pressure into motion", "copy": "The spark fires. Hot gas expands.", "rpm": [2400, 2400], "speed": [0.02, 0.02], "highlight": 2, "narration": "A spark plug fires near the top of the stroke. Hot gases expand and drive the piston down. That's the power stroke."},
+    {"seconds": 8, "view": "exhaust", "start_on": "Finally exhaust", "badge": "04 / EXHAUST", "heading": "Push the burned gas out", "copy": "Exhaust valve open. Piston up.", "rpm": [2400, 2400], "speed": [0.02, 0.02], "highlight": 3, "narration": "Finally, exhaust. The exhaust valve opens. The piston moves back up and pushes the burned gases out, ready for another cycle."},
+    {"seconds": 10, "view": "crankshaft", "start_on": "The connecting rods", "badge": "POWERTRAIN / CRANKSHAFT", "heading": "Up and down becomes spin", "copy": "Crankshaft, transmission, wheels.", "rpm": [2400, 3000], "speed": [0.02, 0.025], "narration": "The connecting rods turn that up-and-down motion into rotation at the crankshaft. The transmission sends that rotation to the wheels."},
+    {"seconds": 5, "view": "highway", "start_on": "Four strokes", "badge": "HIGHWAY / BACK TO SPEED", "heading": "Four strokes. Repeat.", "copy": "One power stroke every two turns.", "rpm": [2900, 3400], "speed": [1, 1], "return": true, "narration": "Four strokes, over and over. That's what keeps the car moving."}
+  ]
+}

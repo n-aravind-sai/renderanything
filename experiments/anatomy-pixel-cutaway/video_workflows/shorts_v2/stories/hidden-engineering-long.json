@@ -1,0 +1,244 @@
+{
+  "title": "4 Hidden Engineering Tricks That Keep Your World Working",
+  "sections": [
+    {
+      "key": "intro",
+      "name": "Four Hidden Engineering Tricks",
+      "beats": [
+        [
+          "montage",
+          "The problems hiding in plain sight",
+          "A crack starts at a window corner. A tire slides sideways through a turn. A train takes a bend on two wheels that spin together. And a falling elevator finds something to grab. Four ordinary machines. Four places where the obvious design runs into a problem.",
+          "Crack · Scrub · Overspeed",
+          "Follow the force"
+        ],
+        [
+          "preview",
+          "Watch what changes",
+          "We’ll run each machine with one part simplified, then open it up and run it again. Watch the point where the load, the wheel, or the brake touches something. That tiny contact tells you what the whole machine is about to do.",
+          "Failure → X-ray → Replay",
+          "Four matched tests"
+        ]
+      ]
+    },
+    {
+      "key": "rounded-airplane-windows",
+      "name": "Why Airplane Windows Are Rounded",
+      "beats": [
+        [
+          0,
+          "A crack at the corner",
+          "Start with an airplane window. Why do the corners curve? Imagine cutting a sharp rectangle into this piece of fuselage skin. The first thing to watch is the little amber mark. That’s where we’ll follow the metal through every pressure cycle.",
+          "Sharp cutout",
+          "Watch the marked corner"
+        ],
+        [
+          1,
+          "One flight, one pressure cycle",
+          "As a plane climbs, the air outside becomes less dense. The cabin stays at a higher pressure than the outside, so the skin is pushed outward. On descent, that pressure difference falls again. The metal sees that rise and fall on flight after flight.",
+          "Cabin pressure − outside pressure",
+          "One cycle per flight"
+        ],
+        [
+          2,
+          "Stress crowds the corner",
+          "Look at the same opening in X-ray. The forces in the skin have to pass around the cutout. A tight corner changes that path over a short distance, so stress peaks near the corner. Under repeated loading, a small fatigue crack can grow a little at a time.",
+          "Stress concentration",
+          "The colors are illustrative"
+        ],
+        [
+          3,
+          "Change only the corner radius",
+          "Now keep the pressure and test panel the same. Round the corners of the second opening. The force still has to get around the hole, but the bend in its path is gentler. The bright hot spot at the corner becomes less concentrated.",
+          "Same applied pressure",
+          "Compare the two corners"
+        ],
+        [
+          4,
+          "The water tank that found fatigue",
+          "Engineers investigating early Comet failures cycled a real fuselage in a water tank. The test airframe failed near a forward escape hatch opening. Evidence from the Elba accident pointed to a different opening in the roof. Both made fatigue around cutouts impossible to ignore.",
+          "Comet fatigue investigation",
+          "Tank test and wreckage were separate"
+        ],
+        [
+          5,
+          "Look at the frame on your next flight",
+          "Today's window shape is one part of a larger design. The frame helps carry loads around the opening, and the whole structure is designed for repeated use. The curved edge you can see from the cabin is a clue to what the metal around it has to do.",
+          "Rounded frame",
+          "Less concentrated peak stress"
+        ]
+      ]
+    },
+    {
+      "key": "train-wheel-curve",
+      "name": "How Train Wheels Take a Curve",
+      "beats": [
+        [
+          0,
+          "Two wheels locked together",
+          "Now take a look under a train. These two wheels are fixed to one axle. If the left wheel turns once, the right wheel turns once too. That seems simple until the rails bend and the two wheels have to cover different distances.",
+          "One rigid axle",
+          "The paint marks turn together"
+        ],
+        [
+          "curve",
+          "The outside rail is longer",
+          "From overhead, the problem is clearer. Both wheels swing through the same angle. The outside rail is farther from the center of the curve, so its path is longer. If both wheels rolled exactly the same distance per turn, at least one would have to slip.",
+          "Same turn angle",
+          "Outer arc travels farther"
+        ],
+        [
+          1,
+          "Run the flat-tread test",
+          "In this simplified test, both wheels have flat treads and equal rolling radii. Watch the contact between steel and steel. There’s no way to satisfy both path lengths with the same wheel radius and axle speed. The red marks show where the test wheelset scrubs.",
+          "Equal rolling radii",
+          "Equal distance per revolution"
+        ],
+        [
+          2,
+          "The rail touches a different radius",
+          "Look closely at a real wheel profile. The rolling surface is shaped so the distance from the axle to the contact point varies across the tread. That means the wheel can roll as if it were slightly bigger or smaller, depending on where the rail meets it.",
+          "Profiled tread",
+          "Follow the contact patch"
+        ],
+        [
+          3,
+          "One shift changes both contacts",
+          "As the wheelset shifts outward on a gentle curve, the outer wheel can run on a larger effective radius. At the same time, the inner wheel runs on a smaller one. Watch both arrows. They measure from the axle to the rail, exactly where each wheel rolls.",
+          "Same angular speed",
+          "Different rolling radii"
+        ],
+        [
+          4,
+          "A larger circle covers more rail",
+          "Take one full turn of the axle. The larger rolling circle has a longer circumference, so it covers more distance in that turn. That matches what the outside rail needs. Real wheel profiles and flanges also help guide the train, especially when the curve gets tighter.",
+          "Distance per revolution = 2πr",
+          "One axle rotation"
+        ],
+        [
+          5,
+          "The track guides the wheelset",
+          "The important part is the shape at the contact. On a gentle curve, the axle can turn at one speed while the wheels cover unequal distances. Cars have a similar cornering problem, but the wheels can solve it in a completely different way.",
+          "Wheelset follows the curve",
+          "Next · change the speed"
+        ]
+      ]
+    },
+    {
+      "key": "car-wheel-speeds",
+      "name": "Why Car Wheels Need Different Speeds",
+      "beats": [
+        [
+          "curve",
+          "Same corner, two paths",
+          "Take the same view of a car turning. The outside tire traces the longer arc again. Here the driven tires are roughly the same size, so the outer wheel needs more turns in the same time. Watch what happens when we force their speeds to match.",
+          "Equal tire size",
+          "Outer path is longer"
+        ],
+        [
+          0,
+          "Lock the axle and a tire scrubs",
+          "In the locked axle test, the two driven wheels have to spin together. As the car rounds the corner, their rolling distances no longer match the road underneath. One or both tires can scrub. Look at the red contact mark. That’s the part we want to fix.",
+          "Locked axle baseline",
+          "Watch the tire contact"
+        ],
+        [
+          2,
+          "Follow the drive into the gears",
+          "Now open the differential housing. The small drive pinion turns the big ring gear. The ring gear moves a carrier with small spider gears sitting on pins. Those spider gears mesh with side gears attached to the two axle shafts, one shaft for each driven wheel.",
+          "Pinion → Ring gear → Carrier",
+          "The carrier still drives both sides"
+        ],
+        [
+          3,
+          "What the spider gears do on a bend",
+          "On a straight road, the side gears move together. The spider gears go around with the carrier without needing to spin on their own pins. In a turn they do spin on those pins, letting the inner wheel slow down while the outer wheel speeds up.",
+          "Straight · same speed",
+          "Turn · different speeds"
+        ],
+        [
+          "rpm",
+          "The average speed stays with the carrier",
+          "Here’s a simple example. Suppose the carrier turns at sixty revolutions per minute. One side can drop to fifty and the other rise to seventy. The two sides still average sixty. Those are illustrative numbers, but that equal change in opposite directions is what the gears enforce.",
+          "Illustrative speeds",
+          "Carrier = average of both sides"
+        ],
+        [
+          4,
+          "Replay the same turn",
+          "Run the same corner twice. The red run locks the wheels and leaves a mismatch between what they roll and what the road asks for. The green run lets the speeds separate. The outer wheel now covers the longer path without forcing its partner to do the same.",
+          "Locked axle vs open differential",
+          "Same curve and tire sizes"
+        ],
+        [
+          5,
+          "Wheel speed and grip are different jobs",
+          "The differential solves the speed mismatch. Tire grip still matters. If one wheel is on ice, an ordinary open differential can leave very little useful drive at the other wheel. Cornering and getting power down are two different jobs, even though they happen in the same axle.",
+          "Two speeds through the bend",
+          "Grip depends on the road"
+        ]
+      ]
+    },
+    {
+      "key": "elevator-overspeed",
+      "name": "How an Elevator Stops on Its Rails",
+      "beats": [
+        [
+          0,
+          "What if the cab keeps speeding up?",
+          "Now look inside an elevator shaft. In this simulated overspeed test, an empty cab is moving down faster than it should. Watch the amber mark on the car and the fixed landing marks around it. The faster they pass, the sooner the safety system has to act.",
+          "Simulated overspeed",
+          "Track the same cab"
+        ],
+        [
+          1,
+          "A separate rope follows the car",
+          "A conventional traction elevator can use a separate governor rope to follow the car’s motion. It loops over a wheel called the governor. As the car starts moving faster, so does that wheel. Think of it as a mechanical way to sense the car’s speed.",
+          "Separate governor rope",
+          "Shaft rails stay fixed"
+        ],
+        [
+          2,
+          "The governor trips",
+          "Zoom in on the spinning governor. Above its trip speed, the weights move outward and trigger the mechanism. It grips the governor rope. Watch the marker on the rope as it stops moving. The car itself still has a little distance left to travel.",
+          "Weights move outward",
+          "Governor rope stops first"
+        ],
+        [
+          3,
+          "The moving cab pulls against a stopped rope",
+          "Follow that same rope down to the car. When the rope stops and the car keeps descending, the relative movement pulls a lever. The lever moves the safety gear mounted on the cab. The governor has triggered the stop. Now another part has to do the braking.",
+          "Rope → Lever → Safety gear",
+          "Follow the amber linkage"
+        ],
+        [
+          4,
+          "The wedges grip the guide rails",
+          "Look at the wedge against the rail. As it engages, it presses the braking surfaces against the rail. Friction acts upward while the cab is still moving downward. The gap between each passing landing gets more time on screen as the car loses speed.",
+          "Upward friction",
+          "Cab decelerates"
+        ],
+        [
+          5,
+          "Why the rails can do two jobs",
+          "The same rails that guide the lift also give this safety gear a solid surface to grip. That’s one layer of elevator safety. The machine brake can respond to lost power separately. In this example, it was excess speed that tripped the governor and brought the rail safeties into action.",
+          "Mechanical overspeed example",
+          "Machine brake is a separate layer"
+        ]
+      ]
+    },
+    {
+      "key": "outro",
+      "name": "The Design Is at the Contact",
+      "beats": [
+        [
+          "recap",
+          "Watch where the load goes",
+          "Four close-ups tell the story. A rounded corner spreads load. A wheel tread changes its rolling radius. A differential gives two wheels different speeds. A rail gives a brake something to grip. Next time you use one of these machines, look for the part that does both jobs.",
+          "Shape · Contact · Motion",
+          "The Motion Labs"
+        ]
+      ]
+    }
+  ]
+}

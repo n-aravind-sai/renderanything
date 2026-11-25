@@ -1,0 +1,284 @@
+{
+  "schema_version": "3.1",
+  "id": "locher-railway",
+  "channel": "@The_Motion_Labs",
+  "watermark": "THE MOTION LABS",
+  "title": "Why This Mountain Train Bites the Track Sideways",
+  "mechanism": "locher-railway",
+  "music": "train-wheel-curve",
+  "story_arc": "6_beat_genius_wrapper",
+  "format": "short_9x16",
+  "fps": 30,
+  "ui_rules": {
+    "header_text": "THE TRAIN BITES",
+    "header_max_sec": 3,
+    "caption_style": "1_to_2_words_bold",
+    "remove_status_pills": true
+  },
+  "audio": {
+    "voice": "am_michael:0.65,bm_daniel:0.35",
+    "speed": 1.12,
+    "trim_silence_db": -45,
+    "bgm_db": -26,
+    "vo_target_db": -4,
+    "sfx_db": -12,
+    "tail_pad_sec": 0.06,
+    "whisper_align": true
+  },
+  "loop_check": {
+    "opening_clause": "This train can climb a forty-eight percent grade.",
+    "final_clause": "That\u2019s how\u2026"
+  },
+  "trend_bridge": {
+    "source_trend": "The official 2026 timetable lists the Pilatus cogwheel season through November 29. The 48% Locher drive serves as a seasonal railway hook.",
+    "bridge_mode": "SEASONAL_WRAPPER",
+    "scores": [
+      2.25,
+      2.5,
+      2,
+      2.5
+    ],
+    "rubric_score": 9.25,
+    "evergreen_longform_bucket": "How Trains Grip"
+  },
+  "sources": [
+    "https://www.youtube.com/watch?v=_KOj6vJ-DKU",
+    "https://pilatus.ch/en/railway-cableways/cogwheel-railway",
+    "https://ethw.org/ASME-Landmark%3APilatusbahn",
+    "https://sammlung.verkehrshaus.ch/en/collection/item/166734/"
+  ],
+  "beats": [
+    {
+      "id": "climb",
+      "scene": "climb",
+      "role": "ABSURD_ACTION_HOOK",
+      "min_visual_sec": 5,
+      "narration": "This train can climb a forty-eight percent grade. Look between the rails.",
+      "action": "Open on the red Pilatus railcar already climbing. Track alongside it at rail height until the toothed center rail comes into view.",
+      "allow_pause": true,
+      "caption_accents": {
+        "grade": "accent",
+        "rails": "motion"
+      },
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.09,
+          "gain": 0.45,
+          "pan": -0.18,
+          "time_ms": 450,
+          "frame": 14
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.61,
+          "gain": 0.29,
+          "pan": 0.2,
+          "time_ms": 3050,
+          "frame": 92
+        }
+      ],
+      "frame": 0,
+      "stop": 150,
+      "voice_end": 116.1
+    },
+    {
+      "id": "route",
+      "scene": "route",
+      "role": "STAKES_SETUP",
+      "min_visual_sec": 8,
+      "narration": "The railway had to climb from the valley to the top of Mount Pilatus. An ordinary rack gear presented a problem on that slope.",
+      "action": "Trace the route from the lakeside valley to the rocky summit. A passenger follows the climb through the window as the track steepens ahead.",
+      "allow_pause": true,
+      "caption_accents": {
+        "pilatus": "accent",
+        "slope": "motion"
+      },
+      "sfx_events": [
+        {
+          "kit": "whooshes/whoosh-fast-soft.wav",
+          "progress": 0.56,
+          "gain": 0.37,
+          "pan": 0,
+          "time_ms": 9480,
+          "frame": 284
+        }
+      ],
+      "frame": 150,
+      "stop": 390,
+      "voice_end": 357.9
+    },
+    {
+      "id": "top-mesh",
+      "scene": "top-mesh",
+      "role": "NAIVE_DESIGN_WINS",
+      "min_visual_sec": 9,
+      "narration": "On a gentler grade, a gear can mesh with teeth on top of a center rail and pull the car uphill.",
+      "action": "Cut to a labeled engineering comparison. Hold on one tooth as the top-mounted gear engages the rack and drives the car uphill.",
+      "allow_pause": true,
+      "caption_accents": {
+        "teeth": "accent",
+        "uphill": "motion"
+      },
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.19,
+          "gain": 0.38,
+          "pan": 0,
+          "time_ms": 14710,
+          "frame": 441
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.41,
+          "gain": 0.41,
+          "pan": 0,
+          "time_ms": 16690,
+          "frame": 501
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.64,
+          "gain": 0.34,
+          "pan": 0,
+          "time_ms": 18760,
+          "frame": 563
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.84,
+          "gain": 0.32,
+          "pan": 0,
+          "time_ms": 20560,
+          "frame": 617
+        }
+      ],
+      "frame": 390,
+      "stop": 660,
+      "voice_end": 549.9
+    },
+    {
+      "id": "climb-out",
+      "scene": "climb-out",
+      "role": "ESCALATION_CRISIS",
+      "min_visual_sec": 11,
+      "narration": "But on Pilatus, the steep grade and strong crosswinds raised a concern. If that gear rode out of the rack, the train would lose its drive.",
+      "action": "Steepen the comparison to the Pilatus grade. Show a simplified crosswind load and freeze at the instant the gear teeth lose contact.",
+      "allow_pause": true,
+      "caption_accents": {
+        "crosswinds": "danger",
+        "drive": "danger"
+      },
+      "sfx_events": [
+        {
+          "kit": "whooshes/whoosh-fast-soft.wav",
+          "progress": 0.29,
+          "gain": 0.56,
+          "pan": 0,
+          "time_ms": 25190,
+          "frame": 756
+        },
+        {
+          "kit": "mechanical/mechanical-slider-light.wav",
+          "progress": 0.55,
+          "gain": 0.58,
+          "pan": 0,
+          "time_ms": 28050,
+          "frame": 842
+        }
+      ],
+      "frame": 660,
+      "stop": 990,
+      "voice_end": 887.4
+    },
+    {
+      "id": "locher",
+      "scene": "locher",
+      "role": "XRAY_REVEAL",
+      "min_visual_sec": 16,
+      "narration": "Eduard Locher put the teeth on the sides of the rack. Two gears bite in from opposite sides. Discs below the gears keep them from lifting clear.",
+      "action": "Turn the view under the red railcar. Show both gears meshing from the sides, then move lower so the discs are visible beneath the rack.",
+      "allow_pause": true,
+      "caption_accents": {
+        "sides": "accent",
+        "bite": "motion",
+        "discs": "accent"
+      },
+      "transition_in": "xray_scan_06s",
+      "sfx_events": [
+        {
+          "kit": "whooshes/whoosh-fast-soft.wav",
+          "progress": 0,
+          "gain": 0.68,
+          "pan": 0,
+          "time_ms": 33000,
+          "frame": 990
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.35,
+          "gain": 0.48,
+          "pan": -0.2,
+          "time_ms": 38600,
+          "frame": 1158
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.45,
+          "gain": 0.42,
+          "pan": 0.2,
+          "time_ms": 40200,
+          "frame": 1206
+        },
+        {
+          "kit": "mechanical/mechanical-switch-light.wav",
+          "progress": 0.68,
+          "gain": 0.37,
+          "pan": 0,
+          "time_ms": 43880,
+          "frame": 1316
+        }
+      ],
+      "frame": 990,
+      "stop": 1470,
+      "voice_end": 1231.2
+    },
+    {
+      "id": "summit",
+      "scene": "summit",
+      "role": "IRONIC_PAYOFF_AND_LOOP",
+      "min_visual_sec": 0,
+      "narration": "The wheels roll on the outer rails. The gears drive the car up the center rack. That\u2019s how\u2026",
+      "action": "Pull back to the climbing railcar on the same grade. Hold the opening camera angle so \u201cThat\u2019s how\u2026\u201d leads into the first line.",
+      "allow_pause": true,
+      "caption_accents": {
+        "outer": "accent",
+        "drive": "motion"
+      },
+      "sfx_events": [
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.14,
+          "gain": 0.41,
+          "pan": -0.1,
+          "time_ms": 49705,
+          "frame": 1491
+        },
+        {
+          "kit": "mechanical/mechanical-ratchet-light.wav",
+          "progress": 0.75,
+          "gain": 0.33,
+          "pan": 0.18,
+          "time_ms": 52775,
+          "frame": 1583
+        }
+      ],
+      "frame": 1470,
+      "stop": 1621,
+      "voice_end": 1619.1
+    }
+  ],
+  "count": 1621,
+  "duration": 54.03333333333333
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "pixel",
+  "mechanism": "wankel",
+  "series": "AFTER HOURS ENGINEERING",
+  "edition": "01 / ROTARY",
+  "title": ["INSIDE A", "WANKEL ENGINE"],
+  "subtitle": "A single-rotor cutaway",
+  "footer": "SIMPLIFIED GEOMETRY / SHAFT SPEED",
+  "track": ["INTAKE", "COMPRESS", "POWER", "EXHAUST"],
+  "fps": 30,
+  "max_rpm": 8000,
+  "shaft_per_turn": 3,
+  "seed": 74,
+  "beats": [
+    {"seconds": 3.6, "badge": "01 / REAL SPEED", "heading": "A different kind of engine", "copy": "One rotor. Three moving chambers.", "rpm": [3400, 3400], "speed": [1, 1], "zoom": [1.38, 1.05]},
+    {"seconds": 3.6, "badge": "02 / 72X SLOWER", "heading": "Intake", "copy": "An expanding pocket draws in mix.", "rpm": [900, 900], "speed": [0.0138888888889, 0.0138888888889], "reset_turns": 0.58333334, "highlight": 0},
+    {"seconds": 3.6, "badge": "03 / 72X SLOWER", "heading": "Compression", "copy": "The rotor squeezes the trapped mix.", "rpm": [900, 900], "speed": [0.0138888888889, 0.0138888888889], "highlight": 1},
+    {"seconds": 3.6, "badge": "04 / 72X SLOWER", "heading": "Power", "copy": "A spark starts the expansion.", "rpm": [900, 900], "speed": [0.0138888888889, 0.0138888888889], "highlight": 2, "accent": true, "zoom": [1.08, 1.16]},
+    {"seconds": 3.6, "badge": "05 / 72X SLOWER", "heading": "Exhaust", "copy": "The shrinking pocket clears gas.", "rpm": [900, 900], "speed": [0.0138888888889, 0.0138888888889], "highlight": 3, "zoom": [1.10, 1.00]},
+    {"seconds": 5.4, "badge": "06 / SPEEDING UP", "heading": "Three pockets at once", "copy": "Each side is at a different stage.", "rpm": [900, 900], "speed": [0.0138888888889, 0.30], "zoom": [1.00, 1.09]},
+    {"seconds": 5.4, "badge": "07 / REAL SPEED", "heading": "Listen at idle", "copy": "One power pulse per shaft turn.", "rpm": [900, 900], "speed": [1, 1], "zoom": [1.09, 1.12]},
+    {"seconds": 6.8, "badge": "08 / REAL SPEED", "heading": "Open the throttle", "copy": "Separate pulses become a buzz.", "rpm": [900, 7300], "speed": [1, 1], "zoom": [1.12, 1.36]}
+  ]
+}

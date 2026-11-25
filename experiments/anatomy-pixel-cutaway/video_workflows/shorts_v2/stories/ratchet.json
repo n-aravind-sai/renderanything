@@ -1,0 +1,14 @@
+{
+  "id": "ratchet",
+  "channel": "pixel",
+  "title": "Which Swing Turns the Bolt?",
+  "duration": 26,
+  "review": [0.45, 1.45, 3.4, 5.3, 6.7, 8.3, 11.55, 13.1, 15.85, 17.3, 18.6, 20, 21.7, 23.5, 25.2],
+  "beats": [
+    {"start": 0, "title": ["WHICH SWING", "TURNS THE BOLT?"], "voice": "The handle swings both ways. Which swing actually turns the bolt?"},
+    {"start": 4.6, "title": ["INSIDE THE WRENCH"], "voice": "Inside is a small lever called a pawl. It catches a tooth and turns the socket."},
+    {"start": 9.8, "title": ["ON THE WAY BACK"], "voice": "On the way back, the pawl rides over the teeth. Those are the clicks. The bolt stays put."},
+    {"start": 14.8, "title": ["FLIP THE SELECTOR"], "voice": "Flip the selector. Now the other end of the pawl catches."},
+    {"start": 19.2, "title": ["SAME SWINGS", "OPPOSITE DRIVE"], "voice": "Same swings. Now the other swing turns the bolt."}
+  ]
+}

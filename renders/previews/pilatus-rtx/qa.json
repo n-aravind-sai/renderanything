@@ -1,0 +1,45 @@
+{
+  "device": {
+    "renderer": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vendor": "NVIDIA Corporation",
+    "backend": "VULKAN",
+    "fallback": false
+  },
+  "frames": 1191,
+  "fps": 30,
+  "duration_sec": 39.7,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "audio_unchanged": true,
+  "encoded_with": "h264_nvenc",
+  "decode": "pass",
+  "stage_loop_similarity": 1.0,
+  "render_settings": {
+    "engine": "Blender Eevee",
+    "viewport_scale": 100,
+    "samples": 32
+  },
+  "encoded_review_frames": [
+    0,
+    34,
+    91,
+    158,
+    210,
+    273,
+    325,
+    382,
+    498,
+    647,
+    718,
+    784,
+    811,
+    870,
+    929,
+    988,
+    1061,
+    1147,
+    1190
+  ]
+}

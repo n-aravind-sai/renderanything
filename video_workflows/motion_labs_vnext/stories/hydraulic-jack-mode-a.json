@@ -1,0 +1,52 @@
+{
+  "id": "why-the-jack-doesnt-drop-mode-a",
+  "concept": "Mode A · Guided workshop comparison. A fixed plain lever wins the first stroke and loses its lift on the return. The same load rides higher on the jack because the outlet check valve traps oil between strokes.",
+  "audio": {
+    "voice": "am_michael:0.65,bm_daniel:0.35",
+    "speed": 0.94,
+    "tail_pad_sec": 0.09
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "narration": "The steel block stayed in the air as Maya raised the handle. A run earlier, that same move had dropped it.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.1
+    },
+    {
+      "id": "stakes",
+      "narration": "Maya had to lift the same block to that yellow line. She had two tools, and the long lever looked like the quickest way.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.1
+    },
+    {
+      "id": "early",
+      "narration": "One push took the block almost all the way there. The little jack barely cleared the first mark. Maya went back to the lever.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.1
+    },
+    {
+      "id": "reversal",
+      "narration": "Then the lever hit its stop. Maya raised it for another push, and the block came right back down. She’d lost the whole lift.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.9,
+      "allow_pause": true
+    },
+    {
+      "id": "reveal",
+      "narration": "So Maya tried the jack again. A push sent oil under the wide piston. On the return stroke, that pressure seated a steel ball and trapped the oil. The pump refilled through a separate valve while the block stayed put.",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.1
+    },
+    {
+      "id": "proof",
+      "narration": "Now she could build on every push. The block climbed a little at a time and finally reached the line. Every stroke counted because…",
+      "min_visual_sec": 0,
+      "pad_after_sec": 0.1
+    }
+  ],
+  "sources": [
+    "https://www.hyjacks.com/H7.HTM",
+    "https://blog.enerpac.com/pascals-law-and-hydraulic-tools/"
+  ]
+}

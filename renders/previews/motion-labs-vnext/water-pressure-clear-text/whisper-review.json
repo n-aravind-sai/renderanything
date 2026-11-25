@@ -1,0 +1,21 @@
+[
+  {
+    "beat": "supply",
+    "expected": [
+      "building\u2019s"
+    ],
+    "heard": [
+      "building"
+    ]
+  },
+  {
+    "beat": "regulator",
+    "expected": [
+      "pressure-reducing"
+    ],
+    "heard": [
+      "pressure",
+      "reducing"
+    ]
+  }
+]

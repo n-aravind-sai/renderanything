@@ -1,0 +1,102 @@
+[
+  {
+    "seconds": 4.9553,
+    "frame": 149,
+    "cue": "metal"
+  },
+  {
+    "seconds": 6.0273,
+    "frame": 181,
+    "cue": "catch"
+  },
+  {
+    "seconds": 7.3733,
+    "frame": 221,
+    "cue": "metal"
+  },
+  {
+    "seconds": 7.7803,
+    "frame": 233,
+    "cue": "metal"
+  },
+  {
+    "seconds": 8.1873,
+    "frame": 246,
+    "cue": "metal"
+  },
+  {
+    "seconds": 8.5943,
+    "frame": 258,
+    "cue": "metal"
+  },
+  {
+    "seconds": 9.0013,
+    "frame": 270,
+    "cue": "metal"
+  },
+  {
+    "seconds": 9.4083,
+    "frame": 282,
+    "cue": "metal"
+  },
+  {
+    "seconds": 9.8153,
+    "frame": 294,
+    "cue": "metal"
+  },
+  {
+    "seconds": 10.2223,
+    "frame": 307,
+    "cue": "metal"
+  },
+  {
+    "seconds": 10.6293,
+    "frame": 319,
+    "cue": "metal"
+  },
+  {
+    "seconds": 11.0363,
+    "frame": 331,
+    "cue": "metal"
+  },
+  {
+    "seconds": 11.4433,
+    "frame": 343,
+    "cue": "metal"
+  },
+  {
+    "seconds": 11.8503,
+    "frame": 356,
+    "cue": "metal"
+  },
+  {
+    "seconds": 12.2573,
+    "frame": 368,
+    "cue": "metal"
+  },
+  {
+    "seconds": 12.3829,
+    "frame": 371,
+    "cue": "crunch"
+  },
+  {
+    "seconds": 12.4977,
+    "frame": 375,
+    "cue": "thud"
+  },
+  {
+    "seconds": 12.6643,
+    "frame": 380,
+    "cue": "metal"
+  },
+  {
+    "seconds": 19.5493,
+    "frame": 586,
+    "cue": "metal"
+  },
+  {
+    "seconds": 19.5987,
+    "frame": 588,
+    "cue": "catch"
+  }
+]

@@ -1,0 +1,475 @@
+{
+  "duration": 37.014,
+  "sample_rate": 24000,
+  "text": "How does an AI actually learn from its mistakes? It starts with random connections. Trillions of synthetic synapses firing numbers through layers of virtual neurons. To fix errors, it maps them onto a 3D loss landscape. Calculus calculates the slope, rolling weights downhill along the steepest gradient. With every epoch, the error drops. The evidence proves it: millions of tiny adjustments converge on the optimal answer. Until finally, chaotic noise seamlessly locks into clear understanding. That is backpropagation.",
+  "words": [
+    {
+      "word": "HOW",
+      "start": 0.0,
+      "end": 0.22,
+      "probability": 0.663
+    },
+    {
+      "word": "DOES",
+      "start": 0.22,
+      "end": 0.38,
+      "probability": 0.997
+    },
+    {
+      "word": "AN",
+      "start": 0.38,
+      "end": 0.54,
+      "probability": 0.99
+    },
+    {
+      "word": "AI",
+      "start": 0.54,
+      "end": 0.9,
+      "probability": 0.961
+    },
+    {
+      "word": "ACTUALLY",
+      "start": 0.9,
+      "end": 1.54,
+      "probability": 0.997
+    },
+    {
+      "word": "LEARN",
+      "start": 1.54,
+      "end": 1.86,
+      "probability": 0.995
+    },
+    {
+      "word": "FROM",
+      "start": 1.86,
+      "end": 2.1,
+      "probability": 0.999
+    },
+    {
+      "word": "ITS",
+      "start": 2.1,
+      "end": 2.24,
+      "probability": 0.987
+    },
+    {
+      "word": "MISTAKES?",
+      "start": 2.24,
+      "end": 2.64,
+      "probability": 0.997
+    },
+    {
+      "word": "IT",
+      "start": 3.38,
+      "end": 3.6,
+      "probability": 0.994
+    },
+    {
+      "word": "STARTS",
+      "start": 3.6,
+      "end": 3.9,
+      "probability": 0.997
+    },
+    {
+      "word": "WITH",
+      "start": 3.9,
+      "end": 4.16,
+      "probability": 0.999
+    },
+    {
+      "word": "RANDOM",
+      "start": 4.16,
+      "end": 4.6,
+      "probability": 0.994
+    },
+    {
+      "word": "CONNECTIONS,",
+      "start": 4.6,
+      "end": 5.3,
+      "probability": 0.998
+    },
+    {
+      "word": "TRILLIONS",
+      "start": 5.96,
+      "end": 6.22,
+      "probability": 0.974
+    },
+    {
+      "word": "OF",
+      "start": 6.22,
+      "end": 6.5,
+      "probability": 0.999
+    },
+    {
+      "word": "SYNTHETIC",
+      "start": 6.5,
+      "end": 6.98,
+      "probability": 0.983
+    },
+    {
+      "word": "SYNAPSES",
+      "start": 6.98,
+      "end": 7.56,
+      "probability": 0.998
+    },
+    {
+      "word": "FIRING",
+      "start": 7.56,
+      "end": 8.34,
+      "probability": 0.918
+    },
+    {
+      "word": "NUMBERS",
+      "start": 8.34,
+      "end": 8.86,
+      "probability": 0.998
+    },
+    {
+      "word": "THROUGH",
+      "start": 8.86,
+      "end": 9.24,
+      "probability": 0.997
+    },
+    {
+      "word": "LAYERS",
+      "start": 9.24,
+      "end": 9.64,
+      "probability": 0.999
+    },
+    {
+      "word": "OF",
+      "start": 9.64,
+      "end": 9.98,
+      "probability": 0.999
+    },
+    {
+      "word": "VIRTUAL",
+      "start": 9.98,
+      "end": 10.42,
+      "probability": 0.994
+    },
+    {
+      "word": "NEURONS.",
+      "start": 10.42,
+      "end": 10.92,
+      "probability": 0.998
+    },
+    {
+      "word": "TO",
+      "start": 11.48,
+      "end": 11.68,
+      "probability": 0.997
+    },
+    {
+      "word": "FIX",
+      "start": 11.68,
+      "end": 11.92,
+      "probability": 0.999
+    },
+    {
+      "word": "ERRORS,",
+      "start": 11.92,
+      "end": 12.38,
+      "probability": 0.998
+    },
+    {
+      "word": "IT",
+      "start": 12.74,
+      "end": 12.9,
+      "probability": 0.998
+    },
+    {
+      "word": "MAPS",
+      "start": 12.9,
+      "end": 13.22,
+      "probability": 0.998
+    },
+    {
+      "word": "THEM",
+      "start": 13.22,
+      "end": 13.46,
+      "probability": 0.999
+    },
+    {
+      "word": "ONTO",
+      "start": 13.46,
+      "end": 13.72,
+      "probability": 0.958
+    },
+    {
+      "word": "A",
+      "start": 13.72,
+      "end": 13.92,
+      "probability": 0.996
+    },
+    {
+      "word": "3D",
+      "start": 13.92,
+      "end": 14.42,
+      "probability": 0.917
+    },
+    {
+      "word": "LOSS",
+      "start": 14.42,
+      "end": 14.72,
+      "probability": 0.636
+    },
+    {
+      "word": "LANDSCAPE.",
+      "start": 14.72,
+      "end": 15.38,
+      "probability": 0.998
+    },
+    {
+      "word": "CALCULUS",
+      "start": 16.2,
+      "end": 16.56,
+      "probability": 0.973
+    },
+    {
+      "word": "CALCULATES",
+      "start": 16.56,
+      "end": 17.18,
+      "probability": 0.995
+    },
+    {
+      "word": "THE",
+      "start": 17.18,
+      "end": 17.48,
+      "probability": 0.999
+    },
+    {
+      "word": "SLOPE,",
+      "start": 17.48,
+      "end": 17.84,
+      "probability": 0.998
+    },
+    {
+      "word": "ROLLING",
+      "start": 18.3,
+      "end": 18.7,
+      "probability": 0.999
+    },
+    {
+      "word": "WEIGHTS",
+      "start": 18.7,
+      "end": 19.06,
+      "probability": 0.989
+    },
+    {
+      "word": "DOWNHILL",
+      "start": 19.06,
+      "end": 19.56,
+      "probability": 0.971
+    },
+    {
+      "word": "ALONG",
+      "start": 19.56,
+      "end": 20.0,
+      "probability": 0.99
+    },
+    {
+      "word": "THE",
+      "start": 20.0,
+      "end": 20.2,
+      "probability": 0.998
+    },
+    {
+      "word": "STEEPEST",
+      "start": 20.2,
+      "end": 20.68,
+      "probability": 0.999
+    },
+    {
+      "word": "GRADIENT.",
+      "start": 20.68,
+      "end": 21.12,
+      "probability": 0.998
+    },
+    {
+      "word": "WITH",
+      "start": 21.7,
+      "end": 21.88,
+      "probability": 0.998
+    },
+    {
+      "word": "EVERY",
+      "start": 21.88,
+      "end": 22.2,
+      "probability": 0.995
+    },
+    {
+      "word": "EPOCH,",
+      "start": 22.2,
+      "end": 22.58,
+      "probability": 0.995
+    },
+    {
+      "word": "THE",
+      "start": 22.8,
+      "end": 22.88,
+      "probability": 0.999
+    },
+    {
+      "word": "ERROR",
+      "start": 22.88,
+      "end": 23.18,
+      "probability": 0.996
+    },
+    {
+      "word": "DROPS.",
+      "start": 23.18,
+      "end": 23.64,
+      "probability": 0.999
+    },
+    {
+      "word": "THE",
+      "start": 24.2,
+      "end": 24.38,
+      "probability": 0.999
+    },
+    {
+      "word": "EVIDENCE",
+      "start": 24.38,
+      "end": 24.76,
+      "probability": 0.999
+    },
+    {
+      "word": "PROVES",
+      "start": 24.76,
+      "end": 25.12,
+      "probability": 0.999
+    },
+    {
+      "word": "IT.",
+      "start": 25.12,
+      "end": 25.46,
+      "probability": 0.997
+    },
+    {
+      "word": "MILLIONS",
+      "start": 25.46,
+      "end": 26.14,
+      "probability": 0.26
+    },
+    {
+      "word": "OF",
+      "start": 26.14,
+      "end": 26.46,
+      "probability": 0.999
+    },
+    {
+      "word": "TINY",
+      "start": 26.46,
+      "end": 26.84,
+      "probability": 0.998
+    },
+    {
+      "word": "ADJUSTMENTS",
+      "start": 26.84,
+      "end": 27.48,
+      "probability": 0.999
+    },
+    {
+      "word": "CONVERGE",
+      "start": 27.48,
+      "end": 27.98,
+      "probability": 0.996
+    },
+    {
+      "word": "ON",
+      "start": 27.98,
+      "end": 28.34,
+      "probability": 0.997
+    },
+    {
+      "word": "THE",
+      "start": 28.34,
+      "end": 28.48,
+      "probability": 0.994
+    },
+    {
+      "word": "OPTIMAL",
+      "start": 28.48,
+      "end": 28.9,
+      "probability": 0.991
+    },
+    {
+      "word": "ANSWER.",
+      "start": 28.9,
+      "end": 29.48,
+      "probability": 0.998
+    },
+    {
+      "word": "UNTIL",
+      "start": 30.04,
+      "end": 30.28,
+      "probability": 0.989
+    },
+    {
+      "word": "FINALLY,",
+      "start": 30.28,
+      "end": 30.84,
+      "probability": 0.934
+    },
+    {
+      "word": "CHAOTIC",
+      "start": 31.32,
+      "end": 31.62,
+      "probability": 0.996
+    },
+    {
+      "word": "NOISE",
+      "start": 31.62,
+      "end": 32.12,
+      "probability": 0.998
+    },
+    {
+      "word": "SEAMLESSLY",
+      "start": 32.12,
+      "end": 32.64,
+      "probability": 0.989
+    },
+    {
+      "word": "LOCKS",
+      "start": 32.64,
+      "end": 33.18,
+      "probability": 0.996
+    },
+    {
+      "word": "INTO",
+      "start": 33.18,
+      "end": 33.46,
+      "probability": 0.986
+    },
+    {
+      "word": "CLEAR",
+      "start": 33.46,
+      "end": 33.82,
+      "probability": 0.995
+    },
+    {
+      "word": "UNDERSTANDING.",
+      "start": 33.82,
+      "end": 34.54,
+      "probability": 0.998
+    },
+    {
+      "word": "THAT",
+      "start": 35.18,
+      "end": 35.36,
+      "probability": 0.994
+    },
+    {
+      "word": "IS",
+      "start": 35.36,
+      "end": 35.5,
+      "probability": 0.997
+    },
+    {
+      "word": "BACKPROPAGATION.",
+      "start": 35.5,
+      "end": 36.44,
+      "probability": 0.889
+    }
+  ]
+}
