@@ -1,0 +1,137 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "Realistic_Vision_V5.1_fp16-no-ema.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "vae-ft-mse-840000-ema-pruned.safetensors"
+    }
+  },
+  "3": {
+    "class_type": "ControlNetLoader",
+    "inputs": {
+      "control_net_name": "control_v11f1p_sd15_depth_fp16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "room_base_0000.png"
+    }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "room_depth_0000.png"
+    }
+  },
+  "6": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": ["4", 0],
+      "upscale_method": "lanczos",
+      "width": 544,
+      "height": 960,
+      "crop": "disabled"
+    }
+  },
+  "7": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": ["5", 0],
+      "upscale_method": "lanczos",
+      "width": 544,
+      "height": 960,
+      "crop": "disabled"
+    }
+  },
+  "8": {
+    "class_type": "VAEEncode",
+    "inputs": {
+      "pixels": ["6", 0],
+      "vae": ["2", 0]
+    }
+  },
+  "9": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "photorealistic architectural photography of a concrete parking garage mechanical riser room in winter, poured concrete upper wall with subtle form-tie holes, safety yellow painted horizontal dado stripe above dark charcoal lower wainscot, dark steel intake louver slats on left opening to bright white drifted snow and cold winter daylight outside, realistic sealed concrete floor, warm industrial ceiling lamp glow at top right, natural global illumination, empty clean center wall",
+      "clip": ["1", 1]
+    }
+  },
+  "10": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "pipes, red pipe, valve, pressure gauge, sprinkler, person, technician, worker, text, watermark, cartoon, low poly, blurry, distorted geometry, warped lines, oversaturated, neon",
+      "clip": ["1", 1]
+    }
+  },
+  "11": {
+    "class_type": "ControlNetApplyAdvanced",
+    "inputs": {
+      "positive": ["9", 0],
+      "negative": ["10", 0],
+      "control_net": ["3", 0],
+      "image": ["7", 0],
+      "strength": 0.85,
+      "start_percent": 0.0,
+      "end_percent": 0.95
+    }
+  },
+  "12": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["1", 0],
+      "positive": ["11", 0],
+      "negative": ["11", 1],
+      "latent_image": ["8", 0],
+      "seed": 42071,
+      "steps": 24,
+      "cfg": 6.5,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 0.54
+    }
+  },
+  "13": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["12", 0],
+      "vae": ["2", 0]
+    }
+  },
+  "14": {
+    "class_type": "UpscaleModelLoader",
+    "inputs": {
+      "model_name": "4x-UltraSharp.pth"
+    }
+  },
+  "15": {
+    "class_type": "ImageUpscaleWithModel",
+    "inputs": {
+      "upscale_model": ["14", 0],
+      "image": ["13", 0]
+    }
+  },
+  "16": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": ["15", 0],
+      "upscale_method": "lanczos",
+      "width": 1080,
+      "height": 1920,
+      "crop": "disabled"
+    }
+  },
+  "17": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": ["16", 0],
+      "filename_prefix": "motion_lab_backplate"
+    }
+  }
+}

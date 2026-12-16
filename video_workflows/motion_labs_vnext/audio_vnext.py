@@ -192,8 +192,9 @@ class Captions(Narration):
         self.starts = [page[0].start for page in pages]
 
 
-def align(story, work, model):
-    heard = transcribe(work / "voice.wav", FPS, model)
+def align(story, work, model, *, heard=None):
+    if heard is None:
+        heard = transcribe(work / "voice.wav", FPS, model)
     remaining = iter(heard)
     current = next(remaining, None)
     words, edits = [], []

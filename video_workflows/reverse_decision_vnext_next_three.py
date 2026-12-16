@@ -341,6 +341,8 @@ class Episode:
     notes: tuple[int, int, int]
     description: str
     motor: bool = False
+    review_frames: tuple[int, ...] = ()
+    cover_frame: int | None = None
 
 
 EPISODES = (
@@ -410,9 +412,12 @@ def render_episode(ep, output, review_only):
     timeline=Timeline(rewind=ep.rewind)
     sources=source_frames(ep,timeline)
     r=timeline.retry
-    marks=sorted({0,59,60,ep.rewind[0],269,270,287,300,r,r+DRAG,r+72,r+106,r+SWIPE,r+214,539})
+    cover_frame=ep.rewind[0] if ep.cover_frame is None else ep.cover_frame
+    marks={0,59,60,ep.rewind[0],269,270,287,300,r,r+DRAG,r+72,r+106,r+SWIPE,r+214,539,
+           cover_frame,*ep.review_frames}
     if ep.scene in (vacuum_scene,tape_scene):
-        marks=sorted(set(marks)|{r+28,r+34,r+40,r+52,r+82,r+94,r+114})
+        marks.update({r+28,r+34,r+40,r+52,r+82,r+94,r+114})
+    marks=sorted(marks)
     destination=output/ep.slug
     destination.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=destination) as temp:
@@ -444,12 +449,12 @@ def render_episode(ep, output, review_only):
         frames=(finish_ink(poses[sources[f]],f,timeline) for f in range(timeline.total))
         encode(movie,audio,frames,INKED_SIZE,EXPORT,FPS,scaling="lanczos")
         verify(movie,EXPORT,FPS,timeline.total)
-        cover=preview[marks.index(ep.rewind[0])].resize(EXPORT,SMOOTH)
+        cover=preview[marks.index(cover_frame)].resize(EXPORT,SMOOTH)
         cover.save(work/"cover.png")
         review_sheet(work/"contact-review.png",preview,marks)
         (work/"upload-notes.md").write_text(
             f"# {ep.title}\n\n{ep.description}\n\n#ReverseDecision #ComicAnimation #Shorts\n\n"
-            f"Cover frame {ep.rewind[0]}. Cat contact at frame {r+SWIPE}. "
+            f"Cover frame {cover_frame}. Cat contact at frame {r+SWIPE}. "
             "Original procedural score. Foley from SFX Kit by Wyzowl (CC0).\n\n"
             "18-second H.264 short at 1080 × 1920 and 30 fps with stereo AAC.\n",
             encoding="utf-8")

@@ -1,0 +1,80 @@
+{
+  "name": "motion-lab-chicago-ledge",
+  "fps": 30,
+  "duration": 15.3948,
+  "frame_count": 462,
+  "beats": [
+    {
+      "id": "crack",
+      "narration": "Your glass floor shatters. Why aren\u2019t you falling?",
+      "start_sec": 0.08,
+      "speech_end_sec": 1.88,
+      "end_sec": 2.01,
+      "start_frame": 2,
+      "end_frame": 60
+    },
+    {
+      "id": "witness",
+      "narration": "This happened 103 floors up at Chicago\u2019s Willis Tower.",
+      "start_sec": 2.01,
+      "speech_end_sec": 4.7,
+      "end_sec": 4.81,
+      "start_frame": 60,
+      "end_frame": 144
+    },
+    {
+      "id": "surface",
+      "narration": "The crack spread across a thin protective layer.",
+      "start_sec": 4.81,
+      "speech_end_sec": 6.68,
+      "end_sec": 6.76,
+      "start_frame": 144,
+      "end_frame": 203
+    },
+    {
+      "id": "floor",
+      "narration": "The thick glass beneath it stayed intact.",
+      "start_sec": 6.76,
+      "speech_end_sec": 8.36,
+      "end_sec": 8.45,
+      "start_frame": 203,
+      "end_frame": 253
+    },
+    {
+      "id": "walls",
+      "narration": "Three glass walls carry the floor.",
+      "start_sec": 8.45,
+      "speech_end_sec": 9.82,
+      "end_sec": 9.93,
+      "start_frame": 253,
+      "end_frame": 298
+    },
+    {
+      "id": "bolts",
+      "narration": "Follow the load through those steel bolts.",
+      "start_sec": 9.93,
+      "speech_end_sec": 11.5,
+      "end_sec": 11.63,
+      "start_frame": 298,
+      "end_frame": 349
+    },
+    {
+      "id": "ceiling",
+      "narration": "Up the walls, into two rails above the ceiling.",
+      "start_sec": 11.63,
+      "speech_end_sec": 13.52,
+      "end_sec": 13.62,
+      "start_frame": 349,
+      "end_frame": 409
+    },
+    {
+      "id": "payoff",
+      "narration": "From down here, it looks like you\u2019re floating.",
+      "start_sec": 13.62,
+      "speech_end_sec": 15.12,
+      "end_sec": 15.3948,
+      "start_frame": 409,
+      "end_frame": 462
+    }
+  ]
+}

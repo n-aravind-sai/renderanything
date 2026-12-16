@@ -105,10 +105,12 @@ def landscape(owner,m):
                 z = 8.1+j*3.3+rng.uniform(-2.8,8.9)
                 a,b,c = (x-13,y-1,0),(x+16,y+3,0),(x,y,z)
                 d = (x+3,y-side*10,z*.28)
-                ridge.face((a,d,c),m['far'])
-                ridge.face((d,b,c),m['rock'] if j == 0 else m['far'])
-                ridge.face((mix(a,c,.58),mix(d,c,.61),c),m['snow_light'])
-                ridge.face((mix(d,c,.61),mix(b,c,.52),c),m['snow'])
+                s0,s1,s2=mix(a,c,.58),mix(d,c,.61),mix(b,c,.52)
+                # A shared snowline gives every point on the slope exactly one surface.
+                ridge.face((a,d,s1,s0),m['far'])
+                ridge.face((d,b,s2,s1),m['rock'] if j == 0 else m['far'])
+                ridge.face((s0,s1,c),m['snow_light'])
+                ridge.face((s1,s2,c),m['snow'])
     ridge.object('Layered granite and snow ridgeline',owner)
     trees = Mesh()
     for i in range(133):
@@ -137,12 +139,8 @@ def landscape(owner,m):
 
 
 class Chair:
-    def __init__(self, name, owner, m):
+    def __init__(self, name, owner, m, grip_type=None):
         self.root = empty(name,owner)
-        self.jaw = empty('Moving jaw pivot',owner,self.root)
-        self.jaw.location = (.192,0,.115)
-        self.lever = empty('Grip operating lever',owner,self.root)
-        self.lever.location = (.18,0,.13)
         b = Mesh()
         b.rod((.13,0,-.115),(.21,0,-.80),.041,m['rail'],sides=14)
         b.rod((.21,0,-.80),(0,-.12,-2.14),.042,m['steel'],sides=14)
@@ -163,29 +161,38 @@ class Chair:
             box('Orange side panel',(x,.025,-2.892),(.084,.48,.256),m['orange'],owner,self.root,.040)
         for i in range(3):
             box('Seat stitching',(-.375+i*.375,.054,-2.943),(.006,.379,.004),m['rail'],owner,self.root,.001)
-        box('Fixed grip casting',(.145,0,.092),(.33,.206,.123),m['rail'],owner,self.root,.023)
-        box('Fixed jaw horizontal lip',(-.035,0,.014),(.094,.149,.095),m['rail'],owner,self.root,.014)
-        box('Fixed jaw cable seat',(.035,0,.071),(.101,.151,.063),m['steel'],owner,self.root,.015)
-        box('Moving jaw arm',(-.105,0,-.094),(.159,.16,.105),m['gold'],owner,self.jaw,.017)
-        box('Moving jaw cable seat',(-.150,0,-.177),(.112,.148,.063),m['gold'],owner,self.jaw,.016)
-        cylinder('Grip pivot pin',(.184,-.114,.114),(.184,.114,.114),.035,m['charcoal'],owner,self.root)
-        box('Lever arm',(.128,0,.061),(.254,.073,.052),m['gold'],owner,self.lever,.013)
-        cylinder('Operating roller',(.254,-.054,.062),(.254,.054,.062),.042,m['charcoal'],owner,self.lever,24,.004)
+        self.grip=grip_type(self.root,owner,m) if grip_type else None
+        if self.grip is None:
+            self.jaw = empty('Moving jaw pivot',owner,self.root)
+            self.jaw.location = (.192,0,.115)
+            self.lever = empty('Grip operating lever',owner,self.root)
+            self.lever.location = (.18,0,.13)
+            box('Fixed grip casting',(.145,0,.092),(.33,.206,.123),m['rail'],owner,self.root,.023)
+            box('Fixed jaw horizontal lip',(-.035,0,.014),(.094,.149,.095),m['rail'],owner,self.root,.014)
+            box('Fixed jaw cable seat',(.035,0,.071),(.101,.151,.063),m['steel'],owner,self.root,.015)
+            box('Moving jaw arm',(-.105,0,-.094),(.159,.16,.105),m['gold'],owner,self.jaw,.017)
+            box('Moving jaw cable seat',(-.150,0,-.177),(.112,.148,.063),m['gold'],owner,self.jaw,.016)
+            cylinder('Grip pivot pin',(.184,-.114,.114),(.184,.114,.114),.035,m['charcoal'],owner,self.root)
+            box('Lever arm',(.128,0,.061),(.254,.073,.052),m['gold'],owner,self.lever,.013)
+            cylinder('Operating roller',(.254,-.054,.062),(.254,.054,.062),.042,m['charcoal'],owner,self.lever,24,.004)
+            tube('Grip return coil',[(.27+i*.00213,.053*math.sin(i*.46),.078+.053*math.cos(i*.46))
+                 for i in range(85)],.007,m['gold'],owner,self.root)
         box('Conveyor contact plate',(.02,0,.203),(.24,.36,.039),m['steel'],owner,self.root,.008)
         for x in (-.246,.246):
             for y in (-.111,.111):
                 cylinder('Support roller',(x-.037,y,-.077),(x+.037,y,-.077),.071,m['rubber'],owner,self.root,24,.004)
                 cylinder('Roller hub',(x-.040,y,-.077),(x+.040,y,-.077),.032,m['steel'],owner,self.root,18)
-        tube('Grip return coil',[(.27+i*.00213,.053*math.sin(i*.46),.078+.053*math.cos(i*.46))
-             for i in range(85)],.007,m['gold'],owner,self.root)
 
     def apply(self,s):
         p,yaw=carrier(s)
         self.root.location=p
         self.root.rotation_euler.z=yaw
         opening=ease((s-ENTRY)/.52)*(1-ease((s-(CLAMP-.32))/.52))
-        self.jaw.rotation_euler.y=-.77*opening
-        self.lever.rotation_euler.y=.52*opening
+        if self.grip:
+            self.grip.set_open(opening)
+        else:
+            self.jaw.rotation_euler.y=-.77*opening
+            self.lever.rotation_euler.y=.52*opening
 
 
 def terminal(steel, housing, m):
@@ -227,7 +234,7 @@ def terminal(steel, housing, m):
 
 
 class ChairliftStage(Stage):
-    def __init__(self,plan):
+    def __init__(self,plan,grip_type=None):
         super().__init__(plan,(.52,.68,.84))
         terrain,structure,housing,rig=[group(v) for v in ('Snow landscape','Terminal frame','Removable canopy','Ropeway equipment')]
         self.m = m = palette()
@@ -269,9 +276,15 @@ class ChairliftStage(Stage):
                           self.near_rail if x>0 else m['rail'],rig)
                 if x>0:
                     self.near_rail_objects.append(rail)
-        for a,b in ((ENTRY-.03,ENTRY+.75),(CLAMP-.65,CLAMP+.3)):
-            tube('Grip operating cam rail', [origin(s,(.46,0,.295-.178*ease((s-a)/(b-a))))
-                   for s in section(a,b,.036)],.032,m['gold'],rig)
+        if grip_type:
+            for a,b in ((ENTRY-.29,ENTRY+.78),(CLAMP-.68,CLAMP+.30)):
+                tube('Operating rail above the lever roller',
+                     [origin(s,grip_type.cam_contact(ease((s-ENTRY)/.52)*
+                             (1-ease((s-(CLAMP-.32))/.52)))) for s in section(a,b,.023)],.024,m['rail'],rig)
+        else:
+            for a,b in ((ENTRY-.03,ENTRY+.75),(CLAMP-.65,CLAMP+.3)):
+                tube('Grip operating cam rail', [origin(s,(.46,0,.295-.178*ease((s-a)/(b-a))))
+                       for s in section(a,b,.036)],.032,m['gold'],rig)
         self.tires=[]
         for s in section(ENTRY+.10,CLAMP-.13,.345):
             (x,y,z),raw=carrier(s)
@@ -286,9 +299,9 @@ class ChairliftStage(Stage):
             cylinder('Conveyor axle support',center+ax*.080,center+ax*.34,.019,m['rail'],rig,sides=12)
             speed=.68+2.84*max(ease((ENTRY+2.45-s)/2.4),ease((s-(CLAMP-2.9))/2.88))
             self.tires.append((root,speed))
-        self.chair=Chair('Tracked orange chair',rig,m)
-        self.other=Chair('Following chair',rig,m)
-        self.third=Chair('Uphill line chair',rig,m)
+        self.chair=Chair('Tracked orange chair',rig,m,grip_type)
+        self.other=Chair('Following chair',rig,m,grip_type)
+        self.third=Chair('Uphill line chair',rig,m,grip_type)
         self.skis=[]
         for j in (-1,1):
             ski=empty('Skier prop anchor',rig)

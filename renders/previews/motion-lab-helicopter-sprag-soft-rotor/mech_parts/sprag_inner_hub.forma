@@ -1,0 +1,8 @@
+_shaft = cyl(0.19, 0.24, segs=36, axis=y) | bevel(outer_rim, 0.010)
+_key_slot = box(0.036, 0.28, 0.045, at=(0, 0, 0.19))
+_hub_slotted = _shaft | cut(_key_slot)
+_hub2 = _hub_slotted | cut(_key_slot | rot(0, 60, 0)) | cut(_key_slot | rot(0, 120, 0)) | cut(_key_slot | rot(0, 180, 0)) | cut(_key_slot | rot(0, 240, 0)) | cut(_key_slot | rot(0, 300, 0))
+inner_hub = _hub2 | mat("dark_iron", color=(0.28, 0.34, 0.42), metallic=0.78, roughness=0.36)
+_cap_ring = cyl(0.11, 0.04, segs=24, axis=y, at=(0, -0.143, 0))
+_cap_bore = cyl(0.055, 0.08, segs=18, axis=y, at=(0, -0.143, 0))
+inner_cap = _cap_ring | cut(_cap_bore) | mat("steel_splines", color=(0.75, 0.82, 0.90), metallic=0.85, roughness=0.25)

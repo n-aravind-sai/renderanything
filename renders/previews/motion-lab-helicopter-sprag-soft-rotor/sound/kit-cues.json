@@ -1,0 +1,86 @@
+[
+  {
+    "file": "renders/previews/motion-lab-helicopter-sprag-finalpace/sound/turbine_winddown.wav",
+    "sync_at": 0.08,
+    "gain_db": -10,
+    "seconds": 0.23333333333333334,
+    "start": 0.153333
+  },
+  {
+    "id": "digital-blip-clear",
+    "gain_db": -11,
+    "seconds": 0.6666666666666666,
+    "file": "sounds/digital/digital-blip-clear.wav",
+    "start": 0.655667
+  },
+  {
+    "file": "renders/previews/motion-lab-helicopter-sprag-finalpace/sound/rotor_chop.wav",
+    "sync_at": 0.1,
+    "gain_db": -12,
+    "seconds": 3.566666666666667,
+    "start": 3.466667
+  },
+  {
+    "id": "mechanical-lock-heavy",
+    "gain_db": -7,
+    "seconds": 6.066666666666666,
+    "file": "sounds/mechanical/mechanical-lock-heavy.wav",
+    "start": 5.735667
+  },
+  {
+    "id": "impact-heavy-hard",
+    "gain_db": -6,
+    "seconds": 8.766666666666667,
+    "file": "sounds/impacts/impact-heavy-hard.wav",
+    "start": 8.756667
+  },
+  {
+    "id": "mechanical-ratchet-light",
+    "gain_db": -6,
+    "seconds": 15.0,
+    "file": "sounds/mechanical/mechanical-ratchet-light.wav",
+    "start": 15.0
+  },
+  {
+    "id": "mechanical-latch-heavy",
+    "gain_db": -5,
+    "seconds": 19.0,
+    "file": "sounds/mechanical/mechanical-latch-heavy.wav",
+    "start": 18.922
+  },
+  {
+    "id": "whoosh-medium-soft",
+    "gain_db": -8,
+    "seconds": 20.666666666666668,
+    "file": "sounds/whooshes/whoosh-medium-soft.wav",
+    "start": 20.437667
+  },
+  {
+    "id": "impact-medium-hard",
+    "gain_db": -6,
+    "seconds": 25.8,
+    "file": "sounds/impacts/impact-medium-hard.wav",
+    "start": 25.79
+  },
+  {
+    "id": "move-spin",
+    "gain_db": -11,
+    "seconds": 26.933333333333334,
+    "file": "sounds/bounce-spin-zoom/move-spin.wav",
+    "start": 26.926333
+  },
+  {
+    "id": "impact-medium-soft",
+    "gain_db": -7,
+    "seconds": 29.066666666666666,
+    "file": "sounds/impacts/impact-medium-soft.wav",
+    "start": 29.053667
+  },
+  {
+    "id": "notification-success-soft",
+    "gain_db": -11,
+    "seconds": 29.633333333333333,
+    "file": "sounds/notifications/notification-success-soft.wav",
+    "start": 29.633333
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "name": "motion-lab-chicago-ledge",
+  "fps": 30,
+  "duration": 25.15138,
+  "frame_count": 755,
+  "beats": [
+    {
+      "id": "crack",
+      "narration": "Your glass floor shatters. Why aren\u2019t you falling?",
+      "start_sec": 0.11101,
+      "speech_end_sec": 2.60863,
+      "end_sec": 2.78902,
+      "start_frame": 3,
+      "end_frame": 84
+    },
+    {
+      "id": "witness",
+      "narration": "This happened 103 floors up at Chicago\u2019s Willis Tower.",
+      "start_sec": 2.78902,
+      "speech_end_sec": 6.52158,
+      "end_sec": 6.67422,
+      "start_frame": 84,
+      "end_frame": 200
+    },
+    {
+      "id": "surface",
+      "narration": "The crack spread across a thin protective layer.",
+      "start_sec": 6.67422,
+      "speech_end_sec": 9.26897,
+      "end_sec": 9.37998,
+      "start_frame": 200,
+      "end_frame": 281
+    },
+    {
+      "id": "floor",
+      "narration": "The thick glass beneath it stayed intact.",
+      "start_sec": 9.37998,
+      "speech_end_sec": 11.60009,
+      "end_sec": 12.10497,
+      "start_frame": 281,
+      "end_frame": 363
+    },
+    {
+      "id": "walls",
+      "narration": "Three glass walls carry the floor.",
+      "start_sec": 12.10497,
+      "speech_end_sec": 14.00595,
+      "end_sec": 14.57858,
+      "start_frame": 363,
+      "end_frame": 437
+    },
+    {
+      "id": "bolts",
+      "narration": "Follow the load through those steel bolts.",
+      "start_sec": 14.57858,
+      "speech_end_sec": 16.75706,
+      "end_sec": 16.93745,
+      "start_frame": 437,
+      "end_frame": 508
+    },
+    {
+      "id": "ceiling",
+      "narration": "Up the walls, into two rails above the ceiling.",
+      "start_sec": 16.93745,
+      "speech_end_sec": 19.55996,
+      "end_sec": 22.04871,
+      "start_frame": 508,
+      "end_frame": 661
+    },
+    {
+      "id": "payoff",
+      "narration": "From down here, it looks like you\u2019re floating.",
+      "start_sec": 22.04871,
+      "speech_end_sec": 24.13007,
+      "end_sec": 25.15138,
+      "start_frame": 661,
+      "end_frame": 755
+    }
+  ]
+}

@@ -77,7 +77,9 @@ def separate_mix(score, transient, voice, work, samples):
     combined = work / "three-track-mix.wav"
     # Speech keys a light reduction on Foley alone. Music has its own stronger
     # duck, and the original voice take has no dynamics processing here.
-    graph = ("[2:a]highpass=f=180,lowpass=f=4200[voicekey];"
+    # Keep the sidechain open for effects after the last spoken word.
+    graph = (f"[2:a]aresample={RATE},apad=whole_len={samples},atrim=end_sample={samples},"
+             "highpass=f=180,lowpass=f=4200[voicekey];"
              "[1:a][voicekey]sidechaincompress=threshold=0.065:ratio=1.45:attack=12:release=95[fx];"
              "[0:a][fx]amix=inputs=2:duration=first:normalize=0[out]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(speech_and_music), "-i", str(transient),

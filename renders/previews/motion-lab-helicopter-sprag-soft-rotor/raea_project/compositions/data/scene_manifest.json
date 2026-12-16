@@ -1,0 +1,84 @@
+{
+  "compositionId": "motion-lab-helicopter-sprag",
+  "width": 1080,
+  "height": 1920,
+  "audio": {
+    "hasMasterWav": true
+  },
+  "captions": {
+    "enabled": true,
+    "wordsPerCue": 4
+  },
+  "scene": {
+    "background": "#cbe4fa",
+    "fog": {
+      "color": "#d8ecfd",
+      "near": 56.0,
+      "far": 170.0
+    }
+  },
+  "lighting": {
+    "exposure": 1.18,
+    "skyColor": "#e7f4ff",
+    "groundColor": "#6d7d74",
+    "hemiIntensity": 1.18,
+    "ambientIntensity": 0.36,
+    "sunColor": "#fff8e8",
+    "sunIntensity": 2.4,
+    "sunPos": [
+      -9.0,
+      16.0,
+      11.0
+    ],
+    "rimColor": "#9ed3ff",
+    "rimIntensity": 0.9
+  },
+  "backdrop": {
+    "relPath": "comfy/alpine_sky_backdrop.png",
+    "mode": "cyclorama",
+    "radius": 88.0,
+    "height": 44.0
+  },
+  "groundTexture": {
+    "relPath": "comfy/alpine_helipad_ground_tile.png"
+  },
+  "terrain": {
+    "enabled": true,
+    "comfy_texture_id": "alpine_helipad_tex",
+    "repeat": [
+      24,
+      24
+    ]
+  },
+  "cameraKeyframes": [
+    {
+      "frame": 0,
+      "pos": [
+        0.0,
+        2.2,
+        6.2
+      ],
+      "target": [
+        0.0,
+        0.9,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "frame": 930,
+      "pos": [
+        1.8,
+        2.5,
+        5.2
+      ],
+      "target": [
+        0.0,
+        0.9,
+        0.0
+      ],
+      "fov": 40
+    }
+  ],
+  "assets": []
+}

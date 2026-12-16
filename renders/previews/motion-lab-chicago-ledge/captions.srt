@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:01,388
+Your glass floor shatters.
+
+2
+00:00:01,748 --> 00:00:02,748
+Why aren't you falling?
+
+3
+00:00:02,969 --> 00:00:04,634
+This happened 103 floors
+
+4
+00:00:04,634 --> 00:00:06,522
+up at Chicago's Willis Tower.
+
+5
+00:00:06,827 --> 00:00:07,827
+The crack spread across
+
+6
+00:00:07,798 --> 00:00:09,269
+a thin protective layer.
+
+7
+00:00:09,491 --> 00:00:10,546
+The thick glass beneath
+
+8
+00:00:10,546 --> 00:00:11,600
+it stayed intact.
+
+9
+00:00:12,230 --> 00:00:13,479
+Three glass walls carry
+
+10
+00:00:13,479 --> 00:00:14,479
+the floor.
+
+11
+00:00:14,731 --> 00:00:15,697
+Follow the load through
+
+12
+00:00:15,647 --> 00:00:16,757
+those steel bolts.
+
+13
+00:00:17,118 --> 00:00:18,084
+Up the walls into
+
+14
+00:00:18,034 --> 00:00:19,560
+two rails above the ceiling.
+
+15
+00:00:22,187 --> 00:00:23,187
+From down here it
+
+16
+00:00:23,159 --> 00:00:24,159
+looks like you're floating.

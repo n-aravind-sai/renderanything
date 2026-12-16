@@ -1,0 +1,91 @@
+1
+00:00:00,152 --> 00:00:01,397
+Your helicopter engine dies
+
+2
+00:00:01,397 --> 00:00:02,464
+mid-air, yet your blades
+
+3
+00:00:02,464 --> 00:00:03,631
+never stop.
+
+4
+00:00:03,657 --> 00:00:04,622
+Zero turbine power up
+
+5
+00:00:04,622 --> 00:00:05,841
+here should drop you fast.
+
+6
+00:00:05,867 --> 00:00:06,781
+Without a clutch, seized
+
+7
+00:00:06,781 --> 00:00:07,695
+gears act like a
+
+8
+00:00:07,695 --> 00:00:09,041
+brake, dragging rotor speed
+
+9
+00:00:09,041 --> 00:00:10,007
+down and stalling the
+
+10
+00:00:10,007 --> 00:00:11,003
+whole cabin.
+
+11
+00:00:11,029 --> 00:00:12,298
+So engineers wedge one-way
+
+12
+00:00:12,298 --> 00:00:14,178
+sprag clutches between both shafts.
+
+13
+00:00:14,279 --> 00:00:15,955
+Spinning forward, asymmetrical steel
+
+14
+00:00:15,955 --> 00:00:17,454
+cams wedge upright and lock.
+
+15
+00:00:17,581 --> 00:00:18,850
+The millisecond power drops,
+
+16
+00:00:18,978 --> 00:00:20,019
+those cams tip dead
+
+17
+00:00:20,019 --> 00:00:21,314
+flat, letting upward air
+
+18
+00:00:21,314 --> 00:00:22,686
+keep those blades gliding
+
+19
+00:00:22,686 --> 00:00:23,943
+safely down.
+
+20
+00:00:23,969 --> 00:00:25,264
+Watch this orange notch:
+
+21
+00:00:25,670 --> 00:00:27,321
+bolted gear stalls; sprag
+
+22
+00:00:27,321 --> 00:00:28,793
+glides, setting your cockpit
+
+23
+00:00:28,793 --> 00:00:30,698
+safely down on blades alone.

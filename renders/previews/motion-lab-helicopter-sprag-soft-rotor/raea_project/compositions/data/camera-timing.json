@@ -1,0 +1,98 @@
+{
+  "name": "motion-lab-helicopter-sprag",
+  "fps": 30,
+  "duration": 24.0958,
+  "frame_count": 723,
+  "beats": [
+    {
+      "id": "opening",
+      "narration": "Your helicopter engine dies mid-air, yet your blades never stop.",
+      "start_sec": 0.08,
+      "speech_end_sec": 2.54,
+      "end_sec": 2.71,
+      "start_frame": 2,
+      "end_frame": 81
+    },
+    {
+      "id": "witness",
+      "narration": "Zero turbine power up here should drop you fast.",
+      "start_sec": 2.71,
+      "speech_end_sec": 4.48,
+      "end_sec": 4.55,
+      "start_frame": 81,
+      "end_frame": 137
+    },
+    {
+      "id": "problem",
+      "narration": "Without a clutch, seized gears act like a brake,",
+      "start_sec": 4.55,
+      "speech_end_sec": 6.26,
+      "end_sec": 6.32,
+      "start_frame": 137,
+      "end_frame": 190
+    },
+    {
+      "id": "consequence",
+      "narration": "dragging rotor speed down and stalling the whole cabin.",
+      "start_sec": 6.32,
+      "speech_end_sec": 8.32,
+      "end_sec": 8.42,
+      "start_frame": 190,
+      "end_frame": 253
+    },
+    {
+      "id": "fix_clutch",
+      "narration": "So engineers wedge one-way sprag clutches between both shafts.",
+      "start_sec": 8.42,
+      "speech_end_sec": 11.0,
+      "end_sec": 11.04,
+      "start_frame": 253,
+      "end_frame": 331
+    },
+    {
+      "id": "fix_engaged",
+      "narration": "Spinning forward, asymmetrical steel cams wedge upright and lock.",
+      "start_sec": 11.04,
+      "speech_end_sec": 13.58,
+      "end_sec": 13.63,
+      "start_frame": 331,
+      "end_frame": 409
+    },
+    {
+      "id": "fix_overrun",
+      "narration": "The millisecond power drops, those cams tip dead flat,",
+      "start_sec": 13.63,
+      "speech_end_sec": 15.84,
+      "end_sec": 15.89,
+      "start_frame": 409,
+      "end_frame": 477
+    },
+    {
+      "id": "airflow",
+      "narration": "letting upward air keep those blades gliding safely down.",
+      "start_sec": 15.89,
+      "speech_end_sec": 18.36,
+      "end_sec": 18.43,
+      "start_frame": 477,
+      "end_frame": 553
+    },
+    {
+      "id": "matched_proof",
+      "narration": "Watch this orange notch: bolted gear stalls; sprag glides,",
+      "start_sec": 18.43,
+      "speech_end_sec": 21.56,
+      "end_sec": 21.61,
+      "start_frame": 553,
+      "end_frame": 648
+    },
+    {
+      "id": "payoff_loop",
+      "narration": "setting your cockpit safely down on blades alone.",
+      "start_sec": 21.61,
+      "speech_end_sec": 23.8,
+      "end_sec": 24.0958,
+      "start_frame": 648,
+      "end_frame": 723
+    }
+  ]
+}

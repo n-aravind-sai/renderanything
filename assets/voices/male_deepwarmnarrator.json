@@ -1,0 +1,16 @@
+{
+  "name": "male_deepwarmnarrator",
+  "base": "kokoro-v1.0.int8",
+  "blend": {
+    "am_onyx": 0.5,
+    "am_michael": 0.36,
+    "am_adam": 0.14
+  },
+  "recommended_speed": 1.09,
+  "eq_profile": "close-mic chest +3.5dB@145Hz, box-trim -2.5dB@360Hz, clarity +2.2dB@3.1kHz, de-ess -1.8dB@7.2kHz",
+  "shape": [
+    510,
+    1,
+    256
+  ]
+}

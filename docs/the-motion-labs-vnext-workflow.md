@@ -1,6 +1,6 @@
 # The Motion Labs vNext
 
-**Renderer reference.** vNext is the narration-timed renderer in [Pixel Cutaway](the-motion-lab-pixel-cutaway-workflow.md). Start with the [master production workflow](the-motion-lab-production-workflow.md) for story, direction, and review. Run new snapshots under `renders/previews/motion-labs-vnext`.
+**Renderer reference for existing cuts.** vNext is the narration-timed renderer in [Pixel Cutaway](the-motion-lab-pixel-cutaway-workflow.md). Use the cut's approved timing and the [master workflow](the-motion-lab-production-workflow.md) for approvals and review. The mode timings below document earlier production. Use the [Raea workflow](the-motion-lab-raea-production-workflow.md) for new episodes. Run vNext revision previews under `renders/previews/motion-labs-vnext`.
 
 ## Pick the format and lock the story
 
@@ -12,12 +12,12 @@ After idea approval, present the exact narration and on-screen actions for [sepa
 
 Record the dated trend evidence, bridge mode, and four concept scores using the [v4 concept rubric](the-motion-labs-implementation-blueprint-v4.md#5-trend-bridging--upload-priority-rubric). Give each gate 0–2.5 points and require at least 7/10 overall. A technical regression fixture can score zero for current interest. The workflow accepts the four scores and enforces their sum.
 
-Choose the mode when pitching the idea. Use Mode A when a credible choice puts something at stake and the reveal reverses what looked like an early win. Use Mode B when the mechanism creates a question on the first frame and a short visual demonstration can answer it. Give the opening question and visible payoff when explaining the choice.
+Choose the mode when pitching the idea. Use Mode A when a credible choice puts something at stake and the reveal reverses what looked like an early win. Use Mode B when the mechanism creates a question on the first frame and a short visual demonstration can answer it. Give the opening question and visible payoff when explaining the choice. Apply the [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks).
 
 | Format | Story order | Narration-driven runtime |
 | --- | --- | --- |
-| Mode A · six-beat story | Open on the unexpected action, establish the stakes, give the intuitive design an early win, escalate to the failure, reveal the mechanism, then prove the reversal and loop. | 50–62 seconds |
-| Mode B · direct cutaway | Start on the part doing something unexpected, establish the visible problem, reveal the cause and fix, then prove the outcome and loop. | 28–40 seconds |
+| Mode A · six-beat story | Open on the unexpected action, establish the stakes, give the intuitive design an early win, escalate to the failure, reveal the mechanism, then prove the reversal and loop. | ≤35.00 seconds |
+| Mode B · direct cutaway | Start on the part doing something unexpected, establish the visible problem, reveal the cause and fix, then prove the outcome and loop. | ≤35.00 seconds |
 | Long-form · landscape | Start on a cold open, develop the mechanism or chapters in sequence, and close on the demonstrated payoff. Plan the extra segments for 16:9. | Locked to the approved script and visual minimums |
 
 - **Mode A script lock.** Name who has something to lose and show what the intuitive design's early win changes, such as which design gets picked for the next test. Plant one visible clue that the cutaway will explain. Use the same conditions for the failure and the fix so the payoff shows what the changed mechanism did.

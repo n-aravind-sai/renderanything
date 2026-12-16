@@ -1,0 +1,58 @@
+[
+  {
+    "id": "bass-rumble-short",
+    "seconds": 0.13333333333333333,
+    "gain_db": -22,
+    "file": "sounds/booms-and-bass/bass-rumble-short.wav",
+    "start": 0.130333
+  },
+  {
+    "id": "impact-heavy-firm",
+    "seconds": 1.0,
+    "gain_db": -8,
+    "file": "sounds/impacts/impact-heavy-firm.wav",
+    "start": 0.989
+  },
+  {
+    "id": "bass-rumble-short",
+    "seconds": 6.266666666666667,
+    "gain_db": -22,
+    "file": "sounds/booms-and-bass/bass-rumble-short.wav",
+    "start": 6.263667
+  },
+  {
+    "id": "impact-heavy-firm",
+    "seconds": 7.266666666666667,
+    "gain_db": -8,
+    "file": "sounds/impacts/impact-heavy-firm.wav",
+    "start": 7.255667
+  },
+  {
+    "id": "foley-wood-touch",
+    "seconds": 14.366666666666667,
+    "gain_db": -7,
+    "file": "sounds/foley/foley-wood-touch.wav",
+    "start": 14.354667
+  },
+  {
+    "id": "foley-plastic-slide",
+    "seconds": 18.6,
+    "gain_db": -14,
+    "file": "sounds/foley/foley-plastic-slide.wav",
+    "start": 18.594
+  },
+  {
+    "id": "impact-light-firm",
+    "seconds": 20.8,
+    "gain_db": -7,
+    "file": "sounds/impacts/impact-light-firm.wav",
+    "start": 20.789
+  },
+  {
+    "id": "foley-wood-touch",
+    "seconds": 21.433333333333334,
+    "gain_db": -12,
+    "file": "sounds/foley/foley-wood-touch.wav",
+    "start": 21.421333
+  }
+]

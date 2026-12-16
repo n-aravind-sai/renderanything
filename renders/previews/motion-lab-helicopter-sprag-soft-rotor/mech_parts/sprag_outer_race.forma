@@ -1,0 +1,8 @@
+_outer = cyl(0.58, 0.24, segs=48, axis=y) | bevel(outer_rim, 0.015)
+_bore = cyl(0.45, 0.30, segs=48, axis=y)
+_flange = cyl(0.49, 0.04, segs=48, axis=y, at=(0,-0.11,0))
+outer_ring = _outer | cut(_bore) | cut(_flange) | mat("brushed_alloy", color=(0.84, 0.88, 0.93), metallic=0.82, roughness=0.28)
+orange_notch = box(0.11, 0.24, 0.20, at=(0, 0, 0.682)) | bevel(sharp, 0.012) | mat("signal_orange", color=(1.0, 0.48, 0.08), metallic=0.18, roughness=0.35)
+_tab = box(0.07, 0.22, 0.09) | bevel(sharp, 0.008)
+tab_a = _tab | move(0, 0, 0.628) | rot(0, 120, 0) | mat("alloy_tab", color=(0.78, 0.83, 0.89), metallic=0.80, roughness=0.30)
+tab_b = _tab | move(0, 0, 0.628) | rot(0, -120, 0) | mat("alloy_tab", color=(0.78, 0.83, 0.89), metallic=0.80, roughness=0.30)

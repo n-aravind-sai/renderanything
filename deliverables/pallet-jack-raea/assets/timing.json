@@ -1,0 +1,225 @@
+{
+  "starts": {
+    "opening": 0,
+    "problem": 89,
+    "consequence": 185,
+    "fix": 337,
+    "proof": 473,
+    "payoff": 670
+  },
+  "events": {
+    "open_hit": 30,
+    "control_hit": 218,
+    "roller_touch": 431,
+    "load_cross": 624,
+    "loop": 727
+  },
+  "frames": 755,
+  "pages": [
+    {
+      "start": 0,
+      "end": 13,
+      "text": "Why does"
+    },
+    {
+      "start": 13,
+      "end": 27,
+      "text": "this little"
+    },
+    {
+      "start": 27,
+      "end": 46,
+      "text": "board stop"
+    },
+    {
+      "start": 46,
+      "end": 60,
+      "text": "a whole"
+    },
+    {
+      "start": 60,
+      "end": 80,
+      "text": "pallet jack?"
+    },
+    {
+      "start": 89,
+      "end": 104,
+      "text": "That bottom"
+    },
+    {
+      "start": 104,
+      "end": 130,
+      "text": "board runs"
+    },
+    {
+      "start": 130,
+      "end": 151,
+      "text": "right across"
+    },
+    {
+      "start": 151,
+      "end": 167,
+      "text": "the fork\u2019s"
+    },
+    {
+      "start": 167,
+      "end": 178,
+      "text": "path."
+    },
+    {
+      "start": 185,
+      "end": 194,
+      "text": "Push a"
+    },
+    {
+      "start": 194,
+      "end": 212,
+      "text": "plain fork"
+    },
+    {
+      "start": 212,
+      "end": 227,
+      "text": "into it,"
+    },
+    {
+      "start": 227,
+      "end": 235,
+      "text": "and the"
+    },
+    {
+      "start": 235,
+      "end": 251,
+      "text": "tip catches."
+    },
+    {
+      "start": 271,
+      "end": 284,
+      "text": "The fork"
+    },
+    {
+      "start": 284,
+      "end": 301,
+      "text": "never gets"
+    },
+    {
+      "start": 301,
+      "end": 314,
+      "text": "under the"
+    },
+    {
+      "start": 314,
+      "end": 324,
+      "text": "load."
+    },
+    {
+      "start": 338,
+      "end": 349,
+      "text": "Now look"
+    },
+    {
+      "start": 349,
+      "end": 361,
+      "text": "under the"
+    },
+    {
+      "start": 361,
+      "end": 368,
+      "text": "tip."
+    },
+    {
+      "start": 382,
+      "end": 391,
+      "text": "The little"
+    },
+    {
+      "start": 391,
+      "end": 416,
+      "text": "entry roller"
+    },
+    {
+      "start": 416,
+      "end": 433,
+      "text": "meets the"
+    },
+    {
+      "start": 433,
+      "end": 449,
+      "text": "top corner"
+    },
+    {
+      "start": 449,
+      "end": 463,
+      "text": "first."
+    },
+    {
+      "start": 473,
+      "end": 487,
+      "text": "Watch the"
+    },
+    {
+      "start": 487,
+      "end": 507,
+      "text": "gold edge."
+    },
+    {
+      "start": 515,
+      "end": 531,
+      "text": "Same push."
+    },
+    {
+      "start": 546,
+      "end": 558,
+      "text": "The roller"
+    },
+    {
+      "start": 558,
+      "end": 575,
+      "text": "climbs the"
+    },
+    {
+      "start": 575,
+      "end": 592,
+      "text": "corner and"
+    },
+    {
+      "start": 592,
+      "end": 605,
+      "text": "lifts the"
+    },
+    {
+      "start": 605,
+      "end": 616,
+      "text": "fork."
+    },
+    {
+      "start": 628,
+      "end": 637,
+      "text": "The big"
+    },
+    {
+      "start": 637,
+      "end": 658,
+      "text": "wheel follows."
+    },
+    {
+      "start": 671,
+      "end": 682,
+      "text": "Now the"
+    },
+    {
+      "start": 682,
+      "end": 700,
+      "text": "forks are"
+    },
+    {
+      "start": 700,
+      "end": 710,
+      "text": "under the"
+    },
+    {
+      "start": 710,
+      "end": 720,
+      "text": "load."
+    }
+  ]
+}

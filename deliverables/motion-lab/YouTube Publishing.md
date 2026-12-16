@@ -451,36 +451,6 @@ How does a piston moving up and down turn a car’s wheels? Follow one gasoline 
 
 ## How Does an Electric Toothbrush Work?
 
-**Final master** [how-an-electric-toothbrush-works.mp4](how-an-electric-toothbrush-works.mp4) · 27.00 seconds · Cover frame **00:00.00** · [English captions](captions/how-an-electric-toothbrush-works.srt)
-
-**Description**
-
-The motor spins one way, so what makes the bristles reverse direction? Look inside one geared electric toothbrush to follow the battery, motor, and off-center pin that rocks the brush head.
-
-#ElectricToothbrush #Engineering #HowItWorks #Animation
-
-**Concept fit PASS.** The colored pin and open slot show how a drive that spins one way makes a brush head rock back and forth. The payoff shows the motion at the bristles.
-
-**Editorial score 85/100.** Hook 22 · Escalation 18 · Payoff 19 · Freshness 17 · Evidence 9. The repeated left-right motion sets up the contradiction, and the cutaway shows exactly where direction changes.
-
-**Sound credits** Kokoro af_heart narration and original synthesized toothbrush Foley. The toothbrush sound rises to 200% gain (+6 dB) in narration gaps. The decoded final scrub measures about −15 dBFS RMS with a −2.58 dBTP peak across the full AAC master.
-
-**Sources** [Slotted crank and fork toothbrush patent](https://patents.google.com/patent/EP0094490B1/en) · [Drive unit patent with geared oscillating examples](https://patents.google.com/patent/US20220265408A1/en)
-
-### Motor-sound revision
-
-[Revised master](how-an-electric-toothbrush-works-motor-sound.mp4) · 27.00 seconds · [English captions](captions/how-an-electric-toothbrush-works.srt)
-
-- **0.72–2.55 s.** A brief brush buzz begins at the power-button cue and fades out at the start of the push-in.
-- **2.55–6.97 s.** The zoom and battery-to-motor reveal carry narration with the motor buzz removed.
-- **6.97–8.03 s.** The buzz returns in the labeled motor close-up when the rotor starts moving.
-- **8.03–9.55 s.** Rotor motion and the buzz drop to quarter speed together.
-- **After 9.55 s.** A few short gear and scrub accents mark visible actions. Narration leads the explanation, and the sustained motor buzz ends with the motor shot.
-
-The revised AAC master measures −14.30 LUFS integrated and −1.92 dBTP.
-
-**Boosted audio mix** [27-second master](how-an-electric-toothbrush-works-motor-sound-boosted.mp4) · The motor buzz and short Foley cues are doubled (+6 dB). The picture and sound cue timing match the motor-sound revision. The master measures −14.60 LUFS integrated and −1.12 dBTP.
-
 ### Pixel Cutaway revision
 
 [Final master](how-an-electric-toothbrush-works-pixel-cutaway.mp4) · 24.27 seconds · Cover frame **00:00.00** · [English captions](captions/how-an-electric-toothbrush-works-pixel-cutaway.srt)
@@ -501,29 +471,10 @@ The motor spins in one direction. Why does the brush head rock back and forth? F
 
 ## How an Electric Toothbrush Turns Spin Into a Scrub
 
-**Earlier master** [Long-form video](how-an-electric-toothbrush-works-long-form.mp4) · 3:45 · 1920 × 1080 at 30 fps · [English captions](captions/how-an-electric-toothbrush-works-long-form.srt) · [Thumbnail](thumbnails/how-an-electric-toothbrush-works-long-form_thumb.jpg)
 
 **Format** Pixel Cutaway. The landscape layout keeps the drive beside the speed and angle diagrams. The centered-pin and offset comparisons use the same gear speed. The video labels their angles as modeled values.
 
 [Copy-ready description, chapter timestamps, editorial score, and credits](how-an-electric-toothbrush-works-long-form-publishing.md)
-
-### Framing and slow-motion revision
-
-**Earlier master** [Quarter-speed revision](how-an-electric-toothbrush-works-long-form-slow-motion.mp4) · 3:45 · 1920 × 1080 at 30 fps · [English captions](captions/how-an-electric-toothbrush-works-long-form.srt)
-
-The revised camera keeps both gears inside the stage during close-ups and transitions. Mechanism animation and motor and gear effects share one rate curve. Push-ins settle at quarter speed, and pullbacks restore regular playback. The delivery verified at −14.52 LUFS and −1.82 dBTP.
-
-### Eighth-speed close-up revision
-
-**Earlier export** Eighth-speed revision · 3:45 · 1920 × 1080 at 30 fps · [English captions](captions/how-an-electric-toothbrush-works-long-form.srt)
-
-Mechanism motion and its audio reach ⅛ speed in close-ups and return to 1× on pullbacks. The final AAC verified at −14.56 LUFS and −1.76 dBTP.
-
-### One-part reveal and bright-mark hold
-
-**Earlier master** [Focused-reveal revision](how-an-electric-toothbrush-works-long-form-focused-reveal.mp4) · 3:45 · 1920 × 1080 at 30 fps · [English captions](captions/how-an-electric-toothbrush-works-long-form.srt)
-
-The named component fills each close-up. The rotor stays stopped at 0:38.90–0:40.47 while the mark is called out, then returns to 1/10 speed with its sound. The full assembly appears at 2:25. The final AAC verified at −14.58 LUFS and −1.73 dBTP.
 
 ### Whole-brush X-ray and cumulative reveal
 
@@ -852,3 +803,16 @@ A single wet towel can shake a top-load washer during the spin cycle. The cutawa
 - Chairlift grip release and closure reframed from the opposite side. Skier legs track their corresponding skis through boarding.
 - Washer balance-ring fluid uses a distinct blue tint for clarity.
 - Both Shorts use outlined captions over the picture. The approved audio and caption timing carry through the revision.
+
+---
+
+## Why This Train's Roof Arm Drops Before Anything Hits It (`the-motion-lab`, Short #52)
+
+- **Title:** Why This Train's Roof Arm Drops Before Anything Hits It
+- **Format:** YouTube Shorts (`9:16`, `1080 × 1920`, `30 fps`, `31.40 s` / `941 frames`)
+- **Video File:** `C:\clipping\The motion lab\why-this-trains-roof-arm-drops-before-anything-hits-it.mp4`
+- **Cover PNG:** `C:\clipping\The motion lab\thumbnails\why-this-trains-roof-arm-drops-before-anything-hits-it.png`
+- **Captions SRT:** `C:\clipping\The motion lab\captions\why-this-trains-roof-arm-drops-before-anything-hits-it.srt`
+- **Source Project:** `renders/previews/motion-lab-pantograph-add/`
+- **Pinned Comment Draft:** Notice how the pressurized air channel runs directly inside the sacrificial carbon block rather than behind it — why do you think engineers put that sealed tube right under the wearing surface instead of mounting an electronic sensor on the arm?
+- **Verification:** `raea check` 0 errors (`-13.89 LUFS / -1.90 dBTP`), `ffprobe` / `ffmpeg` full decode exit 0 (`60,090,631` bytes, X-Ray macro zoom revision), `picture-review.json` recorded `pass`.

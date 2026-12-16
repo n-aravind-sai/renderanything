@@ -179,7 +179,7 @@ class Edit:
         return back
 
 
-def make_movie(edit,selected,size,output,mix=None):
+def make_movie(edit,selected,size,output,mix=None,*,software=False):
     cast=edit.cast(selected)
     width,height=size
     command=["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{width}x{height}","-r",str(FPS),"-i","-"]
@@ -187,9 +187,10 @@ def make_movie(edit,selected,size,output,mix=None):
         command.extend(("-i",str(mix),"-map","0:v:0","-map","1:a:0","-c:a","copy"))
     else:
         command.append("-an")
-    command.extend(("-vf",f"scale={width}:{height}:flags=lanczos:out_color_matrix=bt709,setsar=1",
-                    "-c:v","h264_nvenc","-gpu","0","-preset","p6","-tune","hq","-rc","vbr","-cq","17",
-                    "-b:v","0","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709",
+    encoder=("-c:v","libx264","-preset","fast","-crf","17","-threads","5") if software else (
+             "-c:v","h264_nvenc","-gpu","0","-preset","p6","-tune","hq","-rc","vbr","-cq","17","-b:v","0")
+    command.extend(("-vf",f"scale={width}:{height}:flags=lanczos:out_color_matrix=bt709,setsar=1",*encoder,
+                    "-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709",
                     "-color_trc","bt709","-movflags","+faststart",str(output)))
     with subprocess.Popen(command,stdin=subprocess.PIPE) as child:
         for k,i in enumerate(selected):
@@ -201,7 +202,7 @@ def make_movie(edit,selected,size,output,mix=None):
                 print(f"Composite {k}/{len(selected)}",flush=True)
         child.stdin.close()
         if child.wait():
-            raise RuntimeError("NVENC could not encode the Pilatus sequence.")
+            raise RuntimeError("FFmpeg could not encode the picture sequence.")
 
 
 def contact_sheet(edit,selected,output):

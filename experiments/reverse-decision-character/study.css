@@ -1,0 +1,44 @@
+:root{color-scheme:light;--ink:#31262b;--muted:#776554;--border:#cbb797;--cream:#fbf1dd;--red:#8e3d3b;font-family:Bahnschrift,"Segoe UI",sans-serif;color:var(--ink);background:#eadbc0;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0}
+button,input{font:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid #a94d43;outline-offset:3px}
+.workbench{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:clamp(15px,3.1vw,48px);max-width:1460px;min-height:100svh;margin:0 auto;padding:clamp(18px,3.45vw,52px)}
+.viewport{position:relative;min-height:max(555px,calc(100svh - 100px));overflow:hidden;border:1px solid #bdab8d;border-radius:3px;background:radial-gradient(ellipse at 45% 35%,#fff4db 0%,#f8e7c7 54%,#eedbb8 100%);isolation:isolate}
+.viewport::after{position:absolute;inset:13px;border:1px solid #bfa3826b;pointer-events:none;content:""}
+.stage{position:absolute;inset:0;touch-action:none;cursor:grab}
+.stage:active{cursor:grabbing}
+canvas{display:block;width:100%;height:100%}
+.stage-caption{pointer-events:none;position:absolute;bottom:23px;left:26px;right:26px;display:flex;justify-content:space-between;gap:13px;font-size:12px;letter-spacing:.02em;color:#745b4c}
+.touch-zoom{display:none}
+.controls{display:flex;flex-direction:column;align-self:center;gap:22px;max-width:345px;width:100%;padding-block:16px}
+.controls header{padding:0 0 20px;border-bottom:1px solid var(--border)}
+.channel{margin:0 0 8px;color:var(--red);font-size:14px;font-weight:650;letter-spacing:.035em}
+h1{margin:0;font-size:clamp(37px,5vw,66px);font-weight:650;line-height:.93;letter-spacing:-.056em}
+.group{display:flex;flex-direction:column;gap:9px}
+h2{margin:0 0 3px;font-size:15px;color:#594640;font-weight:650}
+.button-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+button{min-height:41px;padding:7px 10px;border:1px solid #bca988;border-radius:3px;background:#f5e8cf;color:var(--ink);cursor:pointer;font-size:14px;text-align:left}
+button:hover{background:#fff3da}
+button[aria-pressed="true"]{background:#fdf1d9;border-color:#a6604e;box-shadow:inset 3px 0 #a45347;font-weight:650}
+.play{display:flex;align-items:center;justify-content:space-between;margin-top:4px;padding-inline:13px;background:var(--red);color:#fff1d8;border-color:var(--red);font-weight:600}
+.play:hover{background:#773431}
+.play span{font-size:11px;margin-left:8px}
+.timeline{display:grid;grid-template-columns:1fr auto;gap:4px;margin-top:6px;font-size:12px;color:#674f43}
+.timeline output{font-variant-numeric:tabular-nums}
+input[type="range"]{grid-column:1/-1;width:100%;min-height:26px;margin:0;accent-color:var(--red)}
+.guides{display:flex;align-items:center;gap:8px;color:#57463e;font-size:14px;cursor:pointer}
+.guides input{width:17px;height:17px;margin:0;accent-color:var(--red)}
+.error{position:absolute;inset:42% 10% auto;padding:18px;color:#613a38;background:var(--cream);line-height:1.4}
+@media(max-width:870px){.workbench{grid-template-columns:minmax(0,1fr) 258px}.controls{gap:17px}}
+@media(max-width:660px){.workbench{grid-template-columns:minmax(0,1fr);padding:12px;gap:15px}.viewport{min-height:clamp(385px,56svh,620px)}.controls{max-width:none;align-self:auto;padding:0 4px 16px;gap:17px}.controls header{padding-bottom:13px}.wrap{display:none}.stage-caption{left:21px;right:21px;bottom:21px}h1{font-size:40px}}
+@media(pointer:coarse){.mouse-zoom{display:none}.touch-zoom{display:inline}}
+.motion-controls h1{font-size:clamp(39px,5.1vw,63px)}
+.motion-controls select{width:100%;padding:9px 12px;color:var(--ink);border:1px solid #bca988;border-radius:3px;background:#f9ecd3;font:inherit;font-size:15px}
+.motion-controls select:focus-visible{outline:3px solid #a94d43;outline-offset:3px}
+.motion-caption{position:absolute;top:30px;left:30px;display:flex;flex-direction:column;gap:3px;pointer-events:none;color:#654e42;font-size:12px}
+.motion-caption strong{color:var(--ink);font-size:17px}
+.camera-row{display:grid;grid-template-columns:1fr 1.45fr 1fr;gap:6px}
+.asset-links{display:flex;flex-direction:column;gap:10px;padding-top:12px;border-top:1px solid var(--border);font-size:13px}
+.asset-links a{color:#7c3937;text-underline-offset:3px}
+@media(max-width:660px){.motion-caption{top:23px;left:23px}.motion-caption strong{font-size:14px}}

@@ -1,0 +1,7 @@
+[
+  {"fail":66,"save":227,"clue":416,"follow":[[76,"foley-paper-slide"],[95,"reverse-whoosh-short-soft"],[367,"foley-paper-touch"]]},
+  {"fail":66,"save":230,"clue":399,"follow":[[57,"mechanical-latch-light"],[78,"impact-light-firm"],[90,"click-latch-soft"]]},
+  {"fail":72,"save":238,"clue":414,"follow":[[58,"mechanical-latch-light"],[95,"impact-light-hard"],[219,"impact-light-firm"],[280,"click-latch-firm"]]},
+  {"fail":65,"save":266,"clue":429,"follow":[[48,"data-tick"],[112,"data-tick"],[282,"mechanical-latch-heavy"]]},
+  {"fail":99,"save":219,"clue":422,"follow":[[71,"data-tick"],[89,"reverse-whoosh-short-strong"],[250,"notification-success-soft"],[450,"data-tick"]]}
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "seconds": 0.491,
+    "id": "click-tap-medium",
+    "gain_db": -3
+  },
+  {
+    "seconds": 0.891,
+    "id": "foley-fabric-slide",
+    "gain_db": -13
+  },
+  {
+    "seconds": 15.8086,
+    "id": "mechanical-latch-light",
+    "gain_db": -10
+  },
+  {
+    "seconds": 17.5574,
+    "id": "shimmer-short-soft",
+    "gain_db": -14
+  }
+]

@@ -1,0 +1,731 @@
+{
+  "schemaVersion": 1,
+  "sampleRate": 30,
+  "up": "Y",
+  "forward": "Z",
+  "actors": {
+    "hero": {
+      "model": "hero.glb",
+      "clips": "hero-clips.json",
+      "motions": [
+        {
+          "id": "idle",
+          "name": "Idle and blink",
+          "category": "Movement",
+          "duration": 3.2,
+          "loop": true,
+          "events": []
+        },
+        {
+          "id": "walk",
+          "name": "Walk",
+          "category": "Movement",
+          "duration": 1.24,
+          "loop": true,
+          "events": [
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "left"
+            },
+            {
+              "time": 0.62,
+              "event": "foot plant",
+              "limb": "right"
+            }
+          ],
+          "locomotion": {
+            "axis": "forward",
+            "speed": 0.896
+          }
+        },
+        {
+          "id": "run",
+          "name": "Run",
+          "category": "Movement",
+          "duration": 0.78,
+          "loop": true,
+          "events": [
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "left"
+            },
+            {
+              "time": 0.39,
+              "event": "foot plant",
+              "limb": "right"
+            }
+          ],
+          "locomotion": {
+            "axis": "forward",
+            "speed": 3.533
+          }
+        },
+        {
+          "id": "sneak",
+          "name": "Sneak",
+          "category": "Movement",
+          "duration": 1.65,
+          "loop": true,
+          "events": [
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "left"
+            },
+            {
+              "time": 0.825,
+              "event": "foot plant",
+              "limb": "right"
+            }
+          ],
+          "locomotion": {
+            "axis": "forward",
+            "speed": 0.459
+          }
+        },
+        {
+          "id": "backpedal",
+          "name": "Backpedal",
+          "category": "Movement",
+          "duration": 1.1,
+          "loop": true,
+          "events": [
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "left"
+            },
+            {
+              "time": 0.55,
+              "event": "foot plant",
+              "limb": "right"
+            }
+          ],
+          "locomotion": {
+            "axis": "back",
+            "speed": 0.823
+          }
+        },
+        {
+          "id": "side-step",
+          "name": "Side step",
+          "category": "Movement",
+          "duration": 1.34,
+          "loop": true,
+          "events": [
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "left"
+            },
+            {
+              "time": 0.67,
+              "event": "foot plant",
+              "limb": "right"
+            }
+          ],
+          "locomotion": {
+            "axis": "side",
+            "speed": 0.478
+          }
+        },
+        {
+          "id": "crouch",
+          "name": "Crouch and rise",
+          "category": "Movement",
+          "duration": 2.7,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "jump",
+          "name": "Jump and land",
+          "category": "Movement",
+          "duration": 1.62,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.5,
+              "event": "takeoff"
+            },
+            {
+              "time": 1.18,
+              "event": "landing"
+            }
+          ]
+        },
+        {
+          "id": "stumble",
+          "name": "Stumble and recover",
+          "category": "Movement",
+          "duration": 2.26,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.77,
+              "event": "recovering step",
+              "limb": "right"
+            }
+          ]
+        },
+        {
+          "id": "turn-left",
+          "name": "Turn left",
+          "category": "Movement",
+          "duration": 1.47,
+          "loop": false,
+          "events": [
+            {
+              "time": 1.12,
+              "event": "turning foot plant",
+              "limb": "left"
+            }
+          ]
+        },
+        {
+          "id": "turn-right",
+          "name": "Turn right",
+          "category": "Movement",
+          "duration": 1.47,
+          "loop": false,
+          "events": [
+            {
+              "time": 1.12,
+              "event": "turning foot plant",
+              "limb": "left"
+            }
+          ]
+        },
+        {
+          "id": "look-around",
+          "name": "Look around",
+          "category": "Acting",
+          "duration": 3.4,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "double-take",
+          "name": "Double take",
+          "category": "Acting",
+          "duration": 2.25,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "startle",
+          "name": "Startle",
+          "category": "Acting",
+          "duration": 1.78,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "nod",
+          "name": "Nod",
+          "category": "Acting",
+          "duration": 1.8,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "shake-head",
+          "name": "Shake head",
+          "category": "Acting",
+          "duration": 2.15,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "listen",
+          "name": "Listen closely",
+          "category": "Acting",
+          "duration": 2.96,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "wave",
+          "name": "Wave",
+          "category": "Acting",
+          "duration": 2.5,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "shield-eyes",
+          "name": "Shield eyes",
+          "category": "Acting",
+          "duration": 2.65,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "reach",
+          "name": "Reach and retract",
+          "category": "Props",
+          "duration": 2.08,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "point",
+          "name": "Point",
+          "category": "Props",
+          "duration": 2.34,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "push",
+          "name": "Two-hand push",
+          "category": "Props",
+          "duration": 2.38,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.64,
+              "event": "both hands set"
+            },
+            {
+              "time": 1.29,
+              "event": "push peak"
+            }
+          ]
+        },
+        {
+          "id": "pull",
+          "name": "Two-hand pull",
+          "category": "Props",
+          "duration": 2.53,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.73,
+              "event": "both hands grip"
+            },
+            {
+              "time": 1.34,
+              "event": "pull peak"
+            }
+          ]
+        },
+        {
+          "id": "watch-pickup",
+          "name": "Pick up the watch",
+          "category": "Props",
+          "duration": 3.8,
+          "loop": false,
+          "events": [
+            {
+              "time": 1.65,
+              "event": "pinch lock",
+              "limb": "right"
+            },
+            {
+              "time": 1.82,
+              "event": "lift off",
+              "limb": "right"
+            }
+          ],
+          "prop": "watch"
+        },
+        {
+          "id": "watch-hold",
+          "name": "Inspect the watch",
+          "category": "Props",
+          "duration": 2.75,
+          "loop": true,
+          "events": [],
+          "prop": "watch"
+        },
+        {
+          "id": "watch-put-down",
+          "name": "Set down the watch",
+          "category": "Props",
+          "duration": 3.8,
+          "loop": false,
+          "events": [
+            {
+              "time": 1.98,
+              "event": "watch meets surface"
+            },
+            {
+              "time": 2.15,
+              "event": "release",
+              "limb": "right"
+            }
+          ],
+          "prop": "watch"
+        }
+      ]
+    },
+    "cat": {
+      "model": "cat.glb",
+      "clips": "cat-clips.json",
+      "motions": [
+        {
+          "id": "idle",
+          "name": "Idle and blink",
+          "category": "Movement",
+          "duration": 3,
+          "loop": true,
+          "events": []
+        },
+        {
+          "id": "walk",
+          "name": "Walk",
+          "category": "Movement",
+          "duration": 1.09,
+          "loop": true,
+          "events": [
+            {
+              "time": 0.818,
+              "event": "foot plant",
+              "limb": "front-left"
+            },
+            {
+              "time": 0.273,
+              "event": "foot plant",
+              "limb": "front-right"
+            },
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "rear-left"
+            },
+            {
+              "time": 0.545,
+              "event": "foot plant",
+              "limb": "rear-right"
+            }
+          ],
+          "locomotion": {
+            "axis": "forward",
+            "speed": 0.701
+          }
+        },
+        {
+          "id": "trot",
+          "name": "Trot",
+          "category": "Movement",
+          "duration": 0.78,
+          "loop": true,
+          "events": [
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "front-left"
+            },
+            {
+              "time": 0.39,
+              "event": "foot plant",
+              "limb": "front-right"
+            },
+            {
+              "time": 0.39,
+              "event": "foot plant",
+              "limb": "rear-left"
+            },
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "rear-right"
+            }
+          ],
+          "locomotion": {
+            "axis": "forward",
+            "speed": 1.529
+          }
+        },
+        {
+          "id": "run",
+          "name": "Run",
+          "category": "Movement",
+          "duration": 0.7,
+          "loop": true,
+          "events": [
+            {
+              "time": 0.301,
+              "event": "foot plant",
+              "limb": "front-left"
+            },
+            {
+              "time": 0.182,
+              "event": "foot plant",
+              "limb": "front-right"
+            },
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "rear-left"
+            },
+            {
+              "time": 0.56,
+              "event": "foot plant",
+              "limb": "rear-right"
+            }
+          ],
+          "locomotion": {
+            "axis": "forward",
+            "speed": 2.891
+          }
+        },
+        {
+          "id": "stalk",
+          "name": "Low stalk",
+          "category": "Movement",
+          "duration": 1.58,
+          "loop": true,
+          "events": [
+            {
+              "time": 1.185,
+              "event": "foot plant",
+              "limb": "front-left"
+            },
+            {
+              "time": 0.395,
+              "event": "foot plant",
+              "limb": "front-right"
+            },
+            {
+              "time": 0,
+              "event": "foot plant",
+              "limb": "rear-left"
+            },
+            {
+              "time": 0.79,
+              "event": "foot plant",
+              "limb": "rear-right"
+            }
+          ],
+          "locomotion": {
+            "axis": "forward",
+            "speed": 0.353
+          }
+        },
+        {
+          "id": "sit",
+          "name": "Sit",
+          "category": "Movement",
+          "duration": 1.7,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "stand",
+          "name": "Stand from sitting",
+          "category": "Movement",
+          "duration": 1.55,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "crouch",
+          "name": "Crouch",
+          "category": "Movement",
+          "duration": 1.85,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "pounce",
+          "name": "Pounce",
+          "category": "Movement",
+          "duration": 1.75,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.56,
+              "event": "push off",
+              "limb": "rear paws"
+            },
+            {
+              "time": 1.19,
+              "event": "land",
+              "limb": "front paws"
+            }
+          ]
+        },
+        {
+          "id": "hop",
+          "name": "Hop and land",
+          "category": "Movement",
+          "duration": 1.55,
+          "loop": false,
+          "events": [
+            {
+              "time": 1.13,
+              "event": "land"
+            }
+          ]
+        },
+        {
+          "id": "lie-down",
+          "name": "Lie down",
+          "category": "Movement",
+          "duration": 2.25,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "wake",
+          "name": "Wake up and stand",
+          "category": "Movement",
+          "duration": 2.75,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "look",
+          "name": "Look left and right",
+          "category": "Acting",
+          "duration": 2.85,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "ear-twitch",
+          "name": "Ear twitch",
+          "category": "Acting",
+          "duration": 1.67,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "tail-flick",
+          "name": "Tail flick",
+          "category": "Acting",
+          "duration": 2.48,
+          "loop": true,
+          "events": []
+        },
+        {
+          "id": "sniff",
+          "name": "Sniff the ground",
+          "category": "Acting",
+          "duration": 2.76,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "startle",
+          "name": "Startled arch",
+          "category": "Acting",
+          "duration": 1.95,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "hiss",
+          "name": "Hiss",
+          "category": "Acting",
+          "duration": 2.18,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.74,
+              "event": "hiss"
+            }
+          ]
+        },
+        {
+          "id": "meow",
+          "name": "Meow",
+          "category": "Acting",
+          "duration": 1.9,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.79,
+              "event": "meow"
+            }
+          ]
+        },
+        {
+          "id": "yawn",
+          "name": "Yawn",
+          "category": "Acting",
+          "duration": 2.95,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "stretch",
+          "name": "Stretch",
+          "category": "Acting",
+          "duration": 3.02,
+          "loop": false,
+          "events": []
+        },
+        {
+          "id": "sleep",
+          "name": "Sleep and breathe",
+          "category": "Acting",
+          "duration": 3.25,
+          "loop": true,
+          "events": []
+        },
+        {
+          "id": "groom",
+          "name": "Groom front paw",
+          "category": "Acting",
+          "duration": 2.75,
+          "loop": true,
+          "events": []
+        },
+        {
+          "id": "paw-tap",
+          "name": "Paw tap",
+          "category": "Props",
+          "duration": 1.82,
+          "loop": false,
+          "events": [
+            {
+              "time": 1,
+              "event": "paw contact",
+              "limb": "front-left"
+            }
+          ]
+        },
+        {
+          "id": "swat",
+          "name": "Paw swat",
+          "category": "Props",
+          "duration": 1.78,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.89,
+              "event": "swat contact",
+              "limb": "front-left"
+            }
+          ]
+        },
+        {
+          "id": "scratch",
+          "name": "Scratch",
+          "category": "Props",
+          "duration": 2.38,
+          "loop": false,
+          "events": [
+            {
+              "time": 0.9,
+              "event": "scrape 1"
+            },
+            {
+              "time": 1.5,
+              "event": "scrape 2"
+            },
+            {
+              "time": 2.05,
+              "event": "scrape 3"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # The Motion Labs · Pixel Cutaway
 
-**Visual direction for Pixel Cutaway episodes.** The [3D production workflow](the-motion-lab-3d-production-workflow.md) is the default for new episodes. For Pixel Cutaway work, follow the [master production workflow](the-motion-lab-production-workflow.md) for approval, narration timing, character direction, and review. Use [Pixel Cutaway art direction](the-motion-labs-vnext-workflow.md#direct-the-pixel-art) for native pixel art, real-world materials, lighting, and settings. The vNext renderer runs through the Pixel Cutaway entry point. Use the [previous Pixel Cutaway guide](the-motion-lab-pixel-cutaway-legacy.md) or the [older test-and-replay workflow](the-motion-lab-master.md) to resume earlier cuts on their original production paths.
+**Visual direction for existing Pixel Cutaway episodes.** Use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) for new Motion LAB video production after script lock. For Pixel Cutaway work, follow the [master workflow](the-motion-lab-production-workflow.md) for approvals and review and use the approved cut's timing. The mode timings below were used with this renderer. Use [Pixel Cutaway art direction](the-motion-labs-vnext-workflow.md#direct-the-pixel-art) for native pixel art, materials, lighting, and settings. Use the [previous Pixel Cutaway guide](the-motion-lab-pixel-cutaway-legacy.md) or the [older test-and-replay workflow](the-motion-lab-master.md) to resume earlier cuts on their original production paths.
 
 ## Choose the hook before animating
 
@@ -12,10 +12,10 @@ Compare opening shots around the same payoff. For Mode A, start mid-action with 
 
 | Format | Beat order | Runtime |
 | --- | --- | --- |
-| **Mode A · six-beat story** | Unexpected action → stakes → intuitive design fails → crisis → X-ray mechanism → payoff and loop | **50–62 s** |
-| **Mode B · direct cutaway** | Frame-one paradox or failure → why it happens → X-ray fix → real-world payoff and loop | **28–40 s** |
+| **Mode A · six-beat story** | Unexpected action → stakes → intuitive design fails → crisis → X-ray mechanism → payoff and loop | **≤35.00 s** |
+| **Mode B · direct cutaway** | Frame-one paradox or failure → why it happens → X-ray fix → real-world payoff and loop | **≤35.00 s** |
 
-Choose the Short format [from the idea at pitch stage](the-motion-labs-vnext-workflow.md#pick-the-format-and-lock-the-story). Plan Mode A around the blueprint's approximate boundaries of 0, 4, 12, 24, 36, and 52 seconds. Lock actual beat lengths to the voice and proof. For 16:9, plan the chapters and landscape scenes to the approved script.
+Choose the Short format [from the idea at pitch stage](the-motion-labs-vnext-workflow.md#pick-the-format-and-lock-the-story). Lock the beat lengths to the voice and proof within the [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks). For 16:9, plan the chapters and landscape scenes to the approved script.
 
 For each shot, record what moves, what the viewer should notice, and which frame shows the contact or consequence. Use the [drawing and motion methods](the-motion-labs-vnext-workflow.md#plan-drawing-and-motion-by-shot) to choose how to stage character acting, trace a path, or reveal a mechanism. Review a short muted preview at phone size before rendering the full episode.
 
@@ -44,7 +44,7 @@ Review frame 0, frame 15, frame 95, beat midpoints, SFX contacts, and the last f
 
 For approved delivery, record the title, description, hashtags, cover frame, captions, sources, sound credits, and version in the publishing handoff. Keep technical tests in the preview folder. Publish only when requested.
 
-Use the attachment's initial targets of 72% Stayed to Watch, 92% average percentage viewed on 55-second Shorts, 100% on 35-second Shorts, and 2.5% likes per view as hypotheses to test. Record the actual analytics alongside run time, release date, and delivery version. [Blueprint tracker](the-motion-labs-implementation-blueprint-v4.md#7-long-form-1-compilation--10-video-validation-tracker)
+Record the actual analytics alongside runtime, release date, and delivery version. Compare Shorts at equal time since release. [Performance review](the-motion-lab-production-workflow.md#5-review-shorts-performance)
 
 ### Editorial virality score
 

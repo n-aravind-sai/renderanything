@@ -1,0 +1,49 @@
+{
+  "source_take": "motion-lab-helicopter-sprag-landing/voice.wav",
+  "approved_reference": "motion-lab-helicopter-sprag-paced",
+  "relative_tempo": 1.05,
+  "source_tempo": 0.7875000000000001,
+  "voice_preset": {
+    "engine": "kokoro",
+    "name": "motionlab_bru",
+    "speed": 1.22,
+    "continuous": true,
+    "continuous_split_hook": false,
+    "eq": "crisp",
+    "lang": "en-us",
+    "lead_silence_sec": 0.08,
+    "tail_pad_sec": 0.14,
+    "tighten": {
+      "gap_sec": 0.11,
+      "tail_sec": 0.06,
+      "min_run_sec": 0.22
+    },
+    "whisper_model": "small.en",
+    "whisper_local_only": true
+  },
+  "breathing_room": [
+    {
+      "before": "fix_clutch",
+      "source_seconds": 8.45,
+      "seconds": 0.20952380952380953
+    },
+    {
+      "before": "matched_proof",
+      "source_seconds": 18.44,
+      "seconds": 0.26666666666666666
+    }
+  ],
+  "frame_count": 931,
+  "fps": 30,
+  "duration_seconds": 31.033333333333335,
+  "timed_words": 90,
+  "audio_channels": 2,
+  "sample_rate": 48000,
+  "integrated_lufs": -14.4,
+  "true_peak_dbtp": -2.0,
+  "touchdown_frame": 872,
+  "seam_delta_samples": [
+    5,
+    5
+  ]
+}

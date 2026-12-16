@@ -1,0 +1,4 @@
+# Keep exact job bytes for the input fingerprints used by the production gates.
+/renders/previews/motion-lab-*/job.json -text
+/renders/previews/motion-lab-*/raea_project/** -text
+/assets/voices/*.npy binary

@@ -8,13 +8,36 @@ node_modules/
 *.log
 *.tmp
 *.blend[0-9]
+video_workflows/reverse_decision_raea/.cache/
 
-# Local production runs. The first commit explicitly tracks approved fixtures,
-# editable source, and review artifacts from these runs.
-/renders/
+# Keep generated runs private to this workstation. Show new Motion LAB source
+# files to Git without admitting video, staging trees, logs or approval tokens.
+/renders/*
+!/renders/previews/
+/renders/previews/*
+!/renders/previews/motion-lab-*/
+/renders/previews/motion-lab-*/*
+!/renders/previews/motion-lab-*/job.json
+!/renders/previews/motion-lab-*/*.tsx
+!/renders/previews/motion-lab-*/*.ts
+!/renders/previews/motion-lab-*/*.mjs
+!/renders/previews/motion-lab-*/*.js
+!/renders/previews/motion-lab-*/*.py
+!/renders/previews/motion-lab-*/timing.json
+!/renders/previews/motion-lab-*/words.json
+!/renders/previews/motion-lab-*/captions.srt
+!/renders/previews/motion-lab-*/publishing-entry.md
+!/renders/previews/motion-lab-*/mech_parts/
+/renders/previews/motion-lab-*/mech_parts/*
+!/renders/previews/motion-lab-*/mech_parts/*.forma
+!/renders/previews/motion-lab-*/mech_parts/*.glb
+
+# Rebuildable and licensed model packs stay local.
 /assets/models/
 
 # Research checkouts. The production dependencies are pinned in .gitmodules.
+/comfyui/
+/glsl-studies/
 /anatomy/
 /anime/
 /concat/

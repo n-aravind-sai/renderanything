@@ -43,6 +43,9 @@ def env_for(port):
 
 @contextmanager
 def blender_session(arm, run_dir):
+    sys.path.insert(0, str(ROOT / 'video_workflows/motion_labs_3d'))
+    from gpu_guard import gpu_slot, watch_gpu
+
     with socket.socket() as host:
         host.bind(('127.0.0.1', 0))
         port = host.getsockname()[1]
@@ -50,7 +53,10 @@ def blender_session(arm, run_dir):
     common = ('import sys; sys.path[:0] = ' + repr(list(map(str, (HERE, ROOT / 'video_workflows', ADDONS)))))
     base = [str(BLENDER), '--background', '--factory-startup', '--gpu-backend', 'vulkan',
             '--debug-gpu-backend-no-fallback', '--gpu-device', '10de/28a1/0',
-            '--gpu-device-no-fallback', str(run_dir / 'input.blend')]
+            '--gpu-device-no-fallback']
+    input_scene = run_dir / 'input.blend'
+    if input_scene.is_file():
+        base.append(str(input_scene))
     if arm == 'ultra':
         launch = ['--python-expr', common + '; from blender_mcp import _axsock; '
                                             f'_axsock.serve_forever("127.0.0.1", {port})']
@@ -58,23 +64,24 @@ def blender_session(arm, run_dir):
         launch = ['--python-expr', common, '--python', str(CLI_SRC / 'blender_cli/_bootstrap.py'),
                   '--', '--addon-dir', str(VENDOR / 'addon'), '--host', '127.0.0.1', '--port', str(port)]
 
-    start = time.perf_counter()
-    with (run_dir / 'blender.log').open('w', encoding='utf-8') as log:
+    with gpu_slot() as sample, (run_dir / 'blender.log').open('w', encoding='utf-8') as log:
+        start = time.perf_counter()
         proc = subprocess.Popen(base + launch, env=env, stdout=log, stderr=subprocess.STDOUT)
-        try:
-            while proc.poll() is None and time.perf_counter() - start < 25:
-                try:
-                    with socket.create_connection(('127.0.0.1', port), timeout=.3):
-                        break
-                except OSError:
-                    time.sleep(.10)
-            else:
-                raise RuntimeError(f'{arm} Blender bridge could not start. See {log.name}.')
-            yield env, time.perf_counter() - start
-        finally:
-            if proc.poll() is None:
-                proc.terminate()
-                proc.wait(timeout=10)
+        with watch_gpu(proc, run_dir, sample):
+            try:
+                while proc.poll() is None and time.perf_counter() - start < 25:
+                    try:
+                        with socket.create_connection(('127.0.0.1', port), timeout=.3):
+                            break
+                    except OSError:
+                        time.sleep(.10)
+                else:
+                    raise RuntimeError(f'{arm} Blender bridge could not start. See {log.name}.')
+                yield env, time.perf_counter() - start
+            finally:
+                if proc.poll() is None:
+                    proc.terminate()
+                    proc.wait(timeout=10)
 
 
 async def ultra_calls(env, folder):

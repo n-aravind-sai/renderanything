@@ -1,0 +1,632 @@
+[
+  {
+    "text": "Your",
+    "start": 0.15238,
+    "end": 0.24127,
+    "start_frame": 5,
+    "end_frame": 7
+  },
+  {
+    "text": "helicopter",
+    "start": 0.24127,
+    "end": 0.7619,
+    "start_frame": 7,
+    "end_frame": 23
+  },
+  {
+    "text": "engine",
+    "start": 0.7619,
+    "end": 0.96508,
+    "start_frame": 23,
+    "end_frame": 29
+  },
+  {
+    "text": "dies",
+    "start": 0.96508,
+    "end": 1.39683,
+    "start_frame": 29,
+    "end_frame": 42
+  },
+  {
+    "text": "mid-air,",
+    "start": 1.39683,
+    "end": 1.82857,
+    "start_frame": 42,
+    "end_frame": 55
+  },
+  {
+    "text": "yet",
+    "start": 1.95555,
+    "end": 2.03174,
+    "start_frame": 59,
+    "end_frame": 61
+  },
+  {
+    "text": "your",
+    "start": 2.03174,
+    "end": 2.20952,
+    "start_frame": 61,
+    "end_frame": 66
+  },
+  {
+    "text": "blades",
+    "start": 2.20952,
+    "end": 2.4635,
+    "start_frame": 66,
+    "end_frame": 74
+  },
+  {
+    "text": "never",
+    "start": 2.4635,
+    "end": 2.81905,
+    "start_frame": 74,
+    "end_frame": 85
+  },
+  {
+    "text": "stop.",
+    "start": 2.81905,
+    "end": 3.2254,
+    "start_frame": 85,
+    "end_frame": 97
+  },
+  {
+    "text": "Zero",
+    "start": 3.65714,
+    "end": 3.70793,
+    "start_frame": 110,
+    "end_frame": 111
+  },
+  {
+    "text": "turbine",
+    "start": 3.68254,
+    "end": 4.0635,
+    "start_frame": 110,
+    "end_frame": 122
+  },
+  {
+    "text": "power",
+    "start": 4.0635,
+    "end": 4.39365,
+    "start_frame": 122,
+    "end_frame": 132
+  },
+  {
+    "text": "up",
+    "start": 4.39365,
+    "end": 4.62222,
+    "start_frame": 132,
+    "end_frame": 139
+  },
+  {
+    "text": "here",
+    "start": 4.62222,
+    "end": 4.7746,
+    "start_frame": 139,
+    "end_frame": 143
+  },
+  {
+    "text": "should",
+    "start": 4.7746,
+    "end": 4.95238,
+    "start_frame": 143,
+    "end_frame": 149
+  },
+  {
+    "text": "drop",
+    "start": 4.95238,
+    "end": 5.18095,
+    "start_frame": 149,
+    "end_frame": 155
+  },
+  {
+    "text": "you",
+    "start": 5.18095,
+    "end": 5.35873,
+    "start_frame": 155,
+    "end_frame": 161
+  },
+  {
+    "text": "fast.",
+    "start": 5.35873,
+    "end": 5.68889,
+    "start_frame": 161,
+    "end_frame": 171
+  },
+  {
+    "text": "Without",
+    "start": 5.86667,
+    "end": 6.01905,
+    "start_frame": 176,
+    "end_frame": 181
+  },
+  {
+    "text": "a",
+    "start": 6.01905,
+    "end": 6.24762,
+    "start_frame": 181,
+    "end_frame": 187
+  },
+  {
+    "text": "clutch,",
+    "start": 6.24762,
+    "end": 6.4254,
+    "start_frame": 187,
+    "end_frame": 193
+  },
+  {
+    "text": "seized",
+    "start": 6.70476,
+    "end": 6.78095,
+    "start_frame": 201,
+    "end_frame": 203
+  },
+  {
+    "text": "gears",
+    "start": 6.78095,
+    "end": 7.08571,
+    "start_frame": 203,
+    "end_frame": 213
+  },
+  {
+    "text": "act",
+    "start": 7.08571,
+    "end": 7.33969,
+    "start_frame": 213,
+    "end_frame": 220
+  },
+  {
+    "text": "like",
+    "start": 7.33969,
+    "end": 7.54286,
+    "start_frame": 220,
+    "end_frame": 226
+  },
+  {
+    "text": "a",
+    "start": 7.54286,
+    "end": 7.69524,
+    "start_frame": 226,
+    "end_frame": 231
+  },
+  {
+    "text": "brake,",
+    "start": 7.69524,
+    "end": 7.94921,
+    "start_frame": 231,
+    "end_frame": 238
+  },
+  {
+    "text": "dragging",
+    "start": 8.10159,
+    "end": 8.43174,
+    "start_frame": 243,
+    "end_frame": 253
+  },
+  {
+    "text": "rotor",
+    "start": 8.43174,
+    "end": 8.68571,
+    "start_frame": 253,
+    "end_frame": 261
+  },
+  {
+    "text": "speed",
+    "start": 8.68571,
+    "end": 9.04127,
+    "start_frame": 261,
+    "end_frame": 271
+  },
+  {
+    "text": "down",
+    "start": 9.04127,
+    "end": 9.32064,
+    "start_frame": 271,
+    "end_frame": 280
+  },
+  {
+    "text": "and",
+    "start": 9.32064,
+    "end": 9.47302,
+    "start_frame": 280,
+    "end_frame": 284
+  },
+  {
+    "text": "stalling",
+    "start": 9.47302,
+    "end": 9.80317,
+    "start_frame": 284,
+    "end_frame": 294
+  },
+  {
+    "text": "the",
+    "start": 9.80317,
+    "end": 10.00635,
+    "start_frame": 294,
+    "end_frame": 300
+  },
+  {
+    "text": "whole",
+    "start": 10.00635,
+    "end": 10.20952,
+    "start_frame": 300,
+    "end_frame": 306
+  },
+  {
+    "text": "cabin.",
+    "start": 10.20952,
+    "end": 10.56508,
+    "start_frame": 306,
+    "end_frame": 317
+  },
+  {
+    "text": "So",
+    "start": 11.02857,
+    "end": 11.13016,
+    "start_frame": 331,
+    "end_frame": 334
+  },
+  {
+    "text": "engineers",
+    "start": 11.13016,
+    "end": 11.43492,
+    "start_frame": 334,
+    "end_frame": 343
+  },
+  {
+    "text": "wedge",
+    "start": 11.43492,
+    "end": 11.84127,
+    "start_frame": 343,
+    "end_frame": 355
+  },
+  {
+    "text": "one-way",
+    "start": 11.84127,
+    "end": 12.29841,
+    "start_frame": 355,
+    "end_frame": 369
+  },
+  {
+    "text": "sprag",
+    "start": 12.29841,
+    "end": 12.65397,
+    "start_frame": 369,
+    "end_frame": 380
+  },
+  {
+    "text": "clutches",
+    "start": 12.65397,
+    "end": 13.03492,
+    "start_frame": 380,
+    "end_frame": 391
+  },
+  {
+    "text": "between",
+    "start": 13.03492,
+    "end": 13.33969,
+    "start_frame": 391,
+    "end_frame": 400
+  },
+  {
+    "text": "both",
+    "start": 13.33969,
+    "end": 13.59365,
+    "start_frame": 400,
+    "end_frame": 408
+  },
+  {
+    "text": "shafts.",
+    "start": 13.59365,
+    "end": 14.17778,
+    "start_frame": 408,
+    "end_frame": 425
+  },
+  {
+    "text": "Spinning",
+    "start": 14.27936,
+    "end": 14.53333,
+    "start_frame": 428,
+    "end_frame": 436
+  },
+  {
+    "text": "forward,",
+    "start": 14.53333,
+    "end": 14.88889,
+    "start_frame": 436,
+    "end_frame": 447
+  },
+  {
+    "text": "asymmetrical",
+    "start": 15.14286,
+    "end": 15.65079,
+    "start_frame": 454,
+    "end_frame": 470
+  },
+  {
+    "text": "steel",
+    "start": 15.65079,
+    "end": 15.95555,
+    "start_frame": 470,
+    "end_frame": 479
+  },
+  {
+    "text": "cams",
+    "start": 15.95555,
+    "end": 16.31111,
+    "start_frame": 479,
+    "end_frame": 489
+  },
+  {
+    "text": "wedge",
+    "start": 16.31111,
+    "end": 16.64127,
+    "start_frame": 489,
+    "end_frame": 499
+  },
+  {
+    "text": "upright",
+    "start": 16.64127,
+    "end": 16.97143,
+    "start_frame": 499,
+    "end_frame": 509
+  },
+  {
+    "text": "and",
+    "start": 16.97143,
+    "end": 17.2254,
+    "start_frame": 509,
+    "end_frame": 517
+  },
+  {
+    "text": "lock.",
+    "start": 17.2254,
+    "end": 17.45397,
+    "start_frame": 517,
+    "end_frame": 524
+  },
+  {
+    "text": "The",
+    "start": 17.58095,
+    "end": 17.65714,
+    "start_frame": 527,
+    "end_frame": 530
+  },
+  {
+    "text": "millisecond",
+    "start": 17.65714,
+    "end": 18.13969,
+    "start_frame": 530,
+    "end_frame": 544
+  },
+  {
+    "text": "power",
+    "start": 18.13969,
+    "end": 18.46984,
+    "start_frame": 544,
+    "end_frame": 554
+  },
+  {
+    "text": "drops,",
+    "start": 18.46984,
+    "end": 18.8,
+    "start_frame": 554,
+    "end_frame": 564
+  },
+  {
+    "text": "those",
+    "start": 18.97778,
+    "end": 19.10476,
+    "start_frame": 569,
+    "end_frame": 573
+  },
+  {
+    "text": "cams",
+    "start": 19.10476,
+    "end": 19.46031,
+    "start_frame": 573,
+    "end_frame": 584
+  },
+  {
+    "text": "tip",
+    "start": 19.46031,
+    "end": 19.68889,
+    "start_frame": 584,
+    "end_frame": 591
+  },
+  {
+    "text": "dead",
+    "start": 19.68889,
+    "end": 20.01905,
+    "start_frame": 591,
+    "end_frame": 601
+  },
+  {
+    "text": "flat,",
+    "start": 20.01905,
+    "end": 20.32381,
+    "start_frame": 601,
+    "end_frame": 610
+  },
+  {
+    "text": "letting",
+    "start": 20.45079,
+    "end": 20.67936,
+    "start_frame": 614,
+    "end_frame": 620
+  },
+  {
+    "text": "upward",
+    "start": 20.67936,
+    "end": 21.06031,
+    "start_frame": 620,
+    "end_frame": 632
+  },
+  {
+    "text": "air",
+    "start": 21.06031,
+    "end": 21.31429,
+    "start_frame": 632,
+    "end_frame": 639
+  },
+  {
+    "text": "keep",
+    "start": 21.31429,
+    "end": 21.54286,
+    "start_frame": 639,
+    "end_frame": 646
+  },
+  {
+    "text": "those",
+    "start": 21.54286,
+    "end": 21.79683,
+    "start_frame": 646,
+    "end_frame": 654
+  },
+  {
+    "text": "blades",
+    "start": 21.79683,
+    "end": 22.17778,
+    "start_frame": 654,
+    "end_frame": 665
+  },
+  {
+    "text": "gliding",
+    "start": 22.17778,
+    "end": 22.68571,
+    "start_frame": 665,
+    "end_frame": 681
+  },
+  {
+    "text": "safely",
+    "start": 22.68571,
+    "end": 23.11746,
+    "start_frame": 681,
+    "end_frame": 694
+  },
+  {
+    "text": "down.",
+    "start": 23.11746,
+    "end": 23.52381,
+    "start_frame": 694,
+    "end_frame": 706
+  },
+  {
+    "text": "Watch",
+    "start": 23.96826,
+    "end": 24.17143,
+    "start_frame": 719,
+    "end_frame": 725
+  },
+  {
+    "text": "this",
+    "start": 24.17143,
+    "end": 24.47619,
+    "start_frame": 725,
+    "end_frame": 734
+  },
+  {
+    "text": "orange",
+    "start": 24.47619,
+    "end": 24.85714,
+    "start_frame": 734,
+    "end_frame": 746
+  },
+  {
+    "text": "notch:",
+    "start": 24.85714,
+    "end": 25.2635,
+    "start_frame": 746,
+    "end_frame": 758
+  },
+  {
+    "text": "bolted",
+    "start": 25.66984,
+    "end": 25.9746,
+    "start_frame": 770,
+    "end_frame": 779
+  },
+  {
+    "text": "gear",
+    "start": 25.9746,
+    "end": 26.25397,
+    "start_frame": 779,
+    "end_frame": 788
+  },
+  {
+    "text": "stalls;",
+    "start": 26.25397,
+    "end": 26.66031,
+    "start_frame": 788,
+    "end_frame": 800
+  },
+  {
+    "text": "sprag",
+    "start": 27.09207,
+    "end": 27.32064,
+    "start_frame": 813,
+    "end_frame": 820
+  },
+  {
+    "text": "glides,",
+    "start": 27.32064,
+    "end": 27.85397,
+    "start_frame": 820,
+    "end_frame": 836
+  },
+  {
+    "text": "setting",
+    "start": 27.98095,
+    "end": 28.18412,
+    "start_frame": 839,
+    "end_frame": 846
+  },
+  {
+    "text": "your",
+    "start": 28.18412,
+    "end": 28.4381,
+    "start_frame": 846,
+    "end_frame": 853
+  },
+  {
+    "text": "cockpit",
+    "start": 28.4381,
+    "end": 28.79365,
+    "start_frame": 853,
+    "end_frame": 864
+  },
+  {
+    "text": "safely",
+    "start": 28.79365,
+    "end": 29.30159,
+    "start_frame": 864,
+    "end_frame": 879
+  },
+  {
+    "text": "down",
+    "start": 29.30159,
+    "end": 29.75873,
+    "start_frame": 879,
+    "end_frame": 893
+  },
+  {
+    "text": "on",
+    "start": 29.75873,
+    "end": 29.9619,
+    "start_frame": 893,
+    "end_frame": 899
+  },
+  {
+    "text": "blades",
+    "start": 29.9619,
+    "end": 30.29207,
+    "start_frame": 899,
+    "end_frame": 909
+  },
+  {
+    "text": "alone.",
+    "start": 30.29207,
+    "end": 30.69841,
+    "start_frame": 909,
+    "end_frame": 921
+  }
+]

@@ -100,6 +100,10 @@ def envelope(time, attack, decay):
 @lru_cache(maxsize=len(SFX_CUES))
 def kit_sound(style):
     source, sync, start, end = SFX_CUES[style]
+    return read_kit_sample(source, start, end), sync - start
+
+
+def read_kit_sample(source, start=0, end=None):
     with wave.open(str(SFX_ROOT / source), "rb") as track:
         if track.getsampwidth() != 3 or track.getframerate() != RATE:
             raise ValueError(f"Expected 24-bit, {RATE} Hz PCM for {source}")
@@ -119,7 +123,7 @@ def kit_sound(style):
         samples[:fade] *= np.linspace(0, 1, fade)
     if end is not None:
         samples[-fade:] *= np.linspace(1, 0, fade)
-    return samples, sync - start
+    return samples
 
 
 def cue_sound(style, pitch, rng):

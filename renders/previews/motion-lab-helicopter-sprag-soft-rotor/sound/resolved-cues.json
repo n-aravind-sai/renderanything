@@ -1,0 +1,64 @@
+[
+  {
+    "file": "renders/previews/motion-lab-helicopter-sprag-finalpace/sound/turbine_winddown.wav",
+    "sync_at": 0.08,
+    "gain_db": -10,
+    "seconds": 0.23333333333333334
+  },
+  {
+    "id": "digital-blip-clear",
+    "gain_db": -11,
+    "seconds": 0.6666666666666666
+  },
+  {
+    "file": "renders/previews/motion-lab-helicopter-sprag-finalpace/sound/rotor_chop.wav",
+    "sync_at": 0.1,
+    "gain_db": -12,
+    "seconds": 3.566666666666667
+  },
+  {
+    "id": "mechanical-lock-heavy",
+    "gain_db": -7,
+    "seconds": 6.066666666666666
+  },
+  {
+    "id": "impact-heavy-hard",
+    "gain_db": -6,
+    "seconds": 8.766666666666667
+  },
+  {
+    "id": "mechanical-ratchet-light",
+    "gain_db": -6,
+    "seconds": 15.0
+  },
+  {
+    "id": "mechanical-latch-heavy",
+    "gain_db": -5,
+    "seconds": 19.0
+  },
+  {
+    "id": "whoosh-medium-soft",
+    "gain_db": -8,
+    "seconds": 20.666666666666668
+  },
+  {
+    "id": "impact-medium-hard",
+    "gain_db": -6,
+    "seconds": 25.8
+  },
+  {
+    "id": "move-spin",
+    "gain_db": -11,
+    "seconds": 26.933333333333334
+  },
+  {
+    "id": "impact-medium-soft",
+    "gain_db": -7,
+    "seconds": 29.066666666666666
+  },
+  {
+    "id": "notification-success-soft",
+    "gain_db": -11,
+    "seconds": 29.633333333333333
+  }
+]

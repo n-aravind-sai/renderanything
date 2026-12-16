@@ -1,0 +1,61 @@
+{
+  "compositionId": "motion-lab-chicago-ledge",
+  "width": 1080,
+  "height": 1920,
+  "audio": {
+    "hasMasterWav": true
+  },
+  "captions": {
+    "enabled": true,
+    "wordsPerCue": 4
+  },
+  "scene": {
+    "background": "#91c6e4",
+    "fog": null
+  },
+  "lighting": {
+    "exposure": 1.13,
+    "ambientIntensity": 0.55,
+    "hemiIntensity": 1.8,
+    "sunIntensity": 2.35
+  },
+  "backdrop": {
+    "relPath": "comfy/chicago_streets_below.png",
+    "mode": "cyclorama",
+    "radius": 22.0,
+    "height": 14.0
+  },
+  "groundTexture": null,
+  "terrain": {},
+  "cameraKeyframes": [
+    {
+      "frame": 0,
+      "pos": [
+        0.0,
+        2.2,
+        6.2
+      ],
+      "target": [
+        0.0,
+        0.9,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "frame": 754,
+      "pos": [
+        1.8,
+        2.5,
+        5.2
+      ],
+      "target": [
+        0.0,
+        0.9,
+        0.0
+      ],
+      "fov": 40
+    }
+  ],
+  "assets": []
+}

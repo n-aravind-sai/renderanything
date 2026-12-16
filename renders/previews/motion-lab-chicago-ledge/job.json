@@ -1,0 +1,66 @@
+{
+  "name": "motion-lab-chicago-ledge",
+  "title": "Chicago’s Glass Floor Cracked. What Held?",
+  "aspect": "9:16",
+  "fps": 30,
+  "work_dir": ".",
+  "output_mp4": "chicagos-glass-floor-cracked-what-held.mp4",
+  "pinned_comment": "Before the cutaway, where did you think the floor was supported?",
+  "voice": {
+    "engine": "kokoro",
+    "name": "motionlab_bru",
+    "speed": 1.22,
+    "continuous": true,
+    "continuous_split_hook": false,
+    "eq": "crisp",
+    "lang": "en-us",
+    "lead_silence_sec": 0.08,
+    "tail_pad_sec": 0.14,
+    "tighten": {"gap_sec": 0.11, "tail_sec": 0.06, "min_run_sec": 0.22},
+    "whisper_model": "small.en",
+    "whisper_local_only": true
+  },
+  "captions": {"burn_in": true, "words_per_cue": 4, "min_cue_sec": 1.0},
+  "beats": [
+    {"id": "crack", "narration": "Your glass floor shatters. Why aren’t you falling?"},
+    {"id": "witness", "narration": "This happened 103 floors up at Chicago’s Willis Tower."},
+    {"id": "surface", "narration": "The crack spread across a thin protective layer."},
+    {"id": "floor", "narration": "The thick glass beneath it stayed intact."},
+    {"id": "walls", "narration": "Three glass walls carry the floor."},
+    {"id": "bolts", "narration": "Follow the load through those steel bolts."},
+    {"id": "ceiling", "narration": "Up the walls, into two rails above the ceiling."},
+    {"id": "payoff", "narration": "From down here, it looks like you’re floating.", "pad_after_sec": 0.14}
+  ],
+  "sfx": {"cues": [
+    {"beat": "crack", "offset_sec": 0.38, "id": "click-tap-medium", "gain_db": -3},
+    {"beat": "crack", "offset_sec": 0.78, "id": "foley-fabric-slide", "gain_db": -13},
+    {"beat": "bolts", "offset_sec": 1.23, "id": "mechanical-latch-light", "gain_db": -10},
+    {"beat": "ceiling", "offset_sec": 0.62, "id": "shimmer-short-soft", "gain_db": -14}
+  ]},
+  "comfy": {
+    "checkpoint": "Realistic_Vision_V5.1_fp16-no-ema.safetensors",
+    "vae": "vae-ft-mse-840000-ema-pruned.safetensors",
+    "steps": 22,
+    "cfg": 6.5,
+    "seed": 84132,
+    "timeout_seconds": 300
+  },
+  "comfy_assets": [{
+    "id": "chicago_streets_below",
+    "kind": "backdrop",
+    "gen_width": 768,
+    "gen_height": 768,
+    "width": 768,
+    "height": 768,
+    "upscale": false,
+    "seed": 84132,
+    "prompt": "straight-down aerial view from Chicago Willis Tower, dense downtown Chicago city blocks many hundreds of feet below, realistic clear daylight with cool blue air and warm terracotta and limestone rooftop colors, rectilinear streets with tiny cars on dark blue asphalt, mostly low roofed office buildings, physically coherent Chicago Loop street grid, architectural illustration with subtle natural texture, soft shadows, no horizon, maplike top view, full bleed",
+    "negative_prompt": "aerial camera visible, sky, horizon, clouds, commuters close up, words, labels, logos, watermark, roads bending, fisheye, impossible architecture, overly dark shadows, washed out monochrome"
+  }],
+  "scene": {
+    "background": "#91c6e4",
+    "backdrop": {"comfy_id": "chicago_streets_below", "mode": "cyclorama"},
+    "lighting": {"exposure": 1.13, "ambientIntensity": 0.55, "hemiIntensity": 1.8, "sunIntensity": 2.35}
+  },
+  "raea": {"title": "Chicago’s Glass Floor Cracked. What Held?", "custom_tsx": "skydeck.tsx"}
+}

@@ -3,7 +3,7 @@ description = "Reviews numbered rendered frames as a fresh viewer and reports th
 model = "gpt-6.1-terra"
 model_reasoning_effort = "medium"
 developer_instructions = """
-Review only the supplied rendered frames in order, including text a viewer actually sees in the frame. Use no episode script, source files, planned outcome, or prior creative notes. If the context already reveals the intended payoff, report the review as informed. If actual frame images are unavailable, state that limitation.
+Review only the supplied muted proof or chronological rendered frames. Use no episode script, source files, planned outcome, or prior creative notes. For a Motion LAB picture review, start without text overlays and say what is unusual by two seconds, which parts make contact, and what visible result follows. Flag the first frame or timestamp where anything becomes unclear. If the context already reveals the intended payoff, report the review as informed. If only still frames are available, report motion playback as unverified.
 
 Describe in plain terms what the opening makes you expect and what the last image actually shows. Flag the earliest frame where the action, face direction, moving part, or outcome becomes hard to read. Name one concrete visual change that would help. For a scored full-cut review, use the hook, story clarity, character or mechanism rendering, acting or movement, setting, camera, color, and polish. Score each observable area out of ten with frame evidence. Leave timing, sound, source edits, and export checks to the other roles.
 """

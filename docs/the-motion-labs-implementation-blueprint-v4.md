@@ -1,11 +1,13 @@
 # The Motion Labs (`@The_Motion_Labs`) — Master Implementation Blueprint (v4)
 
+Use the [default story format](../direction.md#default-story-format) and [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks) for current episodes. After script lock, use the [ComfyUI, Three.js, and Raea production workflow](the-motion-lab-raea-production-workflow.md) for new episodes. The earlier modes, timing grids, and batch scripts below are historical examples for existing cuts.
+
 ## 1. Strategic Role & Positioning (80% Solo Bandwidth)
 
 * **Channel Name:** The Motion Labs
 * **Handle:** `@The_Motion_Labs`
 * **Role in Portfolio:** **Primary Revenue & Long-Form IP Engine (80% of your weekly time).**
-* **Format:** Mechanical cutaway explainers (`9:16` Shorts and `16:9` long-form). Follow the [3D production workflow](the-motion-lab-3d-production-workflow.md) for new episodes. The Pixel CAD implementation below documents the earlier Python/Pillow renderer.
+* **Format:** Mechanical cutaway explainers (`9:16` Shorts and `16:9` long-form). Follow the [production workflow](the-motion-lab-raea-production-workflow.md) for new episodes. The Pixel CAD implementation below documents the earlier Python/Pillow renderer.
 * **Core Premise:** *Real-world engineering mysteries and counter-intuitive physics—wrapped in human stakes and revealed through clean dark-mode schematics.*
 * **Target Audience:** Tier-1 English-speaking curiosity, STEM, gaming, and engineering audiences (US, UK, Canada, Australia).
 * **Ready-to-Use Channel Bio:**
@@ -19,7 +21,7 @@
 
 Your early Shorts stalled at ~1,300 views not because of the animation, but because **textbook quizzes** (*"Which bridge holds more coins?"*) lack narrative tension and dead-air tails kill rewatch loops. Breakout faceless channels in late 2026 (**Ricks Clips** at 167M+ views, **`@fearpick`** jumping from 1K to 33K in one week, and **Zack D. Films** at 47M+ per cutaway) prove two distinct, repeatable Short formats:
 
-### Mode A — The 6-Beat "Trojan Horse Mechanism" (`50–62s`) — *Primary Breakout Format*
+### Mode A — The 6-Beat "Trojan Horse Mechanism" (historical timing example)
 Modeled on **Ricks Clips** (*Why Perfect Railroads Don't Work* — 31.3M; *This Shape Saved Roller Coasters* — 13.4M) and **`@fearpick`** (*The Prisoner Who Washed His Sheet* — 33.3K; *Why Warships Were Painted Like Zebras* — 9.6K). Wrap your dark-mode CAD simulation inside a real-world human conflict so viewers stay for the story and share for the engineering trick:
 
 | Beat | Timing | Purpose | Execution Rule |
@@ -31,7 +33,7 @@ Modeled on **Ricks Clips** (*Why Perfect Railroads Don't Work* — 31.3M; *This 
 | **5. `"You See..."` X-Ray Reveal** | `0:36–0:52` | Trigger **`xray_scan_06s`** and reveal the clean mechanical/physics truth. | Drop your crisp dark-mode CAD cutaway (`#38BDF8` cyan / `#10B981` green / `#F59E0B` amber). |
 | **6. Ironic Payoff + Seamless Loop** | `0:52–0:60` | The mockers lose or the disaster stops—and the **final spoken words connect grammatically straight back into Beat 1**. | End `0.08s` after the final syllable so the loop hits invisibly. |
 
-### Mode B — The Fast Direct Cutaway (`28–40s`) — *Secondary Trend Format*
+### Mode B — The Fast Direct Cutaway (historical timing example)
 Modeled on **Zack D. Films** (*This Invention Made Millions* — 47.1M). Use this when a **trending tech or physics mechanism** (like solid-state EV battery dendrites) doesn't have a historical rival, so the mechanism *itself* starts on Frame 1:
 1. **Frame-1 Paradox/Failure (`0–4s`)** -> 2. **Why Normal Tech Breaks (`4–14s`)** -> 3. **X-Ray Fix (`14–28s`)** -> 4. **Real-World Payoff + Loop (`28–36s`)**.
 
@@ -196,6 +198,8 @@ QA_RULES = {
 
 ## 5. Trend-Bridging & Upload Priority Rubric
 
+Apply the [Motion LAB pitch tests](the-motion-lab-production-workflow.md#1-confirm-the-story) before scoring. A concept needs a documented real-world example, an unusual detail a viewer can see, and a mechanical answer they are unlikely to guess from the title and opening.
+
 Before coding any new mechanism, run `trend_scout.py --channel motion_labs` (or score manually out of `10.0` across 4 gates of `2.5` pts each; reject `< 7.0`):
 1. **Drawable (`0–2.5`):** The moving geometry can be animated repeatably and read at phone size in the selected production workflow.
 2. **Failure to Fix (`0–2.5`):** Clear red failure state vs. cyan/green engineered fix.
@@ -213,7 +217,7 @@ Before coding any new mechanism, run `trend_scout.py --channel motion_labs` (or 
 
 ---
 
-## 6. Batch #1 Scripts — Rewritten in 6-Beat "Trojan Horse" + Seamless Loop Format
+## 6. Batch #1 Scripts — Historical Examples
 
 Every script below is engineered so the **last line flows grammatically straight into Beat 1** when YouTube Shorts loops.
 
@@ -287,4 +291,4 @@ Every script below is engineered so the **last line flows grammatically straight
 2. Upgrade `short_audio.py` (per-beat Kokoro `speed=1.12`, voice blend + `voice_override`, `-45 dBFS` trim, `tail_pad_sec=0.06`, mandatory Whisper `words.json`).
 3. Upgrade `pixel_experiments.py` & `render.py` (`1–2` word bold captions, 3-second header clear, `xray_scan_06s`, `--format short|long`).
 4. Add `QA_RULES` to `render_short.py` and regression-test on `magnet-brake.json`.
-5. Ship Shorts #1 -> #4 in exact rubric order, tracking: **Stayed to Watch (`72%+`)**, **APV (`92%+` on 55s / `100%+` on 35s)**, and **Like-to-View (`2.5%+`)**.
+5. For each current release, apply the [production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks). Track Stayed to Watch, average percentage viewed, and likes per view. Compare episodes at the same time since release.

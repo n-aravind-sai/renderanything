@@ -1,0 +1,252 @@
+{
+  "name": "motion-lab-helicopter-sprag",
+  "title": "Why a Dead Helicopter Engine Never Stops the Blades",
+  "aspect": "9:16",
+  "fps": 30,
+  "work_dir": ".",
+  "output_mp4": "why-a-dead-helicopter-engine-never-stops-the-blades.mp4",
+  "pinned_comment": "Those tiny asymmetrical steel cams unlock the instant the turbine quits. Would you still trust an engine-out autorotation landing?",
+  "voice": {
+    "engine": "kokoro",
+    "name": "motionlab_bru",
+    "speed": 1.22,
+    "continuous": true,
+    "continuous_split_hook": false,
+    "eq": "crisp",
+    "lang": "en-us",
+    "lead_silence_sec": 0.08,
+    "tail_pad_sec": 0.14,
+    "tighten": {
+      "gap_sec": 0.11,
+      "tail_sec": 0.06,
+      "min_run_sec": 0.22
+    },
+    "whisper_model": "small.en",
+    "whisper_local_only": true
+  },
+  "captions": {
+    "burn_in": true,
+    "words_per_cue": 4,
+    "min_cue_sec": 1.0
+  },
+  "beats": [
+    {
+      "id": "opening",
+      "narration": "Your helicopter engine dies mid-air, yet your blades never stop.",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "witness",
+      "narration": "Zero turbine power up here should drop you fast.",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "problem",
+      "narration": "Without a clutch, seized gears act like a brake,",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "consequence",
+      "narration": "dragging rotor speed down and stalling the whole cabin.",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "fix_clutch",
+      "narration": "So engineers wedge one-way sprag clutches between both shafts.",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "fix_engaged",
+      "narration": "Spinning forward, asymmetrical steel cams wedge upright and lock.",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "fix_overrun",
+      "narration": "The millisecond power drops, those cams tip dead flat,",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "airflow",
+      "narration": "letting upward air keep those blades gliding safely down.",
+      "pad_after_sec": 0.08
+    },
+    {
+      "id": "matched_proof",
+      "narration": "Watch this orange notch: bolted gear stalls; sprag glides,",
+      "pad_after_sec": 0.06
+    },
+    {
+      "id": "payoff_loop",
+      "narration": "setting your cockpit safely down on blades alone.",
+      "pad_after_sec": 0.12
+    }
+  ],
+  "sfx": {
+    "cues": [
+      {
+        "file": "renders/previews/motion-lab-helicopter-sprag-finalpace/sound/turbine_winddown.wav",
+        "sync_at": 0.08,
+        "gain_db": -10,
+        "at_frame": 7
+      },
+      {
+        "id": "digital-blip-clear",
+        "gain_db": -11,
+        "at_frame": 20
+      },
+      {
+        "file": "renders/previews/motion-lab-helicopter-sprag-finalpace/sound/rotor_chop.wav",
+        "sync_at": 0.1,
+        "gain_db": -12,
+        "at_frame": 107
+      },
+      {
+        "id": "mechanical-lock-heavy",
+        "gain_db": -7,
+        "at_frame": 182
+      },
+      {
+        "id": "impact-heavy-hard",
+        "gain_db": -6,
+        "at_frame": 263
+      },
+      {
+        "id": "mechanical-ratchet-light",
+        "gain_db": -6,
+        "at_frame": 450
+      },
+      {
+        "id": "mechanical-latch-heavy",
+        "gain_db": -5,
+        "at_frame": 570
+      },
+      {
+        "id": "whoosh-medium-soft",
+        "gain_db": -8,
+        "at_frame": 620
+      },
+      {
+        "id": "impact-medium-hard",
+        "gain_db": -6,
+        "at_frame": 774
+      },
+      {
+        "id": "move-spin",
+        "gain_db": -11,
+        "at_frame": 808
+      },
+      {
+        "id": "impact-medium-soft",
+        "gain_db": -7,
+        "at_frame": 872
+      },
+      {
+        "id": "notification-success-soft",
+        "gain_db": -11,
+        "at_frame": 889
+      }
+    ]
+  },
+  "comfy": {
+    "checkpoint": "Realistic_Vision_V5.1_fp16-no-ema.safetensors",
+    "vae": "vae-ft-mse-840000-ema-pruned.safetensors",
+    "upscaler": "4x-UltraSharp.pth",
+    "steps": 22,
+    "cfg": 6.5,
+    "seed": 93501,
+    "timeout_seconds": 300
+  },
+  "comfy_assets": [
+    {
+      "id": "alpine_sky_backdrop",
+      "kind": "backdrop",
+      "gen_width": 768,
+      "gen_height": 432,
+      "width": 1920,
+      "height": 1080,
+      "upscale": true,
+      "prompt": "clean bright crisp morning blue sky above soft distant sunlit green alpine mountain ridges and valley mist horizon, bright daylight, wide open cyclorama backdrop, clean matte landscape horizon",
+      "negative_prompt": "helicopter, airplane, aircraft, rotor, building, helipad, tower, power line, people, text, watermark, dark storm",
+      "seed": 93502,
+      "input_path": "C:\\Users\\aravi\\projects\\renderanything\\renders\\previews\\motion-lab-helicopter-sprag-continuous\\comfy_assets\\alpine_sky_backdrop.png"
+    },
+    {
+      "id": "alpine_helipad_tex",
+      "kind": "texture",
+      "gen_width": 512,
+      "gen_height": 512,
+      "width": 1024,
+      "height": 1024,
+      "upscale": true,
+      "delight": true,
+      "delight_strength": 0.65,
+      "prompt": "(seamless PBR ground texture swatch:1.5), (uniform low green turf and tiny crushed grey gravel and tan packed soil covering the entire square image edge to edge:1.5), close up macro cropped sample of short green grass with small evenly dispersed pebble grains and dry dirt, overhead 90 degree top-down orthographic scan of a flat surface, uniform soft neutral light, diffuse albedo material map, fine dense detail, roughly uniform olive green and muted grey",
+      "negative_prompt": "(mountain:1.7), (sky:1.7), (landscape:1.6), (horizon:1.6), clouds, scenic, forest, rock outcrop, boulder, valley, mountain slope, field from a distance, horizon line, perspective, shallow depth of field, shadows, large objects, markings, signs, text, border, vignetting, logo, watermark",
+      "seed": 54713,
+      "cfg": 8.0
+    },
+    {
+      "id": "alpine_meadow_alt",
+      "kind": "texture",
+      "gen_width": 512,
+      "gen_height": 512,
+      "width": 1024,
+      "height": 1024,
+      "upscale": true,
+      "delight": true,
+      "delight_strength": 0.65,
+      "prompt": "uniform fine green grass turf texture filling the whole frame edge to edge, tiny clover leaves and tiny crushed grey gravel, seamless continuous lawn surface, flat top-down orthographic macro diffuse albedo material sample, uniform neutral light",
+      "negative_prompt": "(mountain:1.7), (sky:1.7), (landscape:1.6), (horizon:1.6), clouds, scenic, forest, rock outcrop, boulder, valley, mountain slope, field from a distance, horizon line, perspective, shallow depth of field, shadows, large objects, markings, signs, text, border, vignetting, logo, watermark",
+      "seed": 54714,
+      "cfg": 8.0,
+      "mode": "depth_restyle",
+      "depth_image": "surface-guide/flat-depth.png",
+      "base_image": "surface-guide/ground-albedo.png",
+      "denoise": 0.39,
+      "controlnet_strength": 0.72
+    }
+  ],
+  "assets": [],
+  "scene": {
+    "background": "#cbe4fa",
+    "fog": {
+      "color": "#d8ecfd",
+      "near": 56.0,
+      "far": 170.0
+    },
+    "backdrop": {
+      "comfy_id": "alpine_sky_backdrop",
+      "mode": "cyclorama",
+      "radius": 88.0,
+      "height": 44.0
+    },
+    "terrain": {
+      "enabled": true,
+      "comfy_texture_id": "alpine_helipad_tex",
+      "repeat": [
+        24,
+        24
+      ]
+    },
+    "lighting": {
+      "exposure": 1.18,
+      "skyColor": "#e7f4ff",
+      "groundColor": "#6d7d74",
+      "hemiIntensity": 1.18,
+      "ambientIntensity": 0.36,
+      "sunColor": "#fff8e8",
+      "sunIntensity": 2.4,
+      "sunPos": [
+        -9.0,
+        16.0,
+        11.0
+      ],
+      "rimColor": "#9ed3ff",
+      "rimIntensity": 0.9
+    }
+  },
+  "raea": {
+    "title": "Why a Dead Helicopter Engine Never Stops the Blades",
+    "custom_tsx": "helicopter_sprag.tsx"
+  }
+}

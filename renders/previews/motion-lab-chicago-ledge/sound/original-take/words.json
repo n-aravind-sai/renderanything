@@ -1,0 +1,436 @@
+[
+  {
+    "text": "Your",
+    "start": 0.0,
+    "end": 0.18,
+    "start_frame": 0,
+    "end_frame": 5
+  },
+  {
+    "text": "glass",
+    "start": 0.18,
+    "end": 0.4,
+    "start_frame": 5,
+    "end_frame": 12
+  },
+  {
+    "text": "floor",
+    "start": 0.4,
+    "end": 0.68,
+    "start_frame": 12,
+    "end_frame": 20
+  },
+  {
+    "text": "shatters.",
+    "start": 0.68,
+    "end": 1.0,
+    "start_frame": 20,
+    "end_frame": 30
+  },
+  {
+    "text": "Why",
+    "start": 1.26,
+    "end": 1.36,
+    "start_frame": 38,
+    "end_frame": 41
+  },
+  {
+    "text": "aren't",
+    "start": 1.36,
+    "end": 1.5,
+    "start_frame": 41,
+    "end_frame": 45
+  },
+  {
+    "text": "you",
+    "start": 1.5,
+    "end": 1.66,
+    "start_frame": 45,
+    "end_frame": 50
+  },
+  {
+    "text": "falling?",
+    "start": 1.66,
+    "end": 1.88,
+    "start_frame": 50,
+    "end_frame": 56
+  },
+  {
+    "text": "This",
+    "start": 2.14,
+    "end": 2.24,
+    "start_frame": 64,
+    "end_frame": 67
+  },
+  {
+    "text": "happened",
+    "start": 2.24,
+    "end": 2.5,
+    "start_frame": 67,
+    "end_frame": 75
+  },
+  {
+    "text": "103",
+    "start": 2.5,
+    "end": 2.94,
+    "start_frame": 75,
+    "end_frame": 88
+  },
+  {
+    "text": "floors",
+    "start": 2.94,
+    "end": 3.34,
+    "start_frame": 88,
+    "end_frame": 100
+  },
+  {
+    "text": "up",
+    "start": 3.34,
+    "end": 3.56,
+    "start_frame": 100,
+    "end_frame": 107
+  },
+  {
+    "text": "at",
+    "start": 3.56,
+    "end": 3.68,
+    "start_frame": 107,
+    "end_frame": 110
+  },
+  {
+    "text": "Chicago's",
+    "start": 3.68,
+    "end": 4.2,
+    "start_frame": 110,
+    "end_frame": 126
+  },
+  {
+    "text": "Willis",
+    "start": 4.2,
+    "end": 4.36,
+    "start_frame": 126,
+    "end_frame": 131
+  },
+  {
+    "text": "Tower.",
+    "start": 4.36,
+    "end": 4.7,
+    "start_frame": 131,
+    "end_frame": 141
+  },
+  {
+    "text": "The",
+    "start": 4.92,
+    "end": 4.98,
+    "start_frame": 148,
+    "end_frame": 149
+  },
+  {
+    "text": "crack",
+    "start": 4.98,
+    "end": 5.16,
+    "start_frame": 149,
+    "end_frame": 155
+  },
+  {
+    "text": "spread",
+    "start": 5.16,
+    "end": 5.38,
+    "start_frame": 155,
+    "end_frame": 161
+  },
+  {
+    "text": "across",
+    "start": 5.38,
+    "end": 5.62,
+    "start_frame": 161,
+    "end_frame": 169
+  },
+  {
+    "text": "a",
+    "start": 5.62,
+    "end": 5.82,
+    "start_frame": 169,
+    "end_frame": 175
+  },
+  {
+    "text": "thin",
+    "start": 5.82,
+    "end": 5.96,
+    "start_frame": 175,
+    "end_frame": 179
+  },
+  {
+    "text": "protective",
+    "start": 5.96,
+    "end": 6.36,
+    "start_frame": 179,
+    "end_frame": 191
+  },
+  {
+    "text": "layer.",
+    "start": 6.36,
+    "end": 6.68,
+    "start_frame": 191,
+    "end_frame": 200
+  },
+  {
+    "text": "The",
+    "start": 6.84,
+    "end": 6.94,
+    "start_frame": 205,
+    "end_frame": 208
+  },
+  {
+    "text": "thick",
+    "start": 6.94,
+    "end": 7.08,
+    "start_frame": 208,
+    "end_frame": 212
+  },
+  {
+    "text": "glass",
+    "start": 7.08,
+    "end": 7.34,
+    "start_frame": 212,
+    "end_frame": 220
+  },
+  {
+    "text": "beneath",
+    "start": 7.34,
+    "end": 7.6,
+    "start_frame": 220,
+    "end_frame": 228
+  },
+  {
+    "text": "it",
+    "start": 7.6,
+    "end": 7.8,
+    "start_frame": 228,
+    "end_frame": 234
+  },
+  {
+    "text": "stayed",
+    "start": 7.8,
+    "end": 7.98,
+    "start_frame": 234,
+    "end_frame": 239
+  },
+  {
+    "text": "intact.",
+    "start": 7.98,
+    "end": 8.36,
+    "start_frame": 239,
+    "end_frame": 251
+  },
+  {
+    "text": "Three",
+    "start": 8.54,
+    "end": 8.64,
+    "start_frame": 256,
+    "end_frame": 259
+  },
+  {
+    "text": "glass",
+    "start": 8.64,
+    "end": 8.88,
+    "start_frame": 259,
+    "end_frame": 266
+  },
+  {
+    "text": "walls",
+    "start": 8.88,
+    "end": 9.18,
+    "start_frame": 266,
+    "end_frame": 275
+  },
+  {
+    "text": "carry",
+    "start": 9.18,
+    "end": 9.44,
+    "start_frame": 275,
+    "end_frame": 283
+  },
+  {
+    "text": "the",
+    "start": 9.44,
+    "end": 9.62,
+    "start_frame": 283,
+    "end_frame": 289
+  },
+  {
+    "text": "floor.",
+    "start": 9.62,
+    "end": 9.82,
+    "start_frame": 289,
+    "end_frame": 295
+  },
+  {
+    "text": "Follow",
+    "start": 10.04,
+    "end": 10.14,
+    "start_frame": 301,
+    "end_frame": 304
+  },
+  {
+    "text": "the",
+    "start": 10.14,
+    "end": 10.34,
+    "start_frame": 304,
+    "end_frame": 310
+  },
+  {
+    "text": "load",
+    "start": 10.34,
+    "end": 10.52,
+    "start_frame": 310,
+    "end_frame": 316
+  },
+  {
+    "text": "through",
+    "start": 10.52,
+    "end": 10.7,
+    "start_frame": 316,
+    "end_frame": 321
+  },
+  {
+    "text": "those",
+    "start": 10.7,
+    "end": 10.88,
+    "start_frame": 321,
+    "end_frame": 326
+  },
+  {
+    "text": "steel",
+    "start": 10.88,
+    "end": 11.14,
+    "start_frame": 326,
+    "end_frame": 334
+  },
+  {
+    "text": "bolts.",
+    "start": 11.14,
+    "end": 11.5,
+    "start_frame": 334,
+    "end_frame": 345
+  },
+  {
+    "text": "Up",
+    "start": 11.76,
+    "end": 11.82,
+    "start_frame": 353,
+    "end_frame": 355
+  },
+  {
+    "text": "the",
+    "start": 11.82,
+    "end": 11.96,
+    "start_frame": 355,
+    "end_frame": 359
+  },
+  {
+    "text": "walls",
+    "start": 11.96,
+    "end": 12.18,
+    "start_frame": 359,
+    "end_frame": 365
+  },
+  {
+    "text": "into",
+    "start": 12.18,
+    "end": 12.42,
+    "start_frame": 365,
+    "end_frame": 373
+  },
+  {
+    "text": "two",
+    "start": 12.42,
+    "end": 12.62,
+    "start_frame": 373,
+    "end_frame": 379
+  },
+  {
+    "text": "rails",
+    "start": 12.62,
+    "end": 12.88,
+    "start_frame": 379,
+    "end_frame": 386
+  },
+  {
+    "text": "above",
+    "start": 12.88,
+    "end": 13.12,
+    "start_frame": 386,
+    "end_frame": 394
+  },
+  {
+    "text": "the",
+    "start": 13.12,
+    "end": 13.28,
+    "start_frame": 394,
+    "end_frame": 398
+  },
+  {
+    "text": "ceiling.",
+    "start": 13.28,
+    "end": 13.52,
+    "start_frame": 398,
+    "end_frame": 406
+  },
+  {
+    "text": "From",
+    "start": 13.72,
+    "end": 13.8,
+    "start_frame": 412,
+    "end_frame": 414
+  },
+  {
+    "text": "down",
+    "start": 13.8,
+    "end": 14.02,
+    "start_frame": 414,
+    "end_frame": 421
+  },
+  {
+    "text": "here",
+    "start": 14.02,
+    "end": 14.28,
+    "start_frame": 421,
+    "end_frame": 428
+  },
+  {
+    "text": "it",
+    "start": 14.28,
+    "end": 14.42,
+    "start_frame": 428,
+    "end_frame": 433
+  },
+  {
+    "text": "looks",
+    "start": 14.42,
+    "end": 14.56,
+    "start_frame": 433,
+    "end_frame": 437
+  },
+  {
+    "text": "like",
+    "start": 14.56,
+    "end": 14.74,
+    "start_frame": 437,
+    "end_frame": 442
+  },
+  {
+    "text": "you're",
+    "start": 14.74,
+    "end": 14.94,
+    "start_frame": 442,
+    "end_frame": 448
+  },
+  {
+    "text": "floating.",
+    "start": 14.94,
+    "end": 15.12,
+    "start_frame": 448,
+    "end_frame": 454
+  }
+]

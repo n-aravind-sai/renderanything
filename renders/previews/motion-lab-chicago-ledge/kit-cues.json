@@ -1,0 +1,30 @@
+[
+  {
+    "seconds": 0.491,
+    "id": "click-tap-medium",
+    "gain_db": -3,
+    "file": "sounds/interface/click-tap-medium.wav",
+    "start": 0.482
+  },
+  {
+    "seconds": 0.891,
+    "id": "foley-fabric-slide",
+    "gain_db": -13,
+    "file": "sounds/foley/foley-fabric-slide.wav",
+    "start": 0.885
+  },
+  {
+    "seconds": 15.8086,
+    "id": "mechanical-latch-light",
+    "gain_db": -10,
+    "file": "sounds/mechanical/mechanical-latch-light.wav",
+    "start": 15.7566
+  },
+  {
+    "seconds": 17.5574,
+    "id": "shimmer-short-soft",
+    "gain_db": -14,
+    "file": "sounds/shimmers/shimmer-short-soft.wav",
+    "start": 17.5454
+  }
+]

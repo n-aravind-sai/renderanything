@@ -1,6 +1,6 @@
 # The Motion Labs (`@The_Motion_Labs`) — Channel Concept, Trend-Bridging Engine, Pipeline Architecture & Director's Blueprint
 
-This is the earlier channel blueprint. The [implementation blueprint v4](the-motion-labs-implementation-blueprint-v4.md) supplies the current direction for the [Pixel Cutaway workflow](the-motion-lab-pixel-cutaway-workflow.md). The pilot scripts below preserve their original direction and timings.
+This is the earlier channel blueprint. The pilot scripts below preserve their original Pixel Cutaway direction and timing. For new episodes, start with the [standing direction](../direction.md). After script lock, use the [ComfyUI, Three.js, and Raea production workflow](the-motion-lab-raea-production-workflow.md).
 
 ## 1. Channel Positioning
 
