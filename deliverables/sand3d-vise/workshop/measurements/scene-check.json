@@ -1,0 +1,48 @@
+{
+  "poses": [
+    {
+      "frame": 0,
+      "jaw_mm": 52.0,
+      "turns": 0.0,
+      "stock_z": 256.0
+    },
+    {
+      "frame": 29,
+      "jaw_mm": 52.0,
+      "turns": 0.0,
+      "stock_z": 157.0
+    },
+    {
+      "frame": 34,
+      "jaw_mm": 52.0,
+      "turns": 0.0,
+      "stock_z": 157.0
+    },
+    {
+      "frame": 72,
+      "jaw_mm": 48.063,
+      "turns": 0.984,
+      "stock_z": 157.0
+    },
+    {
+      "frame": 111,
+      "jaw_mm": 44.0,
+      "turns": 2.0,
+      "stock_z": 157.0
+    },
+    {
+      "frame": 122,
+      "jaw_mm": 44.0,
+      "turns": 2.0,
+      "stock_z": 157.0
+    },
+    {
+      "frame": 149,
+      "jaw_mm": 44.0,
+      "turns": 2.0,
+      "stock_z": 157.0
+    }
+  ],
+  "verified_frames": 150,
+  "grip_registration_mm": 0.002
+}

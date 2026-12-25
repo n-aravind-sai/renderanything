@@ -1,6 +1,6 @@
 # The Motion LAB Pilatus passenger design
 
-**Approved for reuse and adaptation by story.** The reference is the silver-haired day traveler drawn as a whole pose with the Hand-Drawn Canvas Animation cel renderer.
+**Approved for existing Canvas cuts featuring this passenger.** The original is a single pose of a silver-haired day traveler. For new episodes, follow the [bespoke character direction](../direction.md#media-direction).
 
 ![Approved Pilatus passenger in the cabin with face and hand details](../renders/previews/pilatus-rtx/passenger-hand-drawn/pilatus-passenger-new-design-review.jpg)
 
@@ -13,4 +13,4 @@
 
 [Full-resolution cabin still](../renders/previews/pilatus-rtx/passenger-hand-drawn/pilatus-passenger-new-design.png) · [Transparent Canvas layer](../renders/previews/pilatus-rtx/passenger-hand-drawn/pilatus-passenger-new-design-layer.png) · [Editable cel source](../renders/previews/pilatus-rtx/passenger-hand-drawn/new_passenger_cel.js)
 
-The approved artwork is a single pose. For a new shot, use the [3D production workflow](the-motion-lab-3d-production-workflow.md#4-draw-and-register-the-canvas-2d-character) to draw the required views and contact poses, then verify them in motion before the full render.
+The approved artwork is a single pose. For another shot in the approved cut, use the [3D production workflow](the-motion-lab-3d-production-workflow.md#existing-cuts-with-approved-canvas-2d-characters) to draw the required views and contact poses, then verify them in motion before the full render.

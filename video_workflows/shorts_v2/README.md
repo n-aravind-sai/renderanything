@@ -1,10 +1,10 @@
 # The Motion LAB experiment Shorts
 
-New episodes use the [Pixel Cutaway workflow](../../docs/the-motion-lab-pixel-cutaway-workflow.md). The [archived workflow](../../docs/the-motion-lab-master.md) documents repairs for the fixed-duration v2 experiment stories. Keep experiment inputs unchanged when showing a one-variable replay in older cuts.
+For new Shorts, follow the [master workflow](../../docs/the-motion-lab-production-workflow.md) and use [ComfyUI, Three.js, and Raea](../../docs/the-motion-lab-raea-production-workflow.md) after script lock. The [archived workflow](../../docs/the-motion-lab-master.md) documents repairs for the fixed-duration v2 experiment stories. Preserve the approved cast, take, timing and renderer. Keep experiment inputs unchanged when showing a one-variable replay in older cuts.
 
-## Scores and suggested release order
+## Historical scores and suggested release order
 
-Use the [current scoring rubric](../../docs/the-motion-lab-pixel-cutaway-workflow.md#editorial-virality-score) and the current [publishing log](</C:/clipping/The motion lab/YouTube Publishing.md>).
+The scores below use the [earlier editorial rubric](../../docs/the-motion-lab-pixel-cutaway-workflow.md#editorial-virality-score). See the [publishing log](</C:/clipping/The motion lab/YouTube Publishing.md>) for release records. Use the [7.5/10 pitch rubric](../../docs/the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one) for new ideas.
 
 ## Editable episodes
 

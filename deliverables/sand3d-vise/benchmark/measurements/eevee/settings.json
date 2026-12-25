@@ -1,0 +1,18 @@
+{
+  "engine": "eevee",
+  "samples": 32,
+  "tracing": "SCREEN",
+  "raytracing": true,
+  "trace_scale": "1",
+  "size": [
+    960,
+    640
+  ],
+  "fps": 30,
+  "blender": "5.3.0",
+  "threads": 12,
+  "mode": "run",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "backend": "VULKAN",
+  "vendor": "NVIDIA Corporation"
+}

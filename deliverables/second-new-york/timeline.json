@@ -1,0 +1,32 @@
+{
+  "fps": 60,
+  "seconds": 260,
+  "shots": [
+    {"at": 0, "art": "basement", "layout": "opening"},
+    {"at": 8.2, "art": "basement", "from": [0.5, 0.50, 1.00], "to": [0.52, 0.48, 1.10], "layout": "title"},
+    {"at": 15, "art": "childhood", "from": [0.42, 0.53, 1.18], "to": [0.56, 0.55, 1.38], "kicker": "QUEENS", "text": "A school trip to see a miniature city"},
+    {"at": 25.8, "art": "childhood", "from": [0.66, 0.62, 1.74], "to": [0.69, 0.68, 2.08]},
+    {"at": 34.2, "art": "bridge", "from": [0.51, 0.53, 1.05], "to": [0.53, 0.55, 1.28], "kicker": "YEARS LATER", "text": "His first bridge was made from tongue depressors."},
+    {"at": 44.1, "art": "broken-bridge", "from": [0.48, 0.58, 1.12], "to": [0.54, 0.57, 1.28], "text": "It broke during a move."},
+    {"at": 51.6, "art": "truck", "from": [0.51, 0.51, 1.05], "to": [0.63, 0.49, 1.35], "kicker": "JOE MACKEN", "text": "Truck driver by day"},
+    {"at": 63, "art": "first-rock", "from": [0.51, 0.53, 1.09], "to": [0.50, 0.48, 1.21], "kicker": "2004", "text": "He started with 30 Rockefeller Plaza."},
+    {"at": 74, "art": "knife", "from": [0.45, 0.52, 1.25], "to": [0.60, 0.56, 1.47]},
+    {"at": 83.4, "art": "workbench", "from": [0.47, 0.47, 1.11], "to": [0.53, 0.55, 1.28], "text": "Balsa wood. Cardboard. Glue."},
+    {"at": 94.2, "art": "workbench", "from": [0.55, 0.54, 1.39], "to": [0.48, 0.62, 1.57], "layout": "bench"},
+    {"at": 104.2, "art": "neighborhood", "from": [0.45, 0.58, 1.50], "to": [0.65, 0.59, 1.54], "text": "One block. Then the block next to it."},
+    {"at": 115.4, "art": "basement", "from": [0.44, 0.62, 1.71], "to": [0.5, 0.55, 1.12]},
+    {"at": 125.8, "art": "storage", "from": [0.45, 0.49, 1.12], "to": [0.58, 0.53, 1.34], "text": "The city grew in separate sections."},
+    {"at": 135.2, "art": "neighborhood", "from": [0.66, 0.63, 1.41], "to": [0.43, 0.57, 1.27]},
+    {"at": 146, "art": "basement", "from": [0.54, 0.53, 1.04], "to": [0.49, 0.51, 1.11], "kicker": "2004–2025", "text": "21 years. More than 340 sections."},
+    {"at": 156, "art": "daughter", "from": [0.46, 0.50, 1.02], "to": [0.53, 0.47, 1.21], "text": "His daughter persuaded him to share it."},
+    {"at": 167.2, "art": "daughter", "from": [0.59, 0.49, 1.34], "to": [0.61, 0.48, 1.55], "layout": "phone"},
+    {"at": 177.4, "art": "neighborhood", "from": [0.47, 0.52, 1.12], "to": [0.49, 0.51, 1.31], "layout": "views"},
+    {"at": 187.3, "art": "crates", "from": [0.52, 0.56, 1.02], "to": [0.53, 0.56, 1.19], "text": "The Museum of the City of New York took notice."},
+    {"at": 199, "art": "gallery", "from": [0.51, 0.48, 1.14], "to": [0.50, 0.50, 1.00], "kicker": "2026", "text": "The full model went on view in New York City."},
+    {"at": 211.2, "art": "gallery-close", "from": [0.44, 0.46, 1.02], "to": [0.58, 0.57, 1.30]},
+    {"at": 222.7, "art": "neighborhood", "from": [0.68, 0.63, 1.36], "to": [0.52, 0.65, 1.82], "layout": "binocular"},
+    {"at": 232.4, "art": "gallery-close", "from": [0.67, 0.61, 1.39], "to": [0.72, 0.62, 1.72]},
+    {"at": 241.2, "art": "neighborhood", "from": [0.52, 0.61, 1.87], "to": [0.54, 0.60, 1.14]},
+    {"at": 252, "art": "gallery", "from": [0.52, 0.50, 1.08], "to": [0.51, 0.50, 1.02], "layout": "credits"}
+  ]
+}

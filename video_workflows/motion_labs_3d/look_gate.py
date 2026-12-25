@@ -9,6 +9,7 @@ from pathlib import Path
 
 LOOK_GATE = 'look-gate.json'
 STILLS_INPUTS = 'stills-inputs.sha256'
+STILLS_DIGESTS = 'stills-digests.json'
 STILLS_DIR = 'check_stills'
 IMAGE_EXTS = {'.png', '.jpg', '.jpeg', '.webp'}
 
@@ -34,14 +35,17 @@ def collect_stills(work: Path) -> dict[str, str]:
 
 def clear_look_gate(work: Path) -> None:
     """Invalidate any prior human look approval whenever scene/stills inputs regenerate."""
-    (work / LOOK_GATE).unlink(missing_ok=True)
+    for name in (LOOK_GATE, STILLS_INPUTS, STILLS_DIGESTS):
+        (work / name).unlink(missing_ok=True)
 
 
 def record_stills_inputs(work: Path, inputs_sha256: str) -> dict[str, str]:
     """Persist current stills input fingerprint and rendered still digests."""
-    digests = collect_stills(work)
-    (work / STILLS_INPUTS).write_text(inputs_sha256.strip() + '\n', encoding='ascii')
     clear_look_gate(work)
+    digests = collect_stills(work)
+    rendered = {'inputs_sha256': inputs_sha256.strip(), 'stills': digests}
+    (work / STILLS_DIGESTS).write_text(json.dumps(rendered, indent=2) + '\n', encoding='utf-8')
+    (work / STILLS_INPUTS).write_text(inputs_sha256.strip() + '\n', encoding='ascii')
     return digests
 
 
@@ -66,6 +70,13 @@ def record_look_approval(
         raise ValueError(f'Missing {STILLS_INPUTS} in {work}. Re-run `three_pipeline.py <job> stills` first.')
     inputs_sha = inputs_file.read_text(encoding='ascii').strip()
     stills = collect_stills(work)
+    manifest = work / STILLS_DIGESTS
+    if not manifest.is_file() or json.loads(manifest.read_text(encoding='utf-8')) != {
+        'inputs_sha256': inputs_sha, 'stills': stills
+    }:
+        raise ValueError(
+            'Missing or changed render-time stills. Re-run `stills` and show the result before recording approval.'
+        )
     payload = {
         'verdict': verdict,
         'approved_by': 'user' if verdict == 'pass' else 'rejected',

@@ -12,8 +12,7 @@ from PIL import Image, ImageDraw
 from glsl_pbr_baker import MATERIALS as PBR_MATERIALS
 from glsl_pbr_baker import PERIODIC_COMMON, QUAD_VERT, _height_to_normal
 
-ROOT = Path(__file__).resolve().parents[2]
-GLSL_STUDIES = ROOT / 'glsl-studies'
+GLSL_STUDIES = Path(__file__).resolve().parent / 'third_party' / 'glsl-studies'
 AVAILABLE_PRESETS = (
     'gravel_arctic',
     'aircraft_panels',

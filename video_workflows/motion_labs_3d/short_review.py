@@ -264,4 +264,6 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
+    from workstation import configure_environment
+    configure_environment()
     raise SystemExit(main())

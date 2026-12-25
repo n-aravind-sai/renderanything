@@ -1,6 +1,6 @@
 # The Motion Labs (`@The_Motion_Labs`) — Channel Concept, Trend-Bridging Engine, Pipeline Architecture & Director's Blueprint
 
-This is the earlier channel blueprint. The pilot scripts below preserve their original Pixel Cutaway direction and timing. For new episodes, start with the [standing direction](../direction.md). After script lock, use the [ComfyUI, Three.js, and Raea production workflow](the-motion-lab-raea-production-workflow.md).
+**Historical Pixel Cutaway blueprint.** The scoring rules, research prompt, voice settings, pilot scripts and timing targets below document the earlier workflow. For new episodes, use the [standing direction](../direction.md), [7.5/10 pitch rubric](the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one) and [master production workflow](the-motion-lab-production-workflow.md). After script lock, use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md).
 
 ## 1. Channel Positioning
 
@@ -87,7 +87,9 @@ Run every Monday before drafting new `stories/*.json` files:
 2. **Science & Engineering Feeds:** *ScienceDaily (Engineering / Matter & Energy)*, *Hacker News*, *r/engineering*, *r/physics*, *IEEE Spectrum*.
 3. **Consumer Tech, Auto & Gaming Spikes:** EV battery milestones, rocket launches, viral car/aviation incidents (mechanical causes only—never sensationalized tragedy), blockbuster game physics, seasonal peaks (holiday aviation, winter tire traction, Thanksgiving/Christmas kitchen physics like induction stoves or pressure cookers).
 
-### D. Concept-Fidelity Gatekeeper (Score 0–10; Minimum `7/10` to Enter `stories/`)
+### D. Historical concept scoring
+
+The original Pixel Cutaway threshold was 7/10. Use the [current pitch rubric](the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one) for new ideas.
 
 | Gate | Scoring Rule (0–2.5 pts each) | Automatic Reject |
 | --- | --- | --- |
@@ -106,9 +108,9 @@ Run every Monday before drafting new `stories/*.json` files:
 | **Holiday Air Travel Surge (Thanksgiving / December)** | *"Worst Airports This Week"* | **Bridge to Short #1 (`Airplane Windows`):** *"Boarding a holiday flight? Look at your window—here's why square corners ripped jets apart."* | `pixel_experiments.py` / Mode 3 |
 | **AI Data Center Power & Cooling Boom** | *"Nvidia's Latest Chip Benchmarks"* | **"How Liquid Immersion Cooling Stops AI Chips From Melting"** — Boiling dielectric fluid bubbles carrying heat off glowing red pixel silicon (`FAIL` air fan vs. `SOLVED` two-phase boiling loop). | `pixel_experiments.py` / Mode 1 |
 
-### F. Copy-Paste AI Trend-to-JSON Research Prompt
+### F. Archived trend-to-JSON research prompt
 
-Paste this prompt into your AI assistant (or call it via a pre-production CLI script `trend_scout.py`) to generate ready-to-code story briefs:
+This example preserves the earlier scoring model and story schema.
 
 ```text
 You are the Engineering Researcher & Concept Guardrail for `@The_Motion_Labs`.

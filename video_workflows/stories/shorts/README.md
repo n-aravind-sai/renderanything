@@ -1,6 +1,6 @@
 # The Motion LAB pixel-art cutaways
 
-New episodes use the [Pixel Cutaway workflow](../../../docs/the-motion-lab-pixel-cutaway-workflow.md). These older cutaway stories remain editable with the [archived render commands](../../../docs/the-motion-lab-master.md#run-the-local-workflow).
+For new Shorts, follow the [master workflow](../../../docs/the-motion-lab-production-workflow.md) and use [ComfyUI, Three.js, and Raea](../../../docs/the-motion-lab-raea-production-workflow.md) after script lock. These older stories retain their approved cast, take, timing and renderer. Use the [archived render commands](../../../docs/the-motion-lab-master.md#run-the-local-workflow) for revisions.
 
 ### How Clippers Cut Hair · 14 seconds · 92/100
 

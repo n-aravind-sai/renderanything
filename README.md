@@ -1,6 +1,8 @@
 # RenderAnything
 
-Production sources and archived deliveries for The Motion LAB. New episodes use the ComfyUI, Three.js, and Raea pipeline after script lock. Existing cuts use their approved renderers.
+Production sources and archived deliveries for The Motion LAB. Start with the [standing direction](direction.md), [pitch rubric](docs/the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one) and [master workflow](docs/the-motion-lab-production-workflow.md). New episodes use ComfyUI, Three.js and Raea after script lock. Existing cuts keep their approved renderers.
+
+**Moving to another Windows PC?** Follow the [setup and recovery guide](docs/motion-lab-windows-setup.md). Check the machine without rendering with `python -B video_workflows/motion_labs_3d/check_setup.py`. The active runner uses the [bundled pipeline](video_workflows/motion_labs_3d/pipeline) and [licensed shader sources](video_workflows/motion_labs_3d/third_party/glsl-studies). Install the heavy tools and models separately.
 
 | Workflow | Guide | Entry point and examples |
 | --- | --- | --- |
@@ -19,12 +21,14 @@ Codex reads [project memory](docs/project-memory.md) on entry to this workspace 
 
 For new jobs in `renders/previews/motion-lab-*/`, Git shows the job, episode code, timing, word alignment, captions, publishing entry and mechanical part sources. Check `git status --short --untracked-files=all -- <episode-folder>` before a checkpoint. Review the actual files referenced by the job and composition, including any unique inputs hidden by ignore rules. Select those files individually. Leave generated frames, preview clips, finished movies, model caches and live approval files out of source checkpoints.
 
-The Chicago and helicopter checkpoints include locked takes and mix inputs, the image plates used by the scenes, and selected Raea metadata. Preserve these details when recovering an episode in a separate working folder.
+Use the [recovery command](docs/motion-lab-windows-setup.md#recover-either-saved-episode) to create a new working folder for the Chicago or helicopter episode. It reconstructs the saved assets and relative manifests from the checkpoint. The approved originals stay untouched. Never transfer approvals to a new work folder.
 
-- **Chicago** keeps its original take in `sound/original-take/`. The [audio script](renders/previews/motion-lab-chicago-ledge/lock_audio.py) uses the original timing and expects the episode folder three levels below the repository root.
-- **Helicopter** uses a [723-frame camera timeline](renders/previews/motion-lab-helicopter-sprag-soft-rotor/raea_project/compositions/data/camera-timing.json) with 931 output frames. Keep a copy before rebuilding staging. Restore it to `raea_project/compositions/data/` and the seven GLBs from `mech_parts/` to `raea_project/assets/models/` after staging. The original job names earlier runs for the sky and two sound cues. When preparing a revision, point those references to this episode's `comfy_assets/alpine_sky_backdrop.png`, `sound/rotor_chop.wav` and `sound/turbine_winddown.wav` in the revision copy.
+```powershell
+python -B video_workflows/motion_labs_3d/recover_episode.py chicago renders/previews/recovered-chicago
+python -B video_workflows/motion_labs_3d/recover_episode.py helicopter renders/previews/recovered-helicopter
+```
 
-These checkpoints preserve editable inputs. The [current runner](video_workflows/motion_labs_3d/three_pipeline.py) also needs the sibling `image_gen testing` pipeline (or `MOTION_LAB_PIPELINE_ROOT`), local `glsl-studies` shader sources, models and installed tools. See the [production setup](docs/the-motion-lab-raea-production-workflow.md#create-the-production-job). Always validate approvals against the actual current files before rendering.
+For each copy, run `check_setup.py <new-job.json> --revision` before using the [production workflow](docs/the-motion-lab-raea-production-workflow.md#create-the-production-job). The locked take and prepared plates can travel without a working TTS or ComfyUI installation.
 
 ## Set up Blender for asset work and revisions
 
@@ -39,7 +43,7 @@ python -m pip install --target "$BlenderTools/deps" docutils tiktoken pyyaml
 python -m pip install --target "$BlenderTools/mcp-v1" 'mcp[cli]>=1.3,<2'
 ```
 
-Set up the Kokoro voice assets using the [local narration instructions](docs/the-motion-lab-master.md#run-the-local-workflow) when generating a new take. Existing narration and timing in the checked-in reference runs can be reused. The optional benchmark counts tokens using `o200k_base`. See the [Blender CLI source](https://github.com/tobrun/cli_blender) and [Hand-Drawn Canvas Animation source](https://github.com/alesha-pro/tools/tree/main/skills/hand-drawn-canvas-animation) for upstream setup details.
+For new Motion LAB Shorts use the [current voice settings](docs/the-motion-lab-raea-production-workflow.md#create-the-production-job). The [original narration setup](docs/the-motion-lab-master.md#run-the-local-workflow) applies to older test-and-replay cuts. Existing narration and timing in the checked-in reference runs can be reused. The optional benchmark counts tokens using `o200k_base`. See the [Blender CLI source](https://github.com/tobrun/cli_blender) and [Hand-Drawn Canvas Animation source](https://github.com/alesha-pro/tools/tree/main/skills/hand-drawn-canvas-animation) for upstream setup details.
 
 ## Deliveries and reference runs
 

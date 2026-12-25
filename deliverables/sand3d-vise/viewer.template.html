@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V100 · Bench vise</title>
+<style>
+html,body{height:100%}
+*{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 45% 28%,#fbfcfc,#e4e9ed 76%,#dbe2e5);font:15px 'Segoe UI',sans-serif;color:#172f3d;overflow:hidden}
+main,canvas{width:100%;height:100%;position:absolute;inset:0}canvas{cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+header,footer{position:absolute;display:flex;left:4vw;right:4vw;pointer-events:none;align-items:center;justify-content:space-between;gap:15px}header{top:5vh}
+h1{font-size:clamp(25px,3.1vw,48px);font-weight:600;letter-spacing:-.048em;line-height:1;margin:8px 0}
+small{color:#176579;font:600 12px 'Consolas',monospace;letter-spacing:2px}
+button,section{border:1px solid #c7d3d9;border-radius:12px;background:#ffffffd9;pointer-events:auto;box-shadow:0 3px 10px #132c3a0a}
+button{font:600 14px 'Segoe UI',sans-serif;cursor:pointer;padding:10px 18px;color:inherit}button:hover{background:#fff}
+footer{bottom:4vh}section{width:min(440px,55vw);padding:14px 22px 11px}label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+output{color:#06637a;font:600 18px Consolas,monospace}
+input{display:block;width:100%;height:24px;margin:7px 0 0;cursor:ew-resize;accent-color:#096074}
+aside{font-size:14px;line-height:1.8;color:#445a66}
+#message{display:grid;position:absolute;inset:0;place-content:center;pointer-events:none}
+@media(max-width:680px){footer{flex-direction:column-reverse;gap:12px}section{width:100%}aside{text-align:center;font-size:13px}aside br{display:none}aside br:after{content:' '}}
+@media(max-height:500px){small,aside{display:none}section{padding:6px 12px;width:42vw}input{margin:0}footer{align-items:flex-start}header{align-items:flex-start}}
+</style></head><body>
+<main></main><header><div><small>SAND3D &nbsp; / &nbsp; V100</small><h1>Bench vise</h1></div><button id="reset">Reset view</button></header>
+<div id="message">Loading model…</div>
+<footer><section><label for="gap">Jaw opening <output id="number" for="gap">52.0 mm</output></label>
+<input type="range" min="0" max="82" step="0.1" value="52" id="gap"></section><aside>Drag to orbit · Scroll or pinch to zoom <br>One turn moves the jaw 4 mm.</aside></footer>
+<!--LICENSE-->
+<script type="application/octet-stream" id="model"><!--ASSET--></script>
+<script>/*BUNDLE*/</script></body></html>

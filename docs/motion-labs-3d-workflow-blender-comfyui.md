@@ -2,7 +2,7 @@
 
 Experimental production workflow pairing **Blender 5.3 (Vulkan / RTX 4050)** for pixel-locked engineering proof with **ComfyUI** for set backplates, textures, and atmospheric polish. Use it for existing hybrid cuts or when selected for an episode. Use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) for new Motion LAB video production after script lock.
 
-Follow the Motion LAB story, script approval, timing, muted proof, and release checks in [the master workflow](the-motion-lab-production-workflow.md).
+Follow the Motion LAB story, script approval, timing, muted proof, and release checks in [the master workflow](the-motion-lab-production-workflow.md). For new Shorts, audition the [channel voice](../direction.md#narration-foley-and-music) before locking shots or rendering motion. Preserve the approved cast, voice, timing and renderer when revising a hybrid cut.
 
 ---
 
@@ -14,7 +14,7 @@ Instead, keep **Blender's camera and 30 fps frame clock** as the single source o
 
 | Layer | Owner | Contents | Guarantee |
 | --- | --- | --- | --- |
-| **Truth Layer** | 100% Blender (`BLENDER_EEVEE` / `CYCLES`) | Hero mechanism, cutaway internals, pressure gauges, contact highlights, `Field technician` rig, and `motion_lab_type.py` overlays | Pixel-locked to `timing.json` & `anchors.json`; rendered as lossless RGBA PNGs with clean Holdout occlusion |
+| **Truth Layer** | 100% Blender (`BLENDER_EEVEE` / `CYCLES`) | Hero mechanism, cutaway internals, pressure gauges, contact highlights, approved cast (including the `Field technician` rig on existing cuts), and `motion_lab_type.py` overlays | Pixel-locked to `timing.json` & `anchors.json`; rendered as lossless RGBA PNGs with clean Holdout occlusion |
 | **Atmosphere & Context Layer** | ComfyUI (`127.0.0.1:8188`) | Set backplates (walls, concrete floors, snowy exteriors, industrial bays), matched PBR textures/HDRIs, and optional ambient FX | Guided by Blender's `Room Base` RGB + `Room Depth` (`0..1` linear inverted) passes so scale, horizon, and perspective stay locked to Blender |
 
 ---
@@ -58,6 +58,7 @@ Before approving any cut:
 
 1. **Pixel-lock audit (`proof_integrity`):** Compare the composited frame inside the opaque `mask/####.png` region (`alpha == 255`) against `truth/####.png` using exact RGB MAE / PSNR / SSIM so the ComfyUI backplate never alters a single pixel of the mechanism, gauges, or technician.
 2. **Phone-size muted review:** Inspect `pilot-before-after.jpg` and `pilot-muted.mp4` at phone size with sound off, checking adjacent frames for shimmer, contact shadows, and readable captions.
+3. Record a passing [moving-preview verdict](../direction.md#moving-preview-verdict) against the exact muted and sound-on clips before full rendering or delivery.
 
 ---
 

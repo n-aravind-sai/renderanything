@@ -1,8 +1,8 @@
 # The Motion LAB 3D production workflow
 
-Use this workflow for Blender asset preparation, approved Blender shots, and Blender revisions. Use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) for new Motion LAB video production after script lock. Author bespoke `.glb` character or hero assets in Blender for import into Three.js. For approved Blender shots and revisions, run Blender through `cli_blender` and time the picture, captions, and sound to one approved narration take.
+Use this workflow for Blender asset preparation, approved Blender shots, and Blender revisions. Use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) for new Motion LAB video production after script lock. Author bespoke `.glb` character or hero assets in Blender for import into Three.js. For revisions, keep the approved cast, take, timing and renderer. For approved Blender shots, run Blender through `cli_blender` and time the picture, captions, and sound to one approved narration take.
 
-This is a standalone production path under the [Motion LAB master workflow](the-motion-lab-production-workflow.md). It carries over the material-led visual direction from [Pixel Cutaway](the-motion-lab-pixel-cutaway-workflow.md), the narration and review methods from [vNext](the-motion-labs-vnext-workflow.md), and the matched tests and continuous camera moves from the [original workflow](the-motion-lab-master.md). Use the [downloaded repo techniques](../renders/previews/pilatus-rtx/passenger-2d-drafts/downloaded-repo-techniques.md) when they solve a specific shot or review problem.
+This is a standalone production path under the [Motion LAB master workflow](the-motion-lab-production-workflow.md). It carries over the material-led visual direction from [Pixel Cutaway](the-motion-lab-pixel-cutaway-workflow.md), the review methods from [vNext](the-motion-labs-vnext-workflow.md), and the matched tests and continuous camera moves from the [original workflow](the-motion-lab-master.md). If the Pilatus drafts are available, consult `renders/previews/pilatus-rtx/passenger-2d-drafts/downloaded-repo-techniques.md` for shot and review techniques.
 
 Pass the [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks) at pitch, shot planning, review, and handoff.
 
@@ -22,7 +22,7 @@ Apply the skills through the existing shot scripts and guarded `cli_blender` run
 
 ## 1. Choose the story and approve the exact action
 
-Review online video references before production or revision. Record the opening, progress, turning point, and visible payoff. Verify the mechanism and factual claims with primary sources or a recorded test. Use the reference to judge timing and clarity, then stage the channel’s own scene. Compare candidates for the next Short and score drawability, failure-to-fix, current interest, and evergreen reuse. Require at least 7/10 per the [channel blueprint](the-motion-labs-implementation-blueprint-v4.md), then advance one concept for approval.
+Review online video references before production or revision. Record the opening, progress, turning point, and visible payoff. Verify the mechanism and factual claims with primary sources or a recorded test. Use the reference to judge timing and clarity, then stage the channel’s own scene. For new pitches, apply the [7.5/10 rubric](the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one) for witness and hook, failure and proof, staging, and evidence. For an open request, present three qualifying ideas and recommend one.
 
 | Format | Choose it when | Story structure |
 | --- | --- | --- |
@@ -33,11 +33,11 @@ Get approval of the idea and format first. Then get separate approval of the exa
 
 ## 2. Lock narration and the shot plan
 
-Record or synthesize the approved narration at a natural pace. Start Kokoro at its native 1.0× rate. Audition the hook, technical explanation, and payoff with headphones at normal playback before timing the picture. Check emphasis, pronunciation, and the gaps between sentences. Trim edge silence, then align the exact take with Whisper. Time the take, demonstration, and loop to the approved cut. Give a hold a visible purpose such as letting a grip close or allowing the viewer to compare two positions. Resolve any mismatch with an agreed runtime before animation. Keep final-to-first timing in the edit plan for looping Shorts.
+For new Shorts, use [the channel voice and treatment](../direction.md#narration-foley-and-music) with continuous Kokoro `motionlab_bru` at 1.22× and crisp EQ. Keep the approved voice and take on revisions. Audition the rendered WAV directly before locking shots or rendering motion. Check emphasis, pronunciation, and the gaps between sentences. Trim edge silence, then align the exact take with Whisper. Time the demonstration and loop to the approved take. Treat pacing estimates as guidance and check the selected format limit against actual duration. Give a hold a visible purpose such as letting a grip close or allowing the viewer to compare two positions. Resolve any mismatch with an agreed runtime before animation. Keep final-to-first timing in the edit plan for looping Shorts.
 
 Use a 30 fps frame clock for Shorts. Store shot ranges as zero-based `[start, end)` and mark physical events on the same frame clock. Blender, captions, Foley, and any separate passes must agree on the frame mapping before exporting the first shot.
 
-For new cuts, look up physical sounds in the [local SFX Kit](../sfx-kit/catalogue.md). Build a cue list from the locked shot plan using `id`, `seconds` (the action frame divided by 30), and `gain_db` for each kit sound. The [channel mixer](../video_workflows/motion_labs_3d/channel_audio.py) uses the catalogue sync point and renders an isolated kit stem, a cue report, and a mastered mix. Feed continuous scene ambience or music as a separate optional stem. The speech signal ducks the bed and the effects at different strengths.
+For new cuts, look up physical sounds in the [local SFX Kit](../sfx-kit/catalogue.md). Build a cue list from the locked shot plan using `id`, `seconds` (the action frame divided by 30), and `gain_db` for each kit sound. The [channel mixer](../video_workflows/motion_labs_3d/channel_audio.py) uses the catalogue sync point and renders an isolated kit stem, a cue report, and a mastered mix. Feed continuous scene ambience or music as a separate stem. The speech signal ducks the bed and the effects at different strengths.
 
 ```powershell
 python video_workflows/motion_labs_3d/channel_audio.py --voice voice.wav --cues kit-cues-input.json --duration 30 --work audio --ambience ambience.wav
@@ -56,7 +56,7 @@ Use `--eq crisp` (default in `channel_audio.py`, or `--eq none` for untreated au
 | Environment, lighting, and effects | Location, time of day, weather, visible light sources, and the cause and timing of any effects. |
 | Sound and review | Visible contact frame, Foley cue, caption lane, any part label and its appearance frame, any reveal accent and its sync frame, and frame numbers to inspect. |
 
-Compare two opening actions for the same payoff during script development. After the user approves the narration and actions, stage the approved opening and the decisive contact in an inexpensive moving preview at phone size with sound off. Verify framing and proof before building the entire environment. Get approval before producing a different opening action.
+Compare two opening actions for the same payoff during script development. After script lock and voice review, stage the approved opening and decisive contact. For Raea, inspect and show the rendered stills and get explicit user approval of the current build before `preview` or `master`. Verify framing and proof in an inexpensive moving preview at phone size with sound off before building the entire environment. Get approval before producing a different opening action.
 
 ## 3. Build the 3D world in Blender
 

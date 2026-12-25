@@ -1,10 +1,10 @@
 # The Motion Labs · Pixel Cutaway
 
-**Visual direction for existing Pixel Cutaway episodes.** Use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) for new Motion LAB video production after script lock. For Pixel Cutaway work, follow the [master workflow](the-motion-lab-production-workflow.md) for approvals and review and use the approved cut's timing. The mode timings below were used with this renderer. Use [Pixel Cutaway art direction](the-motion-labs-vnext-workflow.md#direct-the-pixel-art) for native pixel art, materials, lighting, and settings. Use the [previous Pixel Cutaway guide](the-motion-lab-pixel-cutaway-legacy.md) or the [older test-and-replay workflow](the-motion-lab-master.md) to resume earlier cuts on their original production paths.
+**Visual direction for existing Pixel Cutaway episodes.** Use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) for new Motion LAB video production after script lock. For Pixel Cutaway work, follow the [master workflow](the-motion-lab-production-workflow.md) for approvals and review and keep the approved cast, voice, timing and renderer. The mode timings below were used with this renderer. Use [Pixel Cutaway art direction](the-motion-labs-vnext-workflow.md#direct-the-pixel-art) for native pixel art, materials, lighting, and settings. Use the [previous Pixel Cutaway guide](the-motion-lab-pixel-cutaway-legacy.md) or the [older test-and-replay workflow](the-motion-lab-master.md) to resume earlier cuts on their original production paths.
 
 ## Choose the hook before animating
 
-Verify the mechanism with primary sources. Use the [crew process](video-crew.md#choose-and-approve-the-idea) for new episode ideas and approval. Score drawability, visible failure-to-fix, current interest, and evergreen reuse from 0 to 2.5 each. A concept needs at least 7/10 and a visible proof of the engineering payoff. Manual scoring is supported. A workflow regression can use an existing mechanism and record zero for current interest.
+Verify each mechanism with primary sources before using the [7.5/10 pitch rubric](the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one) for new ideas. Follow the [crew process](video-crew.md#choose-and-approve-the-idea) for premise and format approval, then get separate approval of the exact narration and on-screen actions, including any changes to an existing script.
 
 Compare opening shots around the same payoff. For Mode A, start mid-action with the choice that creates the story. Put a real machine and a consequence in view as soon as possible. Write an original story or a clearly framed demonstration. Verify any historical event, quote, date, or performance claim carried from a blueprint example.
 
@@ -15,7 +15,7 @@ Compare opening shots around the same payoff. For Mode A, start mid-action with 
 | **Mode A · six-beat story** | Unexpected action → stakes → intuitive design fails → crisis → X-ray mechanism → payoff and loop | **≤35.00 s** |
 | **Mode B · direct cutaway** | Frame-one paradox or failure → why it happens → X-ray fix → real-world payoff and loop | **≤35.00 s** |
 
-Choose the Short format [from the idea at pitch stage](the-motion-labs-vnext-workflow.md#pick-the-format-and-lock-the-story). Lock the beat lengths to the voice and proof within the [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks). For 16:9, plan the chapters and landscape scenes to the approved script.
+Keep the [approved Pixel Cutaway mode](the-motion-labs-vnext-workflow.md#pick-the-format-and-lock-the-story). Lock the beat lengths to the voice and proof within the [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks). For 16:9, plan the chapters and landscape scenes to the approved script.
 
 For each shot, record what moves, what the viewer should notice, and which frame shows the contact or consequence. Use the [drawing and motion methods](the-motion-labs-vnext-workflow.md#plan-drawing-and-motion-by-shot) to choose how to stage character acting, trace a path, or reveal a mechanism. Review a short muted preview at phone size before rendering the full episode.
 
@@ -24,7 +24,7 @@ For each shot, record what moves, what the viewer should notice, and which frame
 - Draw the machine and its setting on the 360 × 640 or 640 × 360 grid and upscale 3× by nearest neighbor. Choose colors from the subject's materials and surroundings, then carry them into the cutaway. Use red for failure, cyan for motion, emerald for the fix, and amber for the key part.
 - Give each beat a visual change within two seconds. Use moving parts or force vectors by default. Push in quickly during the crisis when detail is needed, then use the 18-frame cyan X-ray scan on a registered housing and interior. Use the five-frame wipe for a clear comparison and the six-frame shake on an impact.
 - Clear the bold hook title at three seconds. Keep the exact `THE MOTION LABS` watermark, a spaced safe-zone caption lane, and one or two bold Whisper-synced words with semantic highlights.
-- Generate Kokoro per beat. Use the Michael/Daniel blend at 1.12× by default, and a local voice override when a sourced or clearly dramatized speaker needs contrast. Trim silence at −45 dBFS. Allow 0.08 seconds between beats and 0.06 seconds at the loop tail before frame rounding, using the blueprint's timing formula and schema example.
+- Preserve the approved take. The original per-beat Kokoro setup used the Michael/Daniel blend at 1.12× with a local override for contrasting speakers. Trim silence at −45 dBFS. Allow 0.08 seconds between beats and 0.06 seconds at the loop tail before frame rounding, using the blueprint's timing formula and schema example.
 - Resolve sound cues from normalized beat progress and time them to visible contact. Mute the score for 0.25 seconds before the X-ray. Check the final AAC against −14 LUFS ±1 and ≤ −1 dBTP.
 - Write the final clause into the opening sentence of each Short. Match the ending stage pose and direction to the opening. Play the last two seconds into the first two and check the voice, picture, and music seam.
 
@@ -48,7 +48,7 @@ Record the actual analytics alongside runtime, release date, and delivery versio
 
 ### Editorial virality score
 
-Score hook, escalation, payoff, freshness, and evidence using the [editorial rubric](the-motion-lab-pixel-cutaway-legacy.md#editorial-virality-score). Keep that editorial review separate from the blueprint's 7/10 concept score.
+Score hook, escalation, payoff, freshness, and evidence using the [editorial rubric](the-motion-lab-pixel-cutaway-legacy.md#editorial-virality-score). Keep that editorial review separate from pitch scoring.
 
 ### First YouTube benchmark
 

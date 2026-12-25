@@ -1,0 +1,13 @@
+{
+  "initial": {
+    "used_mib": 480,
+    "total_mib": 6141,
+    "temperature_c": 48
+  },
+  "samples": 804,
+  "peak_used_mib": 2123,
+  "peak_temperature_c": 65,
+  "stop_memory_mib": 4096,
+  "stop_temperature_c": 74,
+  "trip": null
+}

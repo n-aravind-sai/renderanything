@@ -1,8 +1,8 @@
 # The Motion LAB · Pixel Cutaway
 
-**Previous Pixel Cutaway workflow.** Use this guide to revise cuts authored with its original direction and renderers. New episodes use the [current workflow](the-motion-lab-pixel-cutaway-workflow.md).
+**Previous Pixel Cutaway workflow.** Use this guide to revise existing cuts. Keep their approved cast, voice, timing and renderer. New episodes use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) after script lock.
 
-This guide governs visual direction, pacing, sound, and delivery. Use the [channel blueprint](the-motion-labs-channel-blueprint.md) for positioning, trend and concept gates, and technical background. For long-form, carry the Pixel Cutaway visual and audio approach into the blueprint's 16:9 framing and production specifications. Follow the [crew process](video-crew.md) for idea approval, script lock, handoff, and review.
+The [channel blueprint](the-motion-labs-channel-blueprint.md) documents the original Pixel Cutaway approach. For current approvals, audio, timing and review, follow the [master workflow](the-motion-lab-production-workflow.md) and [standing direction](../direction.md).
 
 The attachment cites EngineeredWithin’s [steam locomotive Short](https://www.youtube.com/watch?v=3xoC_6DCePQ) and [radial engine Short](https://www.youtube.com/watch?v=cgDrwclTmFU) as references for world context, camera movement, live telemetry, and a speed ramp. The observations here come from the attachment; verify actual shots, timing, and performance when citing either reference in a pitch. Develop original scenes, HUD artwork, and sound for the episode.
 
@@ -10,11 +10,11 @@ Use [Bottle Race](</C:/clipping/The motion lab/bottle-race.mp4>) for test design
 
 ## Choose the hook before animating
 
-For a new episode, research current trends and pitch three original concepts with their reference formats and the blueprint's **7/10** concept-fidelity gate. Present the proposed premise and format and get the user's explicit confirmation before developing hooks, scripting, storyboarding, generating assets, or rendering. A generic request to generate a video authorizes research and pitching. A new long-form adaptation requires its own confirmation even if the Short was approved. An explicit request to fix an existing cut authorizes that scoped edit. [Video CREW idea approval](video-crew.md#choose-and-approve-the-idea)
+For new pitches, verify each mechanism before applying the [7.5/10 pitch rubric](the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one). For an open request, present three qualifying ideas and recommend one. Get explicit approval of the premise and format before developing hooks. A new long-form adaptation requires its own approval. Get separate approval of the exact narration and on-screen actions before production, including any revised lines or actions. [Video CREW idea approval](video-crew.md#choose-and-approve-the-idea)
 
-At the pitch stage, give each candidate a drawable real-world setting, one internal interaction the camera can follow, and a visible measurement or comparison that proves the payoff. These are staging checks within the existing four-part concept score. Put the failure, unexpected motion, or counterintuitive result in the opening, including when the first shot is wide.
+For a Pixel Cutaway, use a drawable real-world setting, one internal interaction the camera can follow, and a visible measurement or comparison that proves the payoff. Put the failure, unexpected motion, or counterintuitive result in the opening, including when the first shot is wide.
 
-After the user chooses a concept, validate the mechanism and lock the failure, cause, and proof. Write two openings around the same payoff. Compare a bright, readable wide shot with a tighter opening that makes the apparent failure or impossible motion easier to see in the same environment. Record the first frame, visible action, and opening line or on-screen question. Compare the first three to five seconds muted at phone size. The first second should establish the object and the question through visible action. Use the script to direct attention to the moving part. [Script lock](video-crew.md#select-and-lock-the-script)
+After premise and format approval, lock the failure, cause, and proof. Write two openings around the same payoff. Compare a bright, readable wide shot with a tighter opening that makes the apparent failure or impossible motion easier to see in the same environment. Record the first frame, visible action, and opening line or on-screen question. Compare the first three to five seconds muted at phone size. The first second should establish the object and the question through visible action. Use the script to direct attention to the moving part. [Script lock](video-crew.md#select-and-lock-the-script)
 
 | Hook from the supplied list | When to use it | Motion LAB opening |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Write down the promise before scoring the idea. **The viewer predicts ____. The 
 
 ## Direct the Short
 
-Aim for **22–35 seconds**. Lock timing to the spoken take, the readable proof, and the payoff. A more involved mechanism can run longer when the extra time shows something essential.
+The original Pixel Cutaway target was **22–35 seconds**. Lock timing to the spoken take, the readable proof, and the payoff. A more involved mechanism can run longer when the extra time shows something essential.
 
 | Approximate timing | What needs to read |
 | --- | --- |
@@ -39,7 +39,7 @@ Aim for **22–35 seconds**. Lock timing to the spoken take, the readable proof,
 
 Verify mechanisms and experiment claims with a primary reference or a recorded test. Lock the conditions, marker, contact frames, and final comparison before polishing the scene. Give each storyboard row a frame range, focal part, world-to-camera move, simulation speed or phase, HUD state, and sound contact. Carry that timing into the cue sheet after picture lock.
 
-**Build the setting into every new Short.** Draw the scene, props, textures, and shadows on the same pixel grid as the mechanism. For a seat belt, show the seat, pillar, and belt path together. Include a naturally posed passenger when the action depends on how the belt fits or moves on the body. When a long-form scene exists, reuse its layout and key props and reframe them for 9:16. Keep a recognizable landmark in place as the camera moves from the setting into the cutaway.
+**Build the setting into the Pixel Cutaway.** Draw the scene, props, textures, and shadows on the same pixel grid as the mechanism. For a seat belt, show the seat, pillar, and belt path together. Include a naturally posed passenger when the action depends on how the belt fits or moves on the body. When a long-form scene exists, reuse its layout and key props and reframe them for 9:16. Keep a recognizable landmark in place as the camera moves from the setting into the cutaway.
 
 ## Picture and sound
 
@@ -47,7 +47,7 @@ Verify mechanisms and experiment claims with a primary reference or a recorded t
 - Start with **360 × 640** pixel art and scale to **1080 × 1920** with nearest-neighbor sampling. Choose a fresh **vibrant real-world palette** for each episode from the object's actual materials, finishes, and surroundings. For example, use seafoam enamel and sunlit tile for a bathroom appliance, or painted yellow steel, rubber, and daylight for construction equipment. Bring out color with lighting and contrast while keeping the object recognizable. Use purple or neon when it matches the real subject or the user asks for it.
 - Carry the real-world palette from the exterior into the cutaway. Use a small set of high-contrast accents for the forces, signals, or parts the viewer needs to follow. Keep the thick outlines, rounded labels, backdrop geometry where useful, and exact **THE MOTION LABS** watermark consistent across episodes.
 - Keep critical text within **x = 14–298** and **y = 60–490** on the native grid. Use bold white captions with a dark outline and a restrained active-word accent. Reserve a lower lane away from objects, speed badges, and platform controls. The shared caption helper uses a **y = 468** baseline with the visual stage ending at **y = 431**. Check all caption bounds at phone size.
-- Keep concise English narration for the causal explanation. Try a delivery **5–10% brisker** than the previous take if it remains clear, trim pauses with static picture, and align spoken captions to the approved take with Whisper where the path supports it. On the current Shorts v2 schema, set a beat's `voice_until` to reserve the narration-free payoff. For a requested voice-free test, use short **3–5-word** cards and confirm the mechanism and payoff are legible muted. Keep the same proof and shot order when comparing voiced and voice-free cuts.
+- Preserve the approved take. For an approved retake, try a delivery **5–10% brisker** than the previous take if it remains clear, trim pauses with static picture, and align spoken captions to the approved take with Whisper where the path supports it. On the Shorts v2 schema, set a beat's `voice_until` to reserve the narration-free payoff. For a requested voice-free test, use short **3–5-word** cards and confirm the mechanism and payoff are legible muted. Keep the same proof and shot order when comparing voiced and voice-free cuts.
 - Cue Foley on the visible frame. Gate sustained mechanism sound to motor or contact shots. Follow the same continuous simulation playhead for sound timing, rate, and pitch. Slow the motor, gear, or contact sounds as the picture pushes in and restore their regular pace as it pulls back. Keep narration and the music bed at their natural rate. When the narration calls out a tiny mark, freeze the mechanism and mute its local sound, put a callout on the actual mark, then resume the original motion phase and sound together. Give the result a distinct attack with enough midrange for a phone speaker. Use a quiet original or licensed synth pulse, duck it under narration and primary effects, and check speech clarity in the final AAC.
 - During the narration-free payoff, build the rhythm around mechanical events such as gear teeth meshing or a ratchet clicking. Use a restrained original or licensed synth/chiptune layer and let the event spacing accelerate with the mechanism. For a one-off experiment, use timed impacts and a hold in place of a repeating beat. Carry the ambience or rhythmic phase across the loop and check for a click or dead gap at the seam.
 - Review the final AAC. Aim for **−14 LUFS ±1** integrated and **≤ −1 dBTP**. Listen at matched playback volume and keep the source and license with credited recordings. For an audio-only revision, start from the approved picture and narration take. [Motion-cued Foley example](../renders/shorts-v2/audio-remaster-v2/mix_motion_cues.py)
@@ -132,13 +132,13 @@ python .\video_workflows\electric_toothbrush_pixel_cutaway.py --output .\renders
 
 **Optional 3D route**
 
-Stay with Pillow for a legible push-in and layered cutaway. If the approved proof requires a true orbit or perspective-dependent cross-section, prototype that shot before choosing a backend. Three.js with headless Chromium/Playwright can draw frame-stepped low-resolution toon scenes with outlines and dithering. Blender Python is an option when modeled parts and boolean cutaways are central. Either path uses the same story timing, telemetry values, native-grid target, and FFmpeg delivery checks. Both routes require a separate implementation for the variant.
+Keep the approved renderer for revisions. Pillow supports a legible push-in and layered cutaway. If the approved proof requires a true orbit or perspective-dependent cross-section, get approval before changing the renderer. Three.js with headless Chromium/Playwright can draw frame-stepped low-resolution toon scenes with outlines and dithering. Blender Python is an option when modeled parts and boolean cutaways are central. Either path uses the same story timing, telemetry values, native-grid target, and FFmpeg delivery checks. Both routes require a separate implementation for the variant.
 
 **Final export**
 
 After preview approval, omit `--draft` and `--review` when using an existing render entry point. Give the variant master a distinct filename such as `<episode>-pixel-cutaway.mp4`. The local renderer sends a verified final master to `C:\clipping\The motion lab` by filename, including when `--output` provides a different directory. Use the variant filename to protect any existing standard cut.
 
-Both paths check frame count and full decode before saving. New Shorts deliver **1080 × 1920, 30 fps, H.264, and 48 kHz stereo AAC**. Export and review English `.srt` captions for voiced cuts. Before a final render, review a short muted phone-size preview and inspect numbered frames at **0, 1, and 2 seconds**, at the X-ray transition and decisive contact, during acceleration, and at the seam. Check the following at normal speed with sound and muted.
+Both paths check frame count and full decode before saving. Shorts deliver **1080 × 1920, 30 fps, H.264, and 48 kHz stereo AAC**. Export and review English `.srt` captions for voiced cuts. Before a final render, review a short muted phone-size preview and inspect numbered frames at **0, 1, and 2 seconds**, at the X-ray transition and decisive contact, during acceleration, and at the seam. Check the following at normal speed with sound and muted.
 
 - At phone size with sound muted, the opening establishes the object, the question, and how the object fits into its setting. The focal part and its landmark stay recognizable through the move into X-ray.
 - The object and setting read as real materials under vibrant lighting. Diagram accents clearly mark the mechanism.
@@ -153,7 +153,7 @@ After verifying each final render or revision, update the episode entry in the s
 
 - Record the approved idea and format, selected workflow, current version, runtime, dimensions, frame rate, and the checks that passed.
 - Include the title, copy-ready description and hashtags, cover frame or thumbnail, English captions for narrated cuts, source and sound credits, and editorial score. Include chapter timestamps for long-form episodes.
-- For a revision, record the requested fixes and how they were verified. Carry any new workflow-wide requirements the user confirmed into this guide in the same handoff. Record the public URL and release time after upload.
+- For a revision, record the requested fixes and how they were verified. Record the public URL and release time after upload.
 
 Make the upload title a readable question or result about the test. Put the hashtags in the description.
 

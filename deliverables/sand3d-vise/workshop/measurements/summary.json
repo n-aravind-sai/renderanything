@@ -1,0 +1,77 @@
+{
+  "count": 150,
+  "total": 371.3793432999955,
+  "first": 6.2017666000001554,
+  "wall": 383.53920125961304,
+  "time": {
+    "mean": 2.476,
+    "peak": 6.2017666000001554,
+    "median": 2.368,
+    "p95": 2.9548435000006066
+  },
+  "after_start": 2.450856219463056,
+  "fps": 0.4038996856075323,
+  "cpu": {
+    "mean": 11.40420579319115,
+    "peak": 27.331,
+    "median": 8.47,
+    "p95": 21.34
+  },
+  "system": {
+    "mean": 20.007,
+    "peak": 52.865,
+    "median": 17.677,
+    "p95": 34.848
+  },
+  "gpu": {
+    "mean": 76.746,
+    "peak": 100.0,
+    "median": 95.0,
+    "p95": 100.0
+  },
+  "memory": {
+    "mean": 1749.787,
+    "peak": 2069.0,
+    "median": 1751.0,
+    "p95": 1852.0
+  },
+  "temp": {
+    "mean": 58.175,
+    "peak": 65.0,
+    "median": 59.0,
+    "p95": 62.0
+  },
+  "power": {
+    "mean": 36.491,
+    "peak": 49.9,
+    "median": 37.76,
+    "p95": 49.19
+  },
+  "temp_first": 47.0,
+  "cpu_readings": 732,
+  "gpu_readings": 731,
+  "active_periods": 6,
+  "stages": [
+    {
+      "name": "Seat the blank",
+      "first": 0,
+      "last": 29,
+      "seconds": 76.64653010000075,
+      "average": 2.5548843366666913
+    },
+    {
+      "name": "Tighten two turns",
+      "first": 30,
+      "last": 111,
+      "seconds": 201.24752839999564,
+      "average": 2.454238151219459
+    },
+    {
+      "name": "Check and release the hand",
+      "first": 112,
+      "last": 149,
+      "seconds": 93.48528479999914,
+      "average": 2.460139073684188
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Tested direct dependencies for the Motion LAB runner on Windows, Python 3.14.
+numpy==2.5.1
+Pillow==13.0.0
+moderngl==5.13.0
+faster-whisper==1.2.1
+kokoro-onnx==0.4.7
+onnxruntime==1.27.0

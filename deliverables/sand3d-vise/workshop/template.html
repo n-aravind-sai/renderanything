@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V100 workshop · Cycles benchmark</title>
+<style>
+:root{color-scheme:dark;--teal:#65e0ce;--warm:#ffbc68;--sub:#acbecb;--edge:#293b48}
+*{box-sizing:border-box}body{margin:0;background:#101922;color:#f2f5f9;font:16px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1210px;padding:clamp(16px,3vw,44px);margin:auto}
+header,aside,.legend{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:0 0 24px;border-bottom:1px solid var(--edge)}h1{font-size:clamp(30px,4vw,50px);font-weight:620;letter-spacing:-.04em;line-height:1.12;margin:7px 0}
+h2{font-size:22px;letter-spacing:-.025em;font-weight:600;margin:26px 0 9px}small,.small{font-size:14px;color:var(--sub)}small{letter-spacing:.07em;font-family:Consolas,monospace}
+.grid{display:grid;grid-template-columns: minmax(272px,36%) 1fr;gap:clamp(20px,3vw,42px);margin:28px 0}
+video{width:100%;display:block;border-radius:10px;aspect-ratio:9/16;background:#080d13}
+#stage{align-self:start}section{min-width:0}aside{margin-top:10px;font-size:14px;color:var(--sub)}
+#headline{color:var(--teal);font-size:36px;font-weight:650;line-height:1.2}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cards b{display:block;font-weight:600;font-size:clamp(24px,2.45vw,35px);letter-spacing:-.04em}
+#info{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;font-size:14px;border-top:1px solid var(--edge);padding-top:16px;margin-top:19px}
+p{color:var(--sub);margin:10px 0}.legend{justify-content:flex-start;gap:16px;font-size:14px}
+svg{width:100%;display:block;touch-action:none;cursor:crosshair;overflow:visible}
+svg text{font:13px Consolas,monospace;fill:#abc0d0}
+button{cursor:pointer;background:transparent;color:var(--teal);border:1px solid #46616b;border-radius:6px;padding:6px 10px;font:inherit}
+input{width:100%;accent-color:var(--teal);cursor:pointer}
+.a{color:var(--teal)}.b{color:var(--warm)}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:15px}td,th{border-bottom:1px solid var(--edge);padding:9px 4px}th{color:#aabfcd;font-weight:500}td:first-child,th:first-child{text-align:left}
+details{margin:16px 0;color:#aabfcd}summary{cursor:pointer;color:white}
+@media(max-width:800px){.grid{display:block}#stage{width:min(100%,340px);margin:0 auto 24px}table{font-size:13px}.cards{gap:9px}.small{font-size:13px}.legend{font-size:12px}}
+</style></head>
+<body><main><header><div><small class="a">V100 &nbsp; / &nbsp; CYCLES + OPTIX</small>
+<h1>Workshop render test</h1><div class="small">RTX 4050 Laptop GPU · 1080 × 1920 · 30 fps · 16 samples</div></div><div><div id="headline"></div><div class="small">Active render time for 150 frames</div></div></header>
+<div class="grid"><div id="stage">
+<video playsinline muted controls loop preload="auto" src="data:video/mp4;base64,@VIDEO"></video>
+<aside><button id="back" aria-label="Previous frame">−1 frame</button><span id="frame"></span><button id="next" aria-label="Next frame">+1 frame</button></aside>
+<aside>540 × 960 preview <a class="a" href="workshop.mp4">Open full resolution ↗</a></aside>
+</div><section>
+<div class="cards"><div><span class="small">Time per frame</span><b id="spf"></b></div><div><span class="small">GPU average</span><b id="gpu" class="a"></b></div><div><span class="small">Blender CPU</span><b id="cpu" class="b"></b></div></div>
+<div id="info"></div><input id="scrub" aria-label="Scrub animation" type="range" min="0" max="149" value="0">
+<h2>Processor use</h2>
+<div class="legend"><span class="a">━ GPU</span><span class="b">━ Blender CPU</span><span style="color:#c4d0de">━ System CPU</span></div>
+<svg id="usage" viewBox="0 0 660 184" aria-label="Mean processor utilization for each video frame"></svg>
+<h2>Render time per frame</h2>
+<svg id="timing" viewBox="0 0 660 184" aria-label="Frame render times in seconds"></svg>
+<p class="small">Select a point on either chart to inspect that frame. The horizontal axis shows time in the five-second clip. Each point covers one rendered frame.</p>
+</section></div>
+<div class="grid"><div><h2>Render cost</h2><p id="note"></p><p id="thermal"></p></div><section><h2>Resource measurements</h2><table><thead><tr><th>Resource</th><th>Average</th><th>95th percentile</th><th>Peak</th></tr></thead><tbody id="resources"></tbody></table></section></div>
+<h2>Timing by action</h2><table><thead><tr><th>Action</th><th>Frames</th><th>Total</th><th>Per frame</th></tr></thead><tbody id="actions"></tbody></table>
+<details open><summary>Measurement method</summary>
+<p>Blender 5.3 rendered the original V100 with an articulated mechanic and a workshop. Cycles used only the NVIDIA GPU for tracing and OptiX denoising. Frames use 16 fixed samples, six maximum bounces, a locked camera and no motion blur. There is no audio.</p>
+<p>Active time includes pose updates, rendering and PNG writes. It excludes Blender startup, scene construction, preview work, gaps between batches and encoding. NVIDIA and Windows counters were sampled about twice a second. GPU utilization, GPU memory and power cover the entire device. Total CPU includes other applications. Blender CPU is normalized across all 12 logical processors. Its average uses process CPU time divided by active time and processor count. Peaks and percentiles use sampled values.</p>
+<p>The earlier 960 × 640 studio test took 0.389 seconds per frame. This scene has 3.375 times as many pixels, more objects, character motion and different lighting. The comparison measures their combined effect. The worker and gloves are procedural, with a subtle grip check and simplified cloth contacts. This is a visual animation with a fixed workpiece once seated.</p>
+</details></main>
+<script>
+const {stats:s,frames:f}=@DATA
+const el=id=>document.getElementById(id),v=document.querySelector('video'),range=el('scrub')
+const fmt=(x,n=1)=>x.toFixed(n),pct=x=>fmt(x)+'%',time=t=>Math.floor(t/60)+'m '+fmt(t%60)+'s'
+el('headline').textContent=time(s.total)
+el('cpu').textContent=pct(s.cpu.mean);el('gpu').textContent=pct(s.gpu.mean);el('spf').textContent=fmt(s.time.mean,2)+' s'
+el('note').textContent='The first frame took '+fmt(s.first,2)+' seconds. The following 149 averaged '+fmt(s.after_start,2)+' seconds. Including the gaps between batches, the sequence took '+time(s.wall)+'.'
+el('thermal').textContent='The GPU started at '+s.temp_first+'°C and peaked at '+s.temp.peak+'°C. The guard limits were 74°C and 4,096 MiB.'
+for(const [key,label,unit] of [['gpu','GPU utilization','%'],['cpu','Blender CPU','%'],['system','System CPU','%'],['temp','GPU temperature',' °C'],['memory','GPU memory',' MiB'],['power','GPU power',' W']]){
+ el('resources').innerHTML+='<tr><td>'+label+'</td>'+['mean','p95','peak'].map(k=>'<td>'+fmt(s[key][k],key==='memory'?0:1)+unit+'</td>').join('')+'</tr>'
+}
+for(const r of s.stages)el('actions').innerHTML+='<tr><td>'+r.name+'</td><td>'+(r.first+1)+'–'+(r.last+1)+'</td><td>'+fmt(r.seconds,2)+' s</td><td>'+fmt(r.average,2)+' s</td></tr>'
+const X=i=>50+i/149*599
+function graph(id,fields,max,unit){
+ const svg=el(id), Y=n=>145-132*n/max
+ let g=''
+ for(let n of [0,max/2,max])g+='<path d="M50 '+Y(n)+' H649" stroke="#374753"/><text x="42" text-anchor="end" y="'+(Y(n)+4)+'">'+n+unit+'</text>'
+ for(let i=0;i<=5;i++)g+='<text x="'+X(i/5*149)+'" text-anchor="middle" y="171">'+i+'s</text>'
+ for(const [k,c] of fields)g+='<polyline points="'+f.map((r,i)=>X(i)+','+Y(r[k])).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="2" stroke-linejoin="round"/>'
+ svg.innerHTML=g+'<line class="cursor" y1="8" y2="146" stroke="#fff" stroke-width="2"/>'
+ const drag=e=>{const r=svg.getBoundingClientRect();seek(Math.round(((e.clientX-r.left)*660/r.width-50)/599*149))}
+ svg.onpointerdown=e=>{svg.setPointerCapture(e.pointerId);drag(e)}
+ svg.onpointermove=e=>{if(svg.hasPointerCapture(e.pointerId))drag(e)}
+}
+graph('usage',[['system_cpu_pct','#a4b4c8'],['blender_cpu_pct','#ffbc68'],['gpu_pct','#65e0ce']],100,'%')
+graph('timing',[['render_seconds','#7dc6fa']],Math.ceil(s.time.peak/2)*2,'s')
+let now=0
+function show(i){
+ now=Math.max(0,Math.min(149,i));range.value=now
+ const a=f[now];el('frame').textContent=(now+1)+' / 150'
+ el('info').innerHTML='<b>'+fmt(a.clip_seconds,2)+' s</b><span>'+fmt(a.jaw_mm,1)+' mm gap</span><span>'+fmt(a.render_seconds,2)+' s to render</span><span class="a">GPU '+pct(a.gpu_pct)+'</span><span class="b">CPU '+pct(a.blender_cpu_pct)+'</span>'
+ document.querySelectorAll('.cursor').forEach(l=>{l.setAttribute('x1',X(now));l.setAttribute('x2',X(now))})
+}
+function seek(i){v.pause();show(i);v.currentTime=(now+.25)/30}
+function tick(){if(!v.paused){const index=Math.floor(v.currentTime*30);if(now!==index)show(index);requestAnimationFrame(tick)}}
+el('back').onclick=()=>seek(now-1);el('next').onclick=()=>seek(now+1)
+range.oninput=()=>seek(Number(range.value))
+v.onplay=tick;v.onseeked=()=>show(Math.floor(v.currentTime*30));show(0)
+</script></body></html>

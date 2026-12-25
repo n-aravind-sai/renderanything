@@ -1,0 +1,17 @@
+{
+  "device": [
+    "NVIDIA GeForce RTX 4050 Laptop GPU"
+  ],
+  "blender": "5.3.0",
+  "engine": "CYCLES",
+  "denoiser": "OPTIX",
+  "samples": 16,
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "objects": 1166,
+  "cpu": 12,
+  "fstop": 0.005200000014156103
+}

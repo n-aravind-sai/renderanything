@@ -60,3 +60,36 @@ video_workflows/reverse_decision_raea/.cache/
 /tsparticles/
 /video-shotcraft/
 /whisper.cpp/
+/stickman-video-director/
+
+# Local graphs, caches, and stray root capture
+graphify-out/
+/.png
+
+# Local generated media, frame dumps, and heavy binary outputs
+*.mp4
+*.wav
+*.m4a
+*.mp3
+*.ogg
+*.npz
+*.blend
+/deliverables/*/out/
+/deliverables/puppy-box-raea/media/
+/deliverables/puppy-box-raea/checks/
+/deliverables/second-new-york/media/
+/deliverables/second-new-york/review/
+/deliverables/sand3d-vise/*.glb
+/deliverables/sand3d-vise/*.png
+/deliverables/sand3d-vise/benchmark/*.png
+/deliverables/sand3d-vise/workshop/*.png
+/deliverables/puppy-box-method-previews/*.png
+/deliverables/motion-lab-field-technician/*.png
+/deliverables/motion-lab-field-technician/*.jpg
+/taipei101_track_*/out/
+/taipei101_track_*/audio/
+/taipei101_track_*/output/
+/taipei101_track_*/art/
+/taipei101_track_c/frames/
+/taipei101_track_c/proof_motion/
+/taipei101_track_c/proof_stills/

@@ -1,6 +1,6 @@
 # The Motion Labs (`@The_Motion_Labs`) — Master Implementation Blueprint (v4)
 
-Use the [default story format](../direction.md#default-story-format) and [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks) for current episodes. After script lock, use the [ComfyUI, Three.js, and Raea production workflow](the-motion-lab-raea-production-workflow.md) for new episodes. The earlier modes, timing grids, and batch scripts below are historical examples for existing cuts.
+Use the [default story format](../direction.md#default-story-format) and [mandatory production and release checks](the-motion-lab-production-workflow.md#mandatory-production-and-release-checks) for current episodes. After script lock, use the [ComfyUI, Three.js, and Raea production workflow](the-motion-lab-raea-production-workflow.md) for new episodes. The earlier modes, pitch scores, voice settings, timing grids and batch scripts below are historical examples for existing cuts.
 
 ## 1. Strategic Role & Positioning (80% Solo Bandwidth)
 
@@ -198,9 +198,9 @@ QA_RULES = {
 
 ## 5. Trend-Bridging & Upload Priority Rubric
 
-Apply the [Motion LAB pitch tests](the-motion-lab-production-workflow.md#1-confirm-the-story) before scoring. A concept needs a documented real-world example, an unusual detail a viewer can see, and a mechanical answer they are unlikely to guess from the title and opening.
+For new ideas, apply the [Motion LAB pitch tests](the-motion-lab-production-workflow.md#1-confirm-the-story) before using the [7.5/10 pitch rubric](the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one). A concept needs a documented real-world example, an unusual detail a viewer can see, and a mechanical answer they are unlikely to guess from the title and opening.
 
-Before coding any new mechanism, run `trend_scout.py --channel motion_labs` (or score manually out of `10.0` across 4 gates of `2.5` pts each; reject `< 7.0`):
+**Historical v4 rubric.** The original `trend_scout.py --channel motion_labs` proposal used four scores of up to 2.5 points each and a minimum of 7/10.
 1. **Drawable (`0–2.5`):** The moving geometry can be animated repeatably and read at phone size in the selected production workflow.
 2. **Failure to Fix (`0–2.5`):** Clear red failure state vs. cyan/green engineered fix.
 3. **Current Interest (`0–2.5`):** Live search/browse tailwind (EVs, aviation, high-speed rail, batteries, space).

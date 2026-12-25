@@ -1,16 +1,16 @@
 # The Motion Labs local workflow · Archive
 
-**Archived.** Use the [master production workflow](the-motion-lab-production-workflow.md) for new episodes and revisions. This guide preserves the previous production approach, test-and-replay examples, and renderer commands for existing cuts.
+**Archived.** Use the [master production workflow](the-motion-lab-production-workflow.md) for new episodes and revisions. This guide preserves the previous production approach, test-and-replay examples, and renderer commands for existing cuts. Keep the approved cast, take, timing and renderer when revising those cuts.
 
 Use [Bottle Race](</C:/clipping/The motion lab/bottle-race.mp4>) for test design, [Which Swing Turns the Bolt?](</C:/clipping/The motion lab/which-swing-turns-the-bolt.mp4>) for art and camera direction, and [Magnet Brake](</C:/clipping/The motion lab/magnet-brake.mp4>) for making impacts audible on a phone. The [publishing log](</C:/clipping/The motion lab/YouTube Publishing.md>) holds the copy, scores, captions, and credits for individual videos.
 
 ## Choose the hook before animating
 
-For a new episode, research current trends, pitch three original concepts with their viral reference formats and the blueprint's **7/10** concept-fidelity gate, and wait for the user to choose the idea before developing its hooks. [Video CREW idea approval](video-crew.md#choose-and-approve-the-idea)
+For a new episode, verify the mechanism before applying the [7.5/10 pitch rubric](the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one). Get the user's approval of the premise and format, then separate approval of the exact narration and on-screen actions. After script lock, use [ComfyUI, Three.js, and Raea](the-motion-lab-raea-production-workflow.md) with the [channel voice](../direction.md#narration-foley-and-music). The recipes below document earlier experiments.
 
 Write two openings for the same experiment. For each, specify the **first frame**, the **first visible action**, and the **opening line or on-screen question**. Show both versions muted at phone size. Use the version that lets a viewer name the object and make a prediction in the first second. Use the script to direct their eye to the moving part.
 
-For new work, open on the apparent failure or impossible real-world result. Show the naive failure in red, scan to the internal mechanism, then prove the engineered fix and connect it to reality. A prediction question can help when the visual supports it. In a Shorts v2 manifest, include **0, 1, and 2 seconds** in `review` to check the opening frames alongside the reveal and payoff.
+In the original experiment format, open on the apparent failure or impossible real-world result. Show the naive failure in red, scan to the internal mechanism, then prove the engineered fix and connect it to reality. A prediction question can help when the visual supports it. In a Shorts v2 manifest, include **0, 1, and 2 seconds** in `review` to check the opening frames alongside the reveal and payoff.
 
 | Hook from the supplied list | When to use it | Motion LAB opening |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Write down the promise before scoring the idea. **The viewer predicts ____. The 
 
 ## Direct the Short
 
-For new Shorts, use the blueprint's 0–5 second impossible hook, 5–15 second failure, 15–35 second X-ray reveal, and 35–42 second payoff/loop as the starting structure. Adjust from the actual narration and visual proof. The table below documents the older test-and-replay structure for existing cuts.
+The earlier blueprint used a 0–5 second impossible hook, 5–15 second failure, 15–35 second X-ray reveal, and 35–42 second payoff/loop as the starting structure. Adjust from the actual narration and visual proof. The table below documents the older test-and-replay structure for existing cuts.
 
 | Approximate timing | What needs to read |
 | --- | --- |
@@ -39,9 +39,9 @@ Verify mechanisms and experiment claims with a primary reference or a recorded t
 ## Picture and sound
 
 - **Reusable camera direction · cone test.** Use the verified [cone master](</C:/clipping/The motion lab/cone-rolls-uphill.mp4>) as the camera reference. Start on the approved side view so the uphill rail and amber center's drop against a level datum read together. Carry the viewer's eye on the same amber center through continuous orbits into the along-rails view and then the top view; hold the cone and rail contacts in one consistent physical pose during each camera move. Keep the painted stripe, mint contact markers, rail ends, and uphill screen direction recognizable. Fade the height datum only after the side-view proof, and show the reset before changing the rails. For timed frame comparison, see the [orbit draft](../renders/previews/motion-lab-nov21/cone-rolls-uphill/orbit-full-draft.mp4) and [timed contact sheet](../renders/previews/motion-lab-nov21/cone-rolls-uphill/orbit-review/contact-sheet.jpg): side-to-along-rails orbit 8.40–9.40 s, along-rails-to-top 13.45–14.45 s, reset 14.50–15.15 s, rail shift 15.20–16.25 s, and top-to-side return 17.12–17.96 s.
-- Start with **360 × 640** pixel art. Scale to **1080 × 1920** with nearest-neighbor sampling. For new episodes use the blueprint palette: navy `#0B101B`, cyan motion, red failure, emerald fix, amber energy, steel housing, and exact **THE MOTION LABS** watermark. Keep the same focal part visible through the exterior and X-ray views.
-- For new episodes use the blueprint's native-grid safe bounds, including `x <= 298`, `y <= 490`, and caption placement around `y = 442`. Review at phone size against actual Shorts UI. The older margins used for existing cuts do not supersede those bounds.
-- Keep the established English narration. Start with the action or apparent impossibility. Give the decisive drop, click, or landing an audible attack and space for it. On the current Shorts v2 schema, set a beat's `voice_until` to reserve a gap; the blueprint's audio-driven v3 timing, per-beat synthesis, and mandatory Whisper alignment are upgrade requirements, not existing renderer features.
+- Start with **360 × 640** pixel art. Scale to **1080 × 1920** with nearest-neighbor sampling. The experiment palette used navy `#0B101B`, cyan motion, red failure, emerald fix, amber energy, steel housing, and exact **THE MOTION LABS** watermark. Keep the same focal part visible through the exterior and X-ray views.
+- The blueprint used native-grid safe bounds of `x <= 298`, `y <= 490`, and caption placement around `y = 442`. Review at phone size against actual Shorts UI. The older margins used for existing cuts do not supersede those bounds.
+- Keep the established English narration. Start with the action or apparent impossibility. Give the decisive drop, click, or landing an audible attack and space for it. On the Shorts v2 schema, set a beat's `voice_until` to reserve a gap. The earlier blueprint proposed audio-driven v3 timing, per-beat synthesis and mandatory Whisper alignment.
 - Cue Foley on the visible frame. Give the main result a distinct attack and a short body the phone speaker can reproduce. Keep secondary clicks and music lower. A brief local impact accent can help when the contact is small or fast.
 - Review the final AAC. Aim for **−14 LUFS ±1** integrated and **≤ −1 dBTP**. Listen at matched playback volume and keep the source and license with credited recordings. For an audio-only revision, start from the approved picture and narration take. [Motion-cued Foley example](../renders/shorts-v2/audio-remaster-v2/mix_motion_cues.py)
 
@@ -72,7 +72,7 @@ In a cutaway manifest, use a beat's `start_on` phrase to align the cut to narrat
 
 After preview approval, omit `--draft` and `--review`. Pass the intended upload filename with `--output`. A verified master with the same name replaces the file in `C:\clipping\The motion lab`. For example, the release filename for `ratchet.json` is `which-swing-turns-the-bolt.mp4`.
 
-Both commands check frame count and full decode before saving. New Shorts deliver **1080 × 1920, 30 fps, H.264, and 48 kHz stereo AAC**. Review at playback speed with sound and muted. Check first frame, first result, cutaway, variable change, and replay against the script. Export and review English `.srt` captions against the final narration.
+Both commands check frame count and full decode before saving. Shorts deliver **1080 × 1920, 30 fps, H.264, and 48 kHz stereo AAC**. Review at playback speed with sound and muted. Check first frame, first result, cutaway, variable change, and replay against the script. Export and review English `.srt` captions against the final narration.
 
 ## Publishing and measurement
 
@@ -90,7 +90,7 @@ Score out of 100 before release. Use one sentence of evidence for the number.
 
 ### First YouTube benchmark
 
-In the supplied first-23-hour comparison, Bottle Race led the ten Shorts at **59.4% Stayed to watch**. Use **above 60%** as a target for testing new openings. Check average percentage viewed and retention at the payoff alongside it.
+In the supplied first-23-hour comparison, Bottle Race led the ten Shorts at **59.4% Stayed to watch**. The original test target was **above 60%**. Use the [jet-bridge retention reference](the-motion-lab-production-workflow.md#jet-bridge-retention-reference) for new openings. Check average percentage viewed and retention at the payoff alongside it.
 
 The supplied Bottle Race Studio screenshot on **20 November 2026** showed **253 engaged views**, **53.4% stayed to watch**, **46.6% swiped away**, and **13 seconds average view duration** for the published **26-second** version. Its local master is **25 seconds**. The retention curve was processing at the time.
 

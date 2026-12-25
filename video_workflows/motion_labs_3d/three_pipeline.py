@@ -10,26 +10,43 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from uuid import uuid4
 
-from look_gate import clear_look_gate, record_stills_inputs, require_look_gate
-from picture_review import require_picture_review
+from look_gate import STILLS_DIR, clear_look_gate, record_stills_inputs, require_look_gate
+from picture_review import PREVIEW_INPUTS, clear_preview_inputs, record_preview_inputs, require_picture_review
 from process_monitor import watch_managed_process
-from script_gate import audit_script_and_job, production_findings
+from script_gate import SHORT_MAX_SECONDS, audit_script_and_job, production_findings
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_PIPELINE = ROOT.parent / 'image_gen testing'
+DEFAULT_PIPELINE = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / 'video_workflows'))
 
 PREP_STAGES = ('voice', 'comfy', 'assets', 'scene')
 TIMING_FILES = ('timing.json', 'words.json', 'captions.srt', 'audio_master.wav')
 MUTED = 'motion-proof-muted.mp4'
 TIMED = 'motion-proof-with-sound.mp4'
-PROOF_INPUTS = 'preview-inputs.sha256'
 
 
 def read_json(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
+
+
+def validate_timing(job, timing):
+    """Use the locked frame clock, never an estimated reading time, for eligibility."""
+    count = timing.get('frame_count')
+    if type(count) is not int or count < 1 or timing.get('fps') != job.fps:
+        raise ValueError('Expected a positive integer frame_count at the delivery frame rate.')
+    raw_duration = timing.get('duration', count / job.fps)
+    if isinstance(raw_duration, bool) or raw_duration is None:
+        raise ValueError('A supplied duration must be a number of seconds.')
+    duration = float(raw_duration)
+    if not math.isfinite(duration) or duration <= 0 or abs(duration - count / job.fps) > 1 / job.fps + 0.0001:
+        raise ValueError('Timing duration must match the locked frame count within one frame.')
+    if job.aspect == '9:16' and (count > SHORT_MAX_SECONDS * job.fps or duration > SHORT_MAX_SECONDS):
+        raise ValueError(f'The Short exceeds {SHORT_MAX_SECONDS} seconds. '
+                         'Resolve the timing and any required approvals before continuing.')
+    return count
 
 
 def fingerprint(project, job_path):
@@ -175,6 +192,19 @@ def render(raea, project, output, manifest, options):
         raise RuntimeError(f'Raea did not write manifest {manifest}. See {output.with_suffix(".log")}')
 
 
+def prepare_stills_dir(work):
+    """Keep older stills, including nested detail images, out of the next review."""
+    work = work.resolve()
+    target = work / STILLS_DIR
+    if target.resolve() != target:
+        raise ValueError('Use a local check_stills folder inside the episode directory.')
+    if target.is_dir():
+        previous = work / f'{STILLS_DIR}-previous-{uuid4().hex}'
+        target.rename(previous)
+    target.mkdir()
+    return target
+
+
 def sample_beat_frames(timing, count, limit=7):
     """Pick representative frame indices across the Short's beats/events for quick still inspection."""
     frames = []
@@ -200,7 +230,7 @@ def sample_beat_frames(timing, count, limit=7):
 
 def probe(movie):
     return json.loads(subprocess.check_output(
-        ['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', str(movie)], text=True))
+        ['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', str(movie)], text=True))
 
 
 def mux_aac(picture, audio, output, duration):
@@ -220,7 +250,8 @@ def mux_aac(picture, audio, output, duration):
 def verify(movie, job, count):
     from master_audio import levels, measure
 
-    streams = probe(movie)['streams']
+    metadata = probe(movie)
+    streams = metadata['streams']
     video = next((item for item in streams if item['codec_type'] == 'video'), {})
     audio = next((item for item in streams if item['codec_type'] == 'audio'), {})
     if (video.get('codec_name'), video.get('width'), video.get('height'),
@@ -230,18 +261,22 @@ def verify(movie, job, count):
     if (audio.get('codec_name'), audio.get('sample_rate'), audio.get('channels')) != ('aac', '48000', 2):
         raise ValueError('The encoded mix must be 48 kHz stereo AAC.')
     frame_time = 1 / job.fps
+    duration_sec = metadata.get('format', {}).get('duration')
+    validate_timing(job, {'frame_count': count, 'fps': job.fps, 'duration': duration_sec})
     for stream in (video, audio):
-        if (abs(float(stream['start_time'])) > frame_time
-                or abs(float(stream['duration']) - count * frame_time) > frame_time):
+        start, duration = float(stream['start_time']), float(stream['duration'])
+        if (not math.isfinite(start) or abs(start) > frame_time
+                or not math.isfinite(duration) or abs(duration - count * frame_time) > frame_time):
             raise ValueError('The picture or audio timestamps differ from the locked frame clock.')
     subprocess.run(['ffmpeg', '-v', 'error', '-xerror', '-i', str(movie), '-f', 'null', '-'], check=True)
     lufs, peak = levels(measure(movie))
-    if not math.isfinite(lufs) or abs(lufs + 14) > 1 or peak > -1:
+    if not math.isfinite(lufs) or abs(lufs + 14) > 1 or not math.isfinite(peak) or peak > -1:
         raise ValueError(f'Encoded mix measures {lufs:.2f} LUFS and {peak:.2f} dBTP.')
     bitrate_mbps = round(int(video.get('bit_rate') or 0) / 1_000_000, 2)
     size_mb = round(movie.stat().st_size / (1024 * 1024), 2)
     return {
         'frames': count,
+        'duration_sec': float(duration_sec),
         'lufs': lufs,
         'true_peak_dbtp': peak,
         'video_bitrate_mbps': bitrate_mbps,
@@ -257,7 +292,11 @@ def main():
     parser.add_argument('--revision', action='store_true', help='Use the saved cast and voice for an approved existing cut')
     args = parser.parse_args()
     job_path = args.job.resolve()
-    pipeline_root = Path(os.environ.get('MOTION_LAB_PIPELINE_ROOT', DEFAULT_PIPELINE)).resolve()
+    from workstation import configure_environment
+    try:
+        pipeline_root = configure_environment()
+    except ValueError as exc:
+        parser.error(str(exc))
     if not (pipeline_root / 'pipeline' / 'raea_run.py').is_file():
         parser.error(f'Cannot find pipeline/raea_run.py in {pipeline_root}. Set MOTION_LAB_PIPELINE_ROOT.')
     sys.path.insert(0, str(pipeline_root))
@@ -267,7 +306,7 @@ def main():
     job = JobSpec.from_file(job_path)
     work = job.work_dir
     project = work / 'raea_project'
-    if not job.raw.get('work_dir') or not work.is_relative_to(ROOT / 'renders'):
+    if not job.raw.get('work_dir') or ROOT / 'renders' not in work.parents:
         parser.error('Set the job work_dir to an episode folder inside renderanything/renders.')
     if job.raw.get('raea', {}).get('project_dir') or project in job.output_mp4.parents:
         parser.error('Use the default Raea project folder and keep the candidate MP4 outside it.')
@@ -300,22 +339,26 @@ def main():
                 print(f"  [{item['level'].upper()}] {item['code']}: {item['says']}")
             if gate['errors'] > 0:
                 parser.error(f"script_gate failed with {gate['errors']} error(s); fix {work / 'script-gate.json'} before running {args.stage}.")
+        if args.stage == 'dry-run' and pipeline_root == DEFAULT_PIPELINE:
+            from check_setup import check_setup
+            return check_setup(job_path, revision=args.revision)
         if args.stage == 'assets':
             _prepare_glsl_assets(job.raw, work, force=True)
         if args.stage == 'scene':
             for name in TIMING_FILES:
                 if not (work / name).is_file():
                     parser.error(f'Stage the locked episode file first: {work / name}')
+            validate_timing(job, read_json(work / 'timing.json'))
+            clear_look_gate(work)
+            clear_preview_inputs(work)
             _prepare_glsl_assets(job.raw, work, force=False)
         mode = ['--dry-run'] if args.stage == 'dry-run' else ['--stage', args.stage]
         env = os.environ.copy()
         env['RENDERANYTHING_ROOT'] = str(ROOT)
         rc = subprocess.run([sys.executable, '-B', '-m', 'pipeline.raea_run', str(job_path), *mode],
                             cwd=pipeline_root, env=env).returncode
-        if rc == 0 and args.stage == 'scene':
+        if rc == 0 and args.stage == 'scene' and _glsl_config(job.raw):
             _stage_glsl_assets(work, project)
-            clear_look_gate(work)
-            (work / PROOF_INPUTS).unlink(missing_ok=True)
         if rc == 0 and args.stage == 'voice':
             voice_cfg = job.raw.get('voice') or {}
             eq_mode = voice_cfg.get('eq', 'crisp')
@@ -352,40 +395,34 @@ def main():
                 mastered = channel_audio.build_mix(
                     voice_file, resolved_cues, float(t_data['duration']), work,
                     ambience=amb_path if amb_path and amb_path.is_file() else None, voice_eq=eq_mode,
+                    base_dir=job_path.parent,
                 )
                 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(mastered),
                                 '-c:a', 'pcm_s16le', '-ar', '48000', '-ac', '2',
                                 str(work / 'audio_master.wav')], check=True)
         return rc
 
-    if args.stage == 'master':
-        require_picture_review(work)
     if not job.raw.get('raea', {}).get('custom_tsx') or not (project / 'compositions' / 'Main.tsx').is_file():
         parser.error('Set raea.custom_tsx to the episode composition and run the scene stage first.')
     timing = read_json(project / 'compositions' / 'data' / 'timing.json')
-    count = int(timing['frame_count'])
-    if count < 1 or timing['fps'] != job.fps:
-        parser.error('The staged timing must have a positive frame count at the delivery frame rate.')
+    count = validate_timing(job, timing)
     raea = _find_raea_exe()
-    proof_inputs = work / PROOF_INPUTS
+    proof_inputs = work / PREVIEW_INPUTS
     current = fingerprint(project, job_path)
 
     platform = ['--platform', 'shorts'] if job.aspect == '9:16' else []
     if args.stage == 'stills':
+        clear_look_gate(work)
+        clear_preview_inputs(work)
         frames = sample_beat_frames(timing, count)
         at_arg = ','.join(str(x) for x in frames)
-        stills_dir = work / 'check_stills'
-        if stills_dir.is_dir():
-            for old_img in stills_dir.iterdir():
-                if old_img.is_file() and old_img.suffix.lower() in {'.png', '.jpg', '.jpeg', '.webp'}:
-                    old_img.unlink(missing_ok=True)
-        stills_dir.mkdir(parents=True, exist_ok=True)
-        clear_look_gate(work)
-        proof_inputs.unlink(missing_ok=True)
         subprocess.run([raea, 'check', 'compositions/Main.tsx', '--quick',
                         '--shape', job.aspect, *platform, '-o', str(work / 'check-quick.json')],
                        cwd=project, check=True)
+        stills_dir = prepare_stills_dir(work)
         render(raea, project, stills_dir, None, ['--at', at_arg, '--scale', '0.5'])
+        if fingerprint(project, job_path) != current:
+            raise ValueError('The episode inputs changed during stills. Render fresh stills.')
         stills = record_stills_inputs(work, current)
         print(
             f'Rendered {len(stills)} beat stills ({at_arg}) -> {stills_dir}. '
@@ -396,7 +433,7 @@ def main():
     require_look_gate(work, current)
 
     if args.stage == 'preview':
-        proof_inputs.unlink(missing_ok=True)
+        clear_preview_inputs(work)
         subprocess.run([raea, 'check', 'compositions/Main.tsx', '--quick',
                         '--shape', job.aspect, *platform, '-o', str(work / 'check-quick.json')],
                        cwd=project, check=True)
@@ -429,12 +466,14 @@ def main():
         )
         if cmd_qa(qa_args) != 0:
             raise ValueError(f"Moving preview failed picture/telemetry gate; inspect {work / 'qa_preview' / 'report.md'}.")
-        proof_inputs.write_text(current + '\n', encoding='ascii')
+        require_look_gate(work, current)
+        record_preview_inputs(work, current, MUTED, TIMED)
         print(f'Play back {work / MUTED} and {work / TIMED}, then record the moving-preview verdict.')
         return 0
 
     if not proof_inputs.is_file() or proof_inputs.read_text(encoding='ascii').strip() != current:
         raise ValueError('The staged episode inputs changed. Render and review fresh previews.')
+    require_picture_review(work, expected_files=(MUTED, TIMED))
     job.output_mp4.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=work) as folder:
         run = Path(folder)
@@ -449,7 +488,8 @@ def main():
             check = run / 'check.json'
             subprocess.run([raea, 'check', str(master), '--manifest', str(manifest),
                             '--shape', job.aspect, *platform, '-o', str(check)], cwd=project, check=True)
-            require_picture_review(work)
+            require_look_gate(work, current)
+            require_picture_review(work, expected_files=(MUTED, TIMED))
             if fingerprint(project, job_path) != current:
                 raise ValueError('The staged episode inputs changed during render. Review fresh previews.')
             master.replace(job.output_mp4)
@@ -463,7 +503,7 @@ def main():
     if report['video_bitrate_mbps'] > 28.0:
         print(
             f"Note: Video bitrate {report['video_bitrate_mbps']:.1f} Mbps ({report['file_size_mb']:.1f} MB) "
-            "-- set raea.quality='high' (~VMAF 99.7) if noisy textures inflated output size."
+            "-- check noisy textures and file size before changing the approved quality setting."
         )
     print(
         f'{job.output_mp4} · {count} frames · {report["lufs"]:.2f} LUFS · {report["true_peak_dbtp"]:.2f} dBTP · '

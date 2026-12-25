@@ -1,4 +1,4 @@
-"""Packaging, title hygiene, hook scoring, and retention pacing gate for Motion LAB Shorts."""
+"""Check Motion LAB production requirements and advise on estimated narration pacing."""
 
 from __future__ import annotations
 
@@ -13,6 +13,8 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 HOOKSCORE_PY = ROOT / ".agents" / "skills" / "yt-script" / "hookscore.py"
+# https://support.google.com/youtube/answer/15424877 — enforced on actual timing by three_pipeline.
+SHORT_MAX_SECONDS = 180
 SHORT_VOICE = {
     "engine": "kokoro",
     "name": "motionlab_bru",
@@ -253,6 +255,47 @@ def production_findings(
     return findings
 
 
+def _estimate_narration(
+    beats: list[dict[str, Any]], voice: dict[str, Any], wpm: float
+) -> tuple[str, float]:
+    """Mirror the padding branches in pipeline.audio_captions before a take exists."""
+    engine = str(voice.get("engine", "kokoro")).lower()
+    words = [len(str(beat.get("narration", "")).split()) for beat in beats]
+    spoken = sum(words) * 60 / wpm
+    if engine == "wav" and voice.get("wav_path"):
+        return "recording", spoken
+    if not beats:
+        return "empty", 0.0
+
+    lead = max(0.0, float(voice.get("lead_silence_sec", 0.12)))
+    tail = max(0.0, float(voice.get("tail_pad_sec", 0.25)))
+    continuous = voice.get("continuous", engine == "chatterbox")
+    if continuous and len(beats) > 1 and all(words):
+        # The default channel voice synthesizes a single phrase, ignoring beat pads.
+        groups = voice.get("phrase_groups")
+        if isinstance(groups, list) and groups:
+            try:
+                boundaries = [beats[int(group[-1])] for group in groups[:-1]]
+            except (IndexError, KeyError, TypeError, ValueError):
+                # A malformed override must not hide the new-Short voice finding.
+                return "invalid-phrase-groups", lead + spoken + tail
+            gaps = sum(max(0.0, float(beat.get("pad_after_sec", 0.14))) for beat in boundaries)
+            return "phrase-groups", lead + spoken + gaps + tail
+        if voice.get("continuous_split_hook", engine != "chatterbox"):
+            gap = max(0.0, float(beats[0].get("pad_after_sec", 0.08)))
+            return "split-hook", lead + spoken + gap + tail
+        return "continuous", lead + spoken + tail
+
+    # A single beat or a silent beat selects individual synthesis for the whole job.
+    total = lead + tail
+    for beat, count in zip(beats, words):
+        minimum = float(beat.get("min_sec", 0.0))
+        pad = max(0.0, float(beat.get("pad_after_sec", 0.18)))
+        length = count * 60 / wpm if count else max(0.5, minimum)
+        total += max(length + pad, minimum)
+    return "per-beat", total
+
+
 def audit_script_and_job(
     job: dict[str, Any],
     title_override: str | None = None,
@@ -275,138 +318,99 @@ def audit_script_and_job(
     voice = voice if isinstance(voice, dict) else {}
     engine_name = str(voice.get("engine", "kokoro")).lower()
     voice_name = str(voice.get("name", ""))
-    default_speed = 0.86 if engine_name == "chatterbox" else (1.22 if voice_name == "motionlab_bru" else 1.0)
-    speed = float(voice.get("speed", default_speed))
+    speed = float(voice.get("speed", 0.86 if engine_name == "chatterbox" else 1.0))
     base_wpm = 195.0 if engine_name == "chatterbox" else (132.0 if voice_name == "motionlab_bru" else 162.0)
     wpm = base_wpm * max(0.70, speed)
-    if wpm < 145.0:
-        findings.append({
-            "level": "error",
-            "code": "slow-tts-speed",
-            "says": f"Effective narration speed is ~{wpm:.0f} WPM (speed={speed:.2f}); keep >= 145 WPM for crisp Shorts retention.",
-        })
-    elif wpm < 155.0:
-        findings.append({
-            "level": "warn",
-            "code": "sub-1x-tts-speed",
-            "says": f"Effective narration speed is ~{wpm:.0f} WPM (speed={speed:.2f}); target >= 155 WPM.",
-        })
-
+    is_short = job.get("aspect", "9:16") == "9:16"
+    new_short = is_short and not revision
     beats = job.get("beats", [])
     est_words = sum(len(str(b.get("narration", "")).split()) for b in beats)
-    est_pad = sum(float(b.get("pad_after_sec", 0.14)) for b in beats)
-    est_dur = (est_words / wpm) * 60.0 + est_pad
+    timing_mode, est_dur = _estimate_narration(beats, voice, wpm)
+    low, high = (155, 170) if is_short else (140, 155)
+    if not revision and timing_mode not in ("recording", "empty") and not low <= wpm <= high:
+        findings.append({
+            "level": "warn",
+            "code": "narration-pace",
+            "says": f"Estimated {wpm:.0f} WPM is outside the {low}–{high} planning range. "
+                    "Audition the take for clarity and phrasing before timing the picture.",
+        })
 
-    if beats:
-        hook_text = str(beats[0].get("narration", "")).strip()
+    hook_text = str(beats[0].get("narration", "")).strip() if beats else ""
+    hook_report = None
+    if new_short and beats:
         hook_words = len(hook_text.split())
-        hook_sec = (hook_words / wpm) * 60.0
-        if hook_sec > 4.35 or hook_words > 13:
-            findings.append({
-                "level": "error",
-                "code": "slow-hook",
-                "says": f"Opening beat is {hook_words} words (~{hook_sec:.2f}s); keep hook <= 11 words (~3.9s) so Beat 2 hits fast.",
-            })
-        elif hook_sec > 3.90 or hook_words > 11:
+        hook_sec = hook_words * 60 / wpm
+        if hook_sec > 3.90 or hook_words > 11:
             findings.append({
                 "level": "warn",
                 "code": "long-hook",
-                "says": f"Opening beat is {hook_words} words (~{hook_sec:.2f}s); tighten to <= 11 words for peak 0-2s hold.",
-            })
-        hook_pad = float(beats[0].get("pad_after_sec", 0.14))
-        if hook_pad > 0.16:
-            findings.append({
-                "level": "error",
-                "code": "post-hook-gap",
-                "says": f"Post-hook pad_after_sec is {hook_pad:.2f}s; cap <= 0.14s to prevent immediate swipe-away.",
+                "says": f"Opening beat is {hook_words} words (~{hook_sec:.2f}s). "
+                        "Check that the stakes are clear by two seconds on the muted preview.",
             })
 
         if DEFINITION_OPEN_RE.search(hook_text):
             findings.append({
                 "level": "error",
                 "code": "definition-first-hook",
-                "says": "Opening reads like a textbook definition; open on witness stakes/scenario tension or a direct action question instead.",
+                "says": "Open with a tense second-person contradiction or a direct question about the visible action.",
             })
 
         hs = _load_hookscore()
-        hook_report = None
         if hs and hook_text:
             parts, verdict, formula = _effective_hook_score(hs, hook_text)
             hook_report = {"verdict": verdict, "band": hs.band(verdict), "formula": formula, "parts": parts}
-            if verdict < 55:
-                findings.append({
-                    "level": "error",
-                    "code": "weak-hook-score",
-                    "says": f"hookscore verdict {verdict}/100 ({hs.band(verdict)}): open in 'you'/witness stakes, concrete numbers, or an unresolved contradiction.",
-                })
-            elif verdict < 65:
+            # The hook heuristic includes word count. Keep it separate from the editorial pitch score.
+            if verdict < 65:
                 findings.append({
                     "level": "warn",
-                    "code": "borderline-hook-score",
-                    "says": f"hookscore verdict {verdict}/100 ({hs.band(verdict)}): target >= 65 (or >= 72 STRONG) via witness tension/numbers/stakes.",
+                    "code": "weak-hook-score" if verdict < 55 else "borderline-hook-score",
+                    "says": f"Spoken hook scored {verdict}/100 ({hs.band(verdict)}). "
+                            "Check the viewer's stakes and unresolved question against the opening image.",
                 })
-    else:
-        hook_text = ""
-        hook_report = None
 
-    for i, b in enumerate(beats):
-        bw = len(str(b.get("narration", "")).split())
-        bpad = float(b.get("pad_after_sec", 0.14))
-        bsec = (bw / wpm) * 60.0 + bpad
-        bid = str(b.get("id", i))
-        if bw > 14 or bsec > 4.6:
-            findings.append({
-                "level": "error",
-                "code": "oversized-beat",
-                "says": f"Beat '{bid}' is {bw} words (~{bsec:.2f}s); split into <= 3.8s visual/camera micro-beats.",
-            })
-        elif i > 0 and (bw > 12 or bsec > 3.8):
+        for i, beat in enumerate(beats[1:], start=1):
+            words = len(str(beat.get("narration", "")).split())
+            seconds = words * 60 / wpm
+            if words > 12 or seconds > 3.8:
+                findings.append({
+                    "level": "warn",
+                    "code": "long-beat",
+                    "says": f"Beat '{beat.get('id', i)}' has {words} words (~{seconds:.2f}s). "
+                            "Check the visible action against the recorded narration.",
+                })
+
+        wide_pads = []
+        for i, beat in enumerate(beats):
+            pad = float(beat.get("pad_after_sec", 0))
+            if pad > 0.15 and (timing_mode == "continuous" or not 0.30 <= pad <= 0.40):
+                wide_pads.append(f"{beat.get('id', i)}={pad:.2f}s")
+        if wide_pads and timing_mode == "continuous":
             findings.append({
                 "level": "warn",
-                "code": "long-beat",
-                "says": f"Beat '{bid}' is {bw} words (~{bsec:.2f}s); split to keep visual transitions moving every 1.8-3.6s.",
+                "code": "ignored-beat-padding",
+                "says": f"Continuous narration ignores pad_after_sec ({', '.join(wide_pads)}). "
+                        "Place intended reveal or comparison pauses in the edited take and realign captions.",
+            })
+        elif wide_pads and timing_mode == "per-beat":
+            findings.append({
+                "level": "warn",
+                "code": "wide-interbeat-gaps",
+                "says": f"Check the planned pauses ({', '.join(wide_pads)}) against the picture. "
+                        "Allow about 0.10–0.15s for ordinary gaps and 0.30–0.40s before reveals or comparisons.",
             })
 
-    bad_pads = [
-        f"{b.get('id', i)}={float(b.get('pad_after_sec', 0)):.2f}s"
-        for i, b in enumerate(beats)
-        if float(b.get("pad_after_sec", 0.0)) > 0.25
-    ]
-    warn_pads = [
-        f"{b.get('id', i)}={float(b.get('pad_after_sec', 0)):.2f}s"
-        for i, b in enumerate(beats)
-        if 0.18 < float(b.get("pad_after_sec", 0.0)) <= 0.25
-    ]
-    if bad_pads:
-        findings.append({
-            "level": "error",
-            "code": "long-interbeat-gaps",
-            "says": f"Pauses > 0.25s found ({', '.join(bad_pads)}); trim to 0.06-0.14s (use voice.tighten).",
-        })
-    elif warn_pads:
-        findings.append({
-            "level": "warn",
-            "code": "wide-interbeat-gaps",
-            "says": f"Pauses > 0.18s found ({', '.join(warn_pads)}); prefer 0.06-0.14s for brisk Shorts flow.",
-        })
-
-    if est_dur > 58.0 and str(job.get("aspect", "9:16")) == "9:16":
-        findings.append({
-            "level": "error",
-            "code": "long-short-duration",
-            "says": f"Estimated Short duration ~{est_dur:.1f}s ({est_words} words); Shorts must finish <= 58s cleanly (target ~22-42s).",
-        })
-    elif est_dur > 45.0 and str(job.get("aspect", "9:16")) == "9:16":
-        findings.append({
-            "level": "warn",
-            "code": "borderline-short-duration",
-            "says": f"Estimated Short duration ~{est_dur:.1f}s ({est_words} words); verify every beat justifies > 45s runtime.",
-        })
+        if est_dur > 45:
+            findings.append({
+                "level": "warn",
+                "code": "long-short-duration" if est_dur > SHORT_MAX_SECONDS else "borderline-short-duration",
+                "says": f"Estimated narration is {est_dur:.1f}s. Check the proof and loop against the locked take. "
+                        f"The {SHORT_MAX_SECONDS}s Shorts limit applies to actual runtime.",
+            })
 
     caps = job.get("captions", {})
-    wpc = int(caps.get("words_per_cue", 2))
+    wpc = int(caps.get("words_per_cue", 4))
     min_cue = float(caps.get("min_cue_sec", 0.0))
-    if wpc < 3 and min_cue < 1.0:
+    if new_short and wpc < 3 and min_cue < 1.0:
         findings.append({
             "level": "error",
             "code": "short-caption-dwell",
@@ -432,17 +436,17 @@ def audit_script_and_job(
             })
 
     sfx_cues = (job.get("sfx") or {}).get("cues") or job.get("sfx_events") or []
-    if not sfx_cues:
+    if not sfx_cues and not revision:
         findings.append({
             "level": "warn",
             "code": "missing-sfx-plan",
-            "says": "No sfx.cues defined in job JSON; add >= 4 beat-synced mechanical/Foley cues (with local foley_fetch/SAO plans).",
+            "says": "No Foley cues in the job. Plan sounds for the visible mechanical contacts.",
         })
-    elif len(sfx_cues) < 4:
+    elif new_short and len(sfx_cues) < 4:
         findings.append({
             "level": "warn",
             "code": "sparse-sfx-plan",
-            "says": f"Only {len(sfx_cues)} sfx.cues configured; Shorts pacing needs >= 4 synchronized mechanical sound hits.",
+            "says": f"{len(sfx_cues)} Foley cues planned. Check that the key contacts have synchronized sound.",
         })
 
     work_dir = resolve_work_dir(job, job_path)
@@ -467,7 +471,7 @@ def audit_script_and_job(
         or (job.get("raea") or {}).get("pinned_comment")
         or (job.get("metadata") or {}).get("pinned_comment")
     )
-    if not str(pinned or "").strip():
+    if is_short and not str(pinned or "").strip():
         findings.append({
             "level": "warn",
             "code": "missing-pinned-comment",
@@ -480,6 +484,7 @@ def audit_script_and_job(
         "title": title,
         "estimated_words": est_words,
         "estimated_duration_sec": round(est_dur, 2),
+        "timing_mode": timing_mode,
         "hook": hook_text,
         "hookscore": hook_report,
         "errors": errors,
@@ -492,8 +497,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("job", type=Path, help="Episode job.json")
     parser.add_argument("--title", help="Optional YouTube title override to lint")
-    parser.add_argument("--strict", action="store_true", help="Exit 1 on errors (and warnings if --strict-warns)")
-    parser.add_argument("--strict-warns", action="store_true")
+    parser.add_argument("--strict", action="store_true", help="Exit 1 on production errors. Pacing estimates are advisory.")
+    parser.add_argument("--strict-warns", action="store_true", help="Optional diagnostic mode. Exit 1 on any warning.")
     parser.add_argument("--revision", action="store_true", help="Use the saved cast and voice for an approved existing cut")
     parser.add_argument("-o", "--out", type=Path)
     args = parser.parse_args(argv)
@@ -505,7 +510,7 @@ def main(argv: list[str] | None = None) -> int:
 
     hs = report.get("hookscore") or {}
     print(
-        f"script_gate: {report['estimated_words']}w ~{report['estimated_duration_sec']:.1f}s | "
+        f"script_gate: {report['estimated_words']}w ~{report['estimated_duration_sec']:.1f}s ({report['timing_mode']} estimate) | "
         f"hook={hs.get('verdict', 'n/a')}/100 ({hs.get('band', 'n/a')}) | "
         f"{report['errors']} errors, {report['warns']} warns"
     )

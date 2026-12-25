@@ -1,12 +1,16 @@
 # Shorts video workflows
 
-For new Motion LAB episodes, use the [ComfyUI, Three.js, and Raea pipeline](../docs/the-motion-lab-raea-production-workflow.md) after script lock. For new Reverse Decision Shorts, use [vNext](../docs/reverse-decision-vnext-workflow.md). Use the [crew workflow](../docs/video-crew.md) for research, idea approval, and script lock.
+For new Motion LAB episodes, use the [ComfyUI, Three.js, and Raea pipeline](../docs/the-motion-lab-raea-production-workflow.md) after script lock. See [Windows setup and recovery](../docs/motion-lab-windows-setup.md) for the bundled code, model paths and the two saved episodes. For new Reverse Decision Shorts, use [vNext](../docs/reverse-decision-vnext-workflow.md). Use the [crew workflow](../docs/video-crew.md) for research, idea approval, and script lock.
 
-The attached Gemini scout Python file is a reference for trend research only at this stage. It generates v3 JSON drafts that the current v2 renderer cannot consume, and its suggested next step jumps from a passing score to rendering before the required user choice. Keep the crew's research → three pitches → user approval sequence when adapting it.
+The attached Gemini scout Python file is a reference for trend research only at this stage. It generates v3 JSON drafts that the legacy v2 renderer cannot consume, and its suggested next step jumps from a passing score to rendering before the required user choice. Keep the crew's research → three pitches → user approval sequence when adapting it.
 
 ## The Motion LAB
 
-Use the [implementation blueprint v4](../docs/the-motion-labs-implementation-blueprint-v4.md) for channel direction. Use [Pixel Cutaway](../docs/the-motion-lab-pixel-cutaway-workflow.md) or the [legacy guide](../docs/the-motion-lab-pixel-cutaway-legacy.md) when carrying forward the approved format of an older cut.
+Start with [direction.md](../direction.md) and the [master production workflow](../docs/the-motion-lab-production-workflow.md). Verify each mechanism before using the [7.5/10 pitch rubric](../docs/the-motion-lab-idea-finding-prompt.md#return-three-pitches-and-recommend-one). Get approval of the premise and format, then separate approval of the exact narration and on-screen actions.
+
+For new Shorts, audition the [channel voice](../direction.md#narration-foley-and-music) directly before locking shots or rendering motion. Allow purposeful reveal pauses and check the format limit against actual duration. Show the Raea stills for explicit user approval before preview or master. Record a passing [moving-preview verdict](../direction.md#moving-preview-verdict) before full rendering or delivery.
+
+For revisions, preserve the approved cast, voice, timing and renderer. [Pixel Cutaway](../docs/the-motion-lab-pixel-cutaway-workflow.md) and the [legacy guide](../docs/the-motion-lab-pixel-cutaway-legacy.md) cover existing cuts.
 
 | Episode type | Renderer | Editable references |
 | --- | --- | --- |
@@ -21,7 +25,7 @@ Use `--run` for v3.1 previews and `--draft` or `--review` for legacy previews. T
 
 ## Safe zones, sound and spoken cues
 
-For Motion LAB, use the [channel media and audio direction](../direction.md#media-direction) and the [publishing log](</C:/clipping/The motion lab/YouTube Publishing.md>). For existing Pixel Cutaway cuts, use the [original picture and sound steps](../docs/the-motion-lab-pixel-cutaway-workflow.md#picture-and-sound).
+For Motion LAB, use the [channel media and audio direction](../direction.md#media-direction) and the [live publishing log in the handoff folder](../docs/motion-lab-windows-setup.md#delivery-and-release-records). For existing Pixel Cutaway cuts, use the [original picture and sound steps](../docs/the-motion-lab-pixel-cutaway-workflow.md#picture-and-sound).
 
 ## Reverse Decision
 

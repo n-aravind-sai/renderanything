@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V100 • GPU render comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c141d;color:#f4f7fa;font:16px/1.54 'Segoe UI',sans-serif}main{width:min(960px,92vw);margin:40px auto 74px}small{font:600 13px Consolas,monospace;letter-spacing:1.1px;color:#a6bbc8}h1{font-weight:650;font-size:clamp(30px,5vw,51px);letter-spacing:-.04em;line-height:1.05;margin:15px 0}p{color:#c2d1dd;max-width:81ch}h2{margin:36px 0 7px;letter-spacing:-.02em}.a{color:#6de3d9}.b{color:#ffc071}figure{margin:26px auto 0}#stage{position:relative;overflow:hidden;border-radius:10px;touch-action:none;cursor:ew-resize;outline:1px solid #344455}canvas{display:block;width:100%;height:auto}#line{background:white;position:absolute;top:0;bottom:0;left:50%;width:2px;box-shadow:0 0 6px #0c141d}#line:before{content:'↔';position:absolute;top:50%;transform:translate(-47%,-50%);border-radius:50%;padding:1px;background:#fcfcfc;text-align:center;width:32px;height:32px;color:#122636;font-size:19px;box-shadow:0 1px 9px #0c141d88}aside{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:10px 0}input{width:100%;min-width:0;accent-color:#80dcd9;cursor:pointer}button{background:#e9f6fa;color:#0a1b24;border:0;border-radius:6px;padding:9px 16px;min-width:86px;cursor:pointer;font-weight:700}output{white-space:nowrap;font-family:Consolas,monospace}figcaption{color:#a4b6c5;font-size:14px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:9px 7px;border-bottom:1px solid #263642}th:first-child,td:first-child{text-align:left}th{background:#14232e}.charts{display:flex;gap:16px}.charts article{width:50%;background:#111e29;padding:12px 12px 0;border-radius:7px}svg{width:100%;fill:#c2d1dd;font:12px Consolas,monospace}strong{color:#ecf7fa}@media(max-width:670px){.charts{display:block}.charts article{width:100%;margin:8px 0}body{font-size:14px}td,th{padding:8px 4px}main{margin-top:22px}}
+</style><main>
+<small>V100 &nbsp; / &nbsp; BLENDER 5.3 &nbsp; / &nbsp; RTX 4050 LAPTOP</small>
+<h1><span class="a">Cycles</span> vs <span class="b">Eevee</span></h1>
+<p>Cycles finished the vise animation <strong>17.3 seconds sooner</strong>. Look at the serrated jaw on the left, the reflections below the screw and the shadow under the handle.</p>
+<figure><aside><b class="a">Cycles &nbsp; 35.0 s</b><b class="b">Eevee &nbsp; 52.3 s</b></aside>
+<div id="stage" tabindex="0" role="slider" aria-label="Cycles share of image" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><canvas width="960" height="640"></canvas><div id="line"></div></div>
+<aside><button id="toggle">Play</button><input type="range" min="0" max="89" step="1" value="0" aria-label="Video frame"><output>1 / 90</output></aside>
+<figcaption>Drag across the vise to compare the same frame. Scrub below to inspect the two turns, the pause at 44 mm and the return to 52 mm.</figcaption></figure>
+<h2>Where the time went</h2>
+<p>About 12 seconds of the difference came from the first frame. For the remaining 89 frames, Cycles needed about 14% less time per frame. Eevee used less CPU during that part of the run.</p>
+<table><thead><tr><th>Measurement</th><th class="a">Cycles</th><th class="b">Eevee</th></tr></thead><tbody>@table</tbody></table>
+<h2>CPU use during rendering</h2>
+<p>The colored line shows Blender’s share of all 12 logical processors. The gray line includes other programs. The shaded interval marks the first frame.</p>
+<div class="charts"><article><b class="a">Cycles</b>@cycles</article><article><b class="b">Eevee</b>@eevee</article></div>
+<p>Total CPU usage reached 100% for three consecutive half-second samples during Eevee’s first frame. Blender itself peaked at 80%. At 25.9 seconds, system usage reached 98.8% again while Blender accounted for 45.3%. That frame took 1.50 s. Even using the median after startup to limit the effect of that spike, Cycles took 0.360 s per frame and Eevee took 0.400 s. GPU readings stayed below both guard limits of 74 °C and 4,096 MiB.</p>
+<h2>Picture quality</h2>
+<p>Cycles gives the teeth of the rear jaw more contrast, softens the handle shadow and leaves a cleaner reflection on the base. At 16 samples its denoiser softens some small metal details. Eevee keeps crisp edges on the threads, but the right side of the base has a bright, grainy reflection and the fixed jaw is darker.</p>
+<h2>How the test ran</h2>
+<p>One sequential run per engine after separate 480 × 320 previews. Both used the same geometry, animation, 85 mm camera, four area lights and AgX settings. Each run produced 90 RGB frames at 960 × 640 for 3 seconds at 30 fps. Cycles ran first with 16 fixed samples and OptiX denoising. Eevee ran with Vulkan, 32 samples and full-resolution screen-space ray tracing. The results apply to this scene and these presets.</p>
+<p>Each timer includes the pose update, render and PNG write. Blender launch, scene setup, previews and video encoding are excluded. Average Blender CPU is measured process time divided by elapsed render time and processor count. System averages and CPU peaks use half-second samples. The GPU guard measured total device memory and temperature across each session. The comparison above uses one synchronized video, so both halves always show the same instant.</p>
+<video muted playsinline loop preload="auto" hidden src="data:video/mp4;base64,@movie"></video></main>
+<script>
+const q=s=>document.querySelector(s),v=q('video'),ctx=q('canvas').getContext('2d'),stage=q('#stage'),button=q('button'),scrub=q('input')
+let width=480
+function paint(t=v.currentTime){
+ if(v.readyState<2)return
+ if(width)ctx.drawImage(v,0,88,width,640,0,0,width,640)
+ if(width<960)ctx.drawImage(v,960+width,88,960-width,640,width,0,960-width,640)
+ const frame=Math.min(89,Math.floor(t*30+.0001));scrub.value=frame;q('output').value=(frame+1)+' / 90'
+}
+function loop(){if(!v.paused){paint();requestAnimationFrame(loop)}}
+function split(x){width=Math.round(Math.min(1,Math.max(0,x))*960);q('#line').style.left=width/9.6+'%';stage.setAttribute('aria-valuenow',Math.round(width/9.6));paint()}
+function drag(e){const r=stage.getBoundingClientRect();split((e.clientX-r.left)/r.width)}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);drag(e)}
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))drag(e)}
+stage.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();split(width/960+(e.key==='ArrowLeft'?-.02:.02))}}
+button.onclick=()=>v.paused?v.play():v.pause()
+v.onplay=()=>{button.textContent='Pause';loop()};v.onpause=()=>{button.textContent='Play';paint()}
+v.onloadeddata=v.onseeked=()=>paint()
+scrub.oninput=()=>{v.pause();v.currentTime=(Number(scrub.value)+.25)/30}
+paint()
+</script></html>
